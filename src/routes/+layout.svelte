@@ -64,7 +64,7 @@
         <button onclick={() => goto(resolve('/rules'))} class="nav-tower-button">RP Rules</button>
         <button onclick={() => goto(resolve('/glossary'))} class="nav-tower-button">Glossary</button>
         <button onclick={() => goto(resolve('/guides'))} class="nav-tower-button">Guides</button>
-        <button onclick={() => goto(resolve('/season-3'))} class="nav-tower-button text-gold-300! hover:text-gold-100!">Season 3</button>
+        <button onclick={() => goto(resolve('/season-3'))} class="nav-tower-button">Season 3</button>
         <button onclick={() => goto(resolve('/media'))} class="nav-tower-button">Media</button>
         <!-- </div> -->
 

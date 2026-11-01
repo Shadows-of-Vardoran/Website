@@ -49,7 +49,7 @@
       <button onclick={() => navigate('/rules')} class="nav-tower-button py-2 min-h-12 w-full text-center">RP Rules</button>
       <button onclick={() => navigate('/glossary')} class="nav-tower-button py-2 min-h-12 w-full text-center">Glossary</button>
       <button onclick={() => navigate('/guides')} class="nav-tower-button py-2 min-h-12 w-full text-center">Guides</button>
-      <button onclick={() => navigate('/season-3')} class="nav-tower-button py-2 min-h-12 w-full text-center text-gold-300! hover:text-gold-100!">Season 3</button>
+      <button onclick={() => navigate('/season-3')} class="nav-tower-button py-2 min-h-12 w-full text-center">Season 3</button>
       <button onclick={() => navigate('/media')} class="nav-tower-button py-2 min-h-12 w-full text-center">Media</button>
     </nav>
 

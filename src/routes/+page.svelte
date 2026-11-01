@@ -141,13 +141,13 @@
       <div class="flex flex-col items-center gap-4">
         <div class="flex items-center justify-center gap-6 px-6 py-3 rounded border border-red-900/30 w-80 max-md:max-w-full launch-card">
           <div class="flex flex-col items-center">
-            <span class="font-cinzel text-[0.625rem] uppercase tracking-[0.1em] text-tprimary-500">Whitelists Open</span>
-            <span class="font-cinzel text-xl font-bold text-red-500 launch-glow">July 18</span>
+            <span class="font-cinzel text-[0.625rem] uppercase tracking-[0.1em] text-tprimary-500">Whitelists</span>
+            <span class="font-cinzel text-xl font-bold text-red-500 launch-glow">TBA</span>
           </div>
           <div class="w-px h-10 bg-gradient-to-b from-transparent via-red-900 to-transparent"></div>
           <div class="flex flex-col items-center">
-            <span class="font-cinzel text-[0.625rem] uppercase tracking-[0.1em] text-tprimary-500">Server Launch</span>
-            <span class="font-cinzel text-xl font-bold text-red-500 launch-glow">August 1</span>
+            <span class="font-cinzel text-[0.625rem] uppercase tracking-[0.1em] text-tprimary-500">Season 4 Launch</span>
+            <span class="font-cinzel text-xl font-bold text-red-500 launch-glow">Jan to Feb</span>
           </div>
         </div>
         <a href="https://discord.gg/shadowsofvardoran" target="_blank" rel="noopener noreferrer">

@@ -846,6 +846,9 @@
       {:else}
         <div class="text-center mb-8 max-md:mb-4 mt-4 max-md:mt-2">
           <h1 class="text-5xl max-md:text-3xl font-cinzel font-bold text-tprimary tracking-wide">Season 3 Lore & Information</h1>
+          <div class="mt-4 mx-auto max-w-3xl px-4 py-3 rounded-lg border border-gold-700/30 bg-background-900/50 text-tprimary-200 text-base leading-relaxed">
+            Season 3 has concluded. This lore carries forward into Season 4, which begins January to February. Whitelists are closed for now.
+          </div>
         </div>
 
         <!-- Section 1: Landing -->
