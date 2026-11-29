@@ -1,0 +1,6 @@
+- 2 specialties at whitelist (level 1)
+- 3 levels per specialty
+- 4 specialties maximum at once
+- Max specialties will increase to 5+ over the story arc
+- Dropping a specialty needs a solid in character reason, reviewed case by case (see below)
+- See the [Specialty Leveling Guide](/guides) for the full breakdown of the requirements and submission process

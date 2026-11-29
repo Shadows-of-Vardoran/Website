@@ -1,0 +1,650 @@
+{
+  "statusNote": "Season 3 has concluded. This lore carries forward into Season 4, which begins January to February. Whitelists are closed for now.",
+  "collections": [
+    {
+      "id": "nations",
+      "name": "Nations and Regions",
+      "icon": "flag",
+      "colorKey": "gold",
+      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    The great powers and untamed lands that shape the fate of mortals and immortals alike. Each nation and region carries its own laws, faiths, and grudges into an uneasy world. From the storm-wrapped scholars of Norus to the blood-soaked halls of Qalidran, every border tells a story of survival, conquest, and conviction.\r\n  </p>\r\n</div>",
+      "layout": "grid",
+      "entries": [
+        {
+          "slug": "vardoran",
+          "name": "Vardoran",
+          "order": 1,
+          "tagline": "A Kingless Kingdom, a Forgotten Backwater",
+          "colorKey": "gold",
+          "featured": true
+        },
+        {
+          "slug": "aetheria",
+          "name": "Aetheria",
+          "order": 2,
+          "tagline": "Where the Peaks Touch the Stars",
+          "colorKey": "violet"
+        },
+        {
+          "slug": "ajania",
+          "name": "Ajania",
+          "order": 3,
+          "tagline": "The Silver Kingdom of the Gallant Mountains",
+          "colorKey": "sky"
+        },
+        {
+          "slug": "alinar",
+          "name": "Alinar",
+          "order": 4,
+          "tagline": "Where Three Philosophies Shape One Nation",
+          "colorKey": "emerald"
+        },
+        {
+          "slug": "frankleburg",
+          "name": "Frankleburg",
+          "order": 5,
+          "tagline": "The Land of a Thousand Queens",
+          "colorKey": "amber"
+        },
+        {
+          "slug": "hafjallheim",
+          "name": "Hafjallheim",
+          "order": 6,
+          "tagline": "Where Frost Tests the Bold",
+          "colorKey": "blue"
+        },
+        {
+          "slug": "the-hallowed-mountains",
+          "name": "The Hallowed Mountains",
+          "order": 7,
+          "tagline": "Where Enlightenment Is Earned in Stone and Silence",
+          "colorKey": "slate"
+        },
+        {
+          "slug": "lakkrah",
+          "name": "Lakkrah",
+          "order": 8,
+          "tagline": "The Best Place for a Storm Is the Horizon",
+          "colorKey": "orange"
+        },
+        {
+          "slug": "norus",
+          "name": "Norus",
+          "order": 9,
+          "tagline": "Where storms guard the scholars' domain",
+          "colorKey": "indigo"
+        },
+        {
+          "slug": "nova-franka",
+          "name": "Nova Franka",
+          "order": 10,
+          "tagline": "Where the Axe Keeps the Dark at Bay",
+          "colorKey": "green"
+        },
+        {
+          "slug": "novosvet",
+          "name": "Novosvet",
+          "order": 11,
+          "tagline": "Light Shines Brightest in Despair",
+          "colorKey": "yellow"
+        },
+        {
+          "slug": "omen-plateau",
+          "name": "Omen Plateau",
+          "order": 12,
+          "tagline": "Where the sun repels all but the hardened",
+          "colorKey": "stone"
+        },
+        {
+          "slug": "pisciv-vol",
+          "name": "Pisciv Vol",
+          "order": 13,
+          "tagline": "The sea is their sanctuary, the ship their church",
+          "colorKey": "cyan"
+        },
+        {
+          "slug": "qalidran",
+          "name": "Qalidran",
+          "order": 14,
+          "tagline": "The Vampiric Parlor",
+          "colorKey": "red"
+        },
+        {
+          "slug": "suluun",
+          "name": "Sul'uun",
+          "order": 15,
+          "tagline": "By the Mercy of the Moon, by the Curse of the Sun",
+          "colorKey": "rose"
+        },
+        {
+          "slug": "welronz",
+          "name": "Welronz",
+          "order": 16,
+          "tagline": "Where Wheat and Cattle Define the Land",
+          "colorKey": "lime"
+        },
+        {
+          "slug": "miscellaneous-regions",
+          "name": "Miscellaneous Regions",
+          "order": 17,
+          "tagline": "Lands Beyond the Major Nations",
+          "colorKey": "gray",
+          "wide": true
+        }
+      ]
+    },
+    {
+      "id": "religions",
+      "name": "Religions",
+      "icon": "hands-pray",
+      "colorKey": "violet",
+      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    Across every nation and culture, faith shapes the lives of mortals and immortals alike. These are the religions and belief systems that define the spiritual landscape of the known world.\r\n  </p>\r\n</div>",
+      "layout": "grid",
+      "entries": [
+        {
+          "slug": "the-great-temple-of-qalidran",
+          "name": "The Great Temple of Qalidran",
+          "order": 1,
+          "tagline": "Where the Progenitor's word becomes law",
+          "colorKey": "red"
+        },
+        {
+          "slug": "luntoll",
+          "name": "Luntoll",
+          "order": 2,
+          "tagline": "Balancing the sun's curse and the moon's mercy",
+          "colorKey": "gold"
+        },
+        {
+          "slug": "the-faith-of-the-fish",
+          "name": "The Faith of the Fish",
+          "order": 3,
+          "tagline": "Where all life rests upon the divine fish",
+          "colorKey": "blue"
+        },
+        {
+          "slug": "the-drift",
+          "name": "The Drift",
+          "order": 4,
+          "tagline": "Where everything drifts and nothing remains the same",
+          "colorKey": "violet"
+        },
+        {
+          "slug": "aetherian-tenets",
+          "name": "Aetherian Tenets",
+          "order": 5,
+          "tagline": "Living in harmony with the cycles of existence",
+          "colorKey": "sky"
+        },
+        {
+          "slug": "faith-of-shifting-eons",
+          "name": "Faith of Shifting Eons",
+          "order": 6,
+          "tagline": "The eternal cycle of storm and stillness",
+          "colorKey": "blue"
+        }
+      ]
+    },
+    {
+      "id": "organizations",
+      "name": "Organizations",
+      "icon": "account-group",
+      "colorKey": "teal",
+      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    Beyond the borders of nations, factions and orders pursue their own agendas in Vardoran and beyond. Some serve the public good. Others serve only themselves. Whether they operate in the open or in the shadows, their influence reaches every corner of the known world.\r\n  </p>\r\n</div>",
+      "layout": "grid",
+      "entries": [
+        {
+          "slug": "church-of-luminance",
+          "name": "Church of Luminance",
+          "order": 1,
+          "tagline": "Before magic, there was faith",
+          "colorKey": "yellow",
+          "icon": "church-of-luminance"
+        },
+        {
+          "slug": "the-archivum",
+          "name": "The Archivum",
+          "order": 2,
+          "tagline": "Understanding over control",
+          "colorKey": "teal",
+          "icon": "the-archivum"
+        },
+        {
+          "slug": "trancendum",
+          "name": "Trancendum",
+          "order": 3,
+          "tagline": "Beyond the limits of flesh",
+          "colorKey": "chartreuse",
+          "icon": "trancendum"
+        },
+        {
+          "slug": "noctum",
+          "name": "Noctum",
+          "order": 4,
+          "tagline": "Until Dracula returns",
+          "colorKey": "slate",
+          "icon": "noctum"
+        },
+        {
+          "slug": "vampire-hunters-guild",
+          "name": "Vampire Hunters' Guild",
+          "order": 5,
+          "tagline": "Three centuries in blood",
+          "colorKey": "gray",
+          "icon": "vampire-hunters-guild"
+        },
+        {
+          "slug": "farbane-bandits",
+          "name": "Farbane Bandits",
+          "order": 6,
+          "tagline": "Survival is the only law",
+          "colorKey": "orange",
+          "icon": "farbane-bandits"
+        },
+        {
+          "slug": "dunley-militia",
+          "name": "Dunley Militia",
+          "order": 7,
+          "tagline": "Always there",
+          "colorKey": "green",
+          "icon": "dunley-militia"
+        },
+        {
+          "slug": "venomblades",
+          "name": "Venomblades",
+          "order": 8,
+          "tagline": "Corruption has a purpose",
+          "colorKey": "violet",
+          "icon": "venomblades"
+        }
+      ]
+    },
+    {
+      "id": "races",
+      "name": "Playable Races",
+      "icon": "human",
+      "colorKey": "sky",
+      "layout": "grid",
+      "entries": [
+        {
+          "slug": "vampire",
+          "name": "Vampire",
+          "order": 1,
+          "tagline": "Centuries of hunger, an eternity of shadow",
+          "colorKey": "red",
+          "blurb": "You are a vampire, a creature of the night bound by an eternal thirst. Your existence is a cycle of feeding, hiding, and rising. The sun is your enemy, but the darkness is your domain. You command blood magic, move with preternatural speed, and your senses pierce the veil of night. But every gift has a price, and your hunger is never truly sated."
+        },
+        {
+          "slug": "human",
+          "name": "Human",
+          "order": 2,
+          "tagline": "No birthright. No limit.",
+          "colorKey": "sky",
+          "blurb": "You are human, untainted by the curse of vampirism but no less capable. Where vampires rely on dark gifts, you rely on wit, will, and the enduring fire of mortality. You walk freely in sunlight, forge alliances where others see only prey, and your ambition is unbounded by the limitations of the damned."
+        },
+        {
+          "slug": "werewolf",
+          "name": "Werewolf",
+          "order": 3,
+          "tagline": "New to this world, already hunted",
+          "colorKey": "orange",
+          "blurb": "You are a werewolf, a creature caught between two natures. By day you walk among mortals, but when the moon rises the beast stirs. Your strength, speed, and senses far outstrip any natural predator. The curse grants you power, but control is a constant battle, and every transformation threatens to be your last."
+        },
+        {
+          "slug": "mytt",
+          "name": "Mytt",
+          "order": 4,
+          "tagline": "Ancient. Elsewhere. Not from here.",
+          "colorKey": "violet",
+          "blurb": "You are a Mytt, a being whose form is suffused with raw magical energy. Mortal flesh anchors you to the physical world, but your spirit brushes against realms beyond. Magic is not something you study. It is something you are. Spells flow through you like breath, and the veil between worlds is thinner in your presence."
+        },
+        {
+          "slug": "talam",
+          "name": "Talam",
+          "order": 5,
+          "tagline": "Changed by magic, bound to the wild",
+          "colorKey": "green",
+          "blurb": "You are Talam, changed by magic and bound to the wild. The earth reshaped you when the world began to change, leaving you as an imperfect joining between man and nature. Whether changed under the sun, the moon, or the twilight between them, you carry the wild within you."
+        }
+      ]
+    },
+    {
+      "id": "specialties",
+      "name": "Specialties",
+      "icon": "auto-fix",
+      "colorKey": "amber",
+      "layout": "picker",
+      "entries": [
+        {
+          "slug": "blood-magic",
+          "name": "Blood Magic",
+          "icon": "water",
+          "colorKey": "red",
+          "category": "magical",
+          "order": 1
+        },
+        {
+          "slug": "unholy-magic",
+          "name": "Unholy Magic",
+          "icon": "skull",
+          "colorKey": "green",
+          "category": "magical",
+          "order": 2
+        },
+        {
+          "slug": "storm-magic",
+          "name": "Storm Magic",
+          "icon": "lightning-bolt",
+          "colorKey": "yellow",
+          "category": "magical",
+          "order": 3
+        },
+        {
+          "slug": "frost-magic",
+          "name": "Frost Magic",
+          "icon": "snowflake",
+          "colorKey": "cyan",
+          "category": "magical",
+          "order": 4
+        },
+        {
+          "slug": "illusion-magic",
+          "name": "Illusion Magic",
+          "icon": "eye",
+          "colorKey": "teal",
+          "category": "magical",
+          "order": 5
+        },
+        {
+          "slug": "chaos-magic",
+          "name": "Chaos Magic",
+          "icon": "lightning-bolt",
+          "colorKey": "chaos",
+          "category": "magical",
+          "order": 6
+        },
+        {
+          "slug": "light-magic",
+          "name": "Light Magic",
+          "icon": "weather-sunny",
+          "colorKey": "yellow",
+          "category": "magical",
+          "order": 7
+        },
+        {
+          "slug": "shadow-magic",
+          "name": "Shadow Magic",
+          "icon": "owl",
+          "colorKey": "gray",
+          "category": "magical",
+          "order": 8
+        },
+        {
+          "slug": "elemental-magic",
+          "name": "Elemental Magic",
+          "icon": "fire",
+          "colorKey": "orange",
+          "category": "magical",
+          "order": 9
+        },
+        {
+          "slug": "druidic-magic",
+          "name": "Druidic Magic",
+          "icon": "sprout",
+          "colorKey": "green",
+          "category": "magical",
+          "order": 10
+        },
+        {
+          "slug": "architect",
+          "name": "Architect",
+          "icon": "chess-rook",
+          "colorKey": "slate",
+          "category": "profession",
+          "order": 11
+        },
+        {
+          "slug": "blacksmith",
+          "name": "Blacksmith",
+          "icon": "hammer",
+          "colorKey": "amber",
+          "category": "profession",
+          "order": 12
+        },
+        {
+          "slug": "tailor",
+          "name": "Tailor",
+          "icon": "scissors-cutting",
+          "colorKey": "rose",
+          "category": "profession",
+          "order": 13
+        },
+        {
+          "slug": "alchemy",
+          "name": "Alchemy",
+          "icon": "flask",
+          "colorKey": "emerald",
+          "category": "profession",
+          "order": 14
+        },
+        {
+          "slug": "ritualism",
+          "name": "Ritualism",
+          "icon": "candle",
+          "colorKey": "purple",
+          "category": "profession",
+          "order": 15
+        },
+        {
+          "slug": "martial-arts",
+          "name": "Martial Arts",
+          "icon": "karate",
+          "colorKey": "red",
+          "category": "profession",
+          "order": 16
+        },
+        {
+          "slug": "doctor",
+          "name": "Doctor",
+          "icon": "medical-bag",
+          "colorKey": "lime",
+          "category": "profession",
+          "order": 17
+        },
+        {
+          "slug": "engineer",
+          "name": "Engineer",
+          "icon": "cog",
+          "colorKey": "blue",
+          "category": "profession",
+          "order": 18
+        },
+        {
+          "slug": "rancher",
+          "name": "Rancher",
+          "icon": "barn",
+          "colorKey": "chartreuse",
+          "category": "profession",
+          "order": 19
+        },
+        {
+          "slug": "ranger",
+          "name": "Ranger",
+          "icon": "bow-arrow",
+          "colorKey": "green",
+          "category": "profession",
+          "order": 20
+        },
+        {
+          "slug": "mutant",
+          "name": "Mutant",
+          "icon": "dna",
+          "colorKey": "yellow",
+          "category": "profession",
+          "order": 21
+        },
+        {
+          "slug": "corrupted",
+          "name": "Corrupted",
+          "icon": "virus",
+          "colorKey": "violet",
+          "category": "profession",
+          "order": 22
+        }
+      ]
+    },
+    {
+      "id": "commands",
+      "name": "Commands",
+      "icon": "console",
+      "colorKey": "slate",
+      "layout": "tabs",
+      "entries": [
+        {
+          "slug": "onboarding",
+          "name": "Onboarding",
+          "order": 1
+        },
+        {
+          "slug": "character",
+          "name": "Character",
+          "order": 2
+        },
+        {
+          "slug": "locate",
+          "name": "Locate",
+          "order": 3
+        },
+        {
+          "slug": "abilities",
+          "name": "Spells",
+          "order": 4
+        },
+        {
+          "slug": "forms",
+          "name": "Forms",
+          "order": 5
+        },
+        {
+          "slug": "crafting",
+          "name": "Crafting",
+          "order": 6
+        },
+        {
+          "slug": "vblood",
+          "name": "VBlood",
+          "order": 7
+        },
+        {
+          "slug": "anonymity",
+          "name": "Anonymity",
+          "order": 8
+        },
+        {
+          "slug": "emotes",
+          "name": "Emotes & Misc",
+          "order": 9
+        },
+        {
+          "slug": "mortality",
+          "name": "Mortality",
+          "order": 10
+        },
+        {
+          "slug": "mytt-blood",
+          "name": "Mytt Blood",
+          "order": 11
+        },
+        {
+          "slug": "ritualism",
+          "name": "Ritualism",
+          "order": 12
+        },
+        {
+          "slug": "blacksmithing",
+          "name": "Blacksmithing",
+          "order": 13
+        },
+        {
+          "slug": "tailoring",
+          "name": "Tailoring",
+          "order": 14
+        },
+        {
+          "slug": "rancher",
+          "name": "Rancher",
+          "order": 15
+        },
+        {
+          "slug": "architect",
+          "name": "Architect",
+          "order": 16
+        },
+        {
+          "slug": "doctor",
+          "name": "Doctor",
+          "order": 17
+        },
+        {
+          "slug": "keys",
+          "name": "Keys",
+          "order": 18
+        },
+        {
+          "slug": "signs",
+          "name": "Signs",
+          "order": 19
+        },
+        {
+          "slug": "stashes",
+          "name": "Stashes",
+          "order": 20
+        }
+      ]
+    },
+    {
+      "id": "systems",
+      "name": "Systems and Rules",
+      "icon": "cog",
+      "colorKey": "stone",
+      "layout": "grid",
+      "entries": [
+        {
+          "slug": "magic",
+          "name": "Magic",
+          "colorKey": "teal",
+          "order": 1
+        },
+        {
+          "slug": "citizenship",
+          "name": "Citizenship",
+          "colorKey": "sky",
+          "order": 2
+        },
+        {
+          "slug": "mortality-contract",
+          "name": "Mortality Contract",
+          "colorKey": "red",
+          "order": 3
+        },
+        {
+          "slug": "rp-limitations",
+          "name": "RP Limitations",
+          "colorKey": "orange",
+          "order": 4
+        },
+        {
+          "slug": "world-particulars",
+          "name": "World Particulars",
+          "colorKey": "stone",
+          "order": 5
+        },
+        {
+          "slug": "faq",
+          "name": "Frequently Asked Questions",
+          "colorKey": "violet",
+          "order": 6
+        }
+      ]
+    }
+  ]
+}
