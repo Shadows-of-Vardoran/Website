@@ -11,8 +11,8 @@ const CONTENT_DIR = path.join(__dirname, 'static', 'content');
 function obfuscateText(text) {
   // Collect all ignore patterns in the order they appear in the text
   const ignorePatterns = [
-    /\[\![^\]]*\]/g, // [!TEXT]
-    /!\[[^\]]*\]\([^\)]*\)/g, // ![alt](src)
+    /\[![^\]]*\]/g, // [!TEXT]
+    /!\[[^\]]*\]\([^)]*\)/g, // ![alt](src)
     /<img\b[^>]*?>/gi, // <img ... />
   ];
   const ignored = [];

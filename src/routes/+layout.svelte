@@ -1,7 +1,5 @@
 <script lang="ts">
   import '../app.css';
-  import tower from '$lib/assets/tower.png';
-  import moon from '$lib/assets/moon.png';
   import teethLogo from '$lib/assets/SoV_logo_2.png';
   import darkCastle from '$lib/assets/dark_castle.png';
   import brBorderDecoration1 from '$lib/assets/br_border_decoration_1.png';

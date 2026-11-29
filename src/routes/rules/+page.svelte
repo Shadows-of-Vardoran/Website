@@ -8,7 +8,7 @@
   import { useMarked } from '$lib/useMarked';
   import { splitSections, reconstructContent } from '$lib/split-sections';
   import EditableSection from '$lib/components/EditableSection.svelte';
-  import { getIsAdmin, getCmsPat } from '$lib/stores/admin.svelte';
+  import { getCmsPat } from '$lib/stores/admin.svelte';
   import { saveContent, buildCommitMessage } from '$lib/github-save';
   import { fetchContent, bumpContentVersion } from '$lib/fetchContent';
 

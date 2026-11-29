@@ -1009,7 +1009,7 @@
               </div>
               {#if rest.length > 0}
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  {#each rest as nation, i}
+                  {#each rest as nation}
                     {@const nationIdx = nations.indexOf(nation)}
                     <NationCard {nation} onclick={() => (expandedNation = nationIdx)} />
                   {/each}
@@ -1183,7 +1183,7 @@
                   <div>
                     <div class="text-xs font-cinzel text-tprimary-500 uppercase tracking-wider mb-1.5">Magical</div>
                     <div class="flex flex-col gap-0.5">
-                      {#each magical as spec, i}
+                      {#each magical as spec}
                         {@const specIdx = specialties.indexOf(spec)}
                         {@const theme = getTheme(spec.colorKey)}
                         <button
@@ -1201,7 +1201,7 @@
                   <div>
                     <div class="text-xs font-cinzel text-tprimary-500 uppercase tracking-wider mb-1.5">Profession</div>
                     <div class="flex flex-col gap-0.5">
-                      {#each profession as spec, i}
+                      {#each profession as spec}
                         {@const specIdx = specialties.indexOf(spec)}
                         {@const theme = getTheme(spec.colorKey)}
                         <button

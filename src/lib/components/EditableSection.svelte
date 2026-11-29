@@ -7,6 +7,7 @@
   import { oneDark } from '@codemirror/theme-one-dark';
 
   let {
+    // eslint-disable-next-line @typescript-eslint/no-unused-vars -- every call site passes this prop, the component itself does not use it
     filePath,
     sectionKey,
     rawContent,

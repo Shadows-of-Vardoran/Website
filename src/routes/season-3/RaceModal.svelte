@@ -19,7 +19,6 @@
   } = $props();
 
   let theme = $derived(getTheme(race.colorKey));
-  const sectionKey = race.name.toLowerCase().replace(/\s+/g, '-');
 
   function handleBackdropClick(e: MouseEvent) {
     if (e.target === e.currentTarget) onclose?.();

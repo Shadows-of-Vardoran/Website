@@ -350,6 +350,7 @@ function parseFile(mod, filePath, fileName) {
     for (let j = i + 1; j < Math.min(i + 16, lines.length); j++) {
       const candidate = lines[j].trim();
       if (candidate === '' || candidate.startsWith('//') || candidate.startsWith('///') || candidate.startsWith('[')) continue;
+      // eslint-disable-next-line no-useless-escape -- do not touch the gen:commands pipeline
       const sigMatch = /public\s+static\s+(?:async\s+)?\w[\w<>,\[\]\s]*\s+\w+\s*\(([^)]*)\)/.exec(candidate);
       if (sigMatch) {
         signatureInner = sigMatch[1];
