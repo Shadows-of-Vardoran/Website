@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { slide } from 'svelte/transition';
   import { getTheme } from '$lib/codex/colorThemes';
   import type { CodexCollection, CodexEntry, CodexManifest } from '$lib/codex/types';
 
@@ -38,54 +39,71 @@
 <aside
   class="{open
     ? 'flex'
-    : 'hidden'} lg:flex flex-col w-60 shrink-0 border-r border-tprimary-900/30 bg-background-900/40 max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:w-72 max-lg:border-r-2 max-lg:bg-background-900 max-lg:shadow-2xl"
+    : 'hidden'} lg:flex relative flex-col w-60 shrink-0 border-r border-tprimary-900/30 bg-background-900/40 max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:w-72 max-lg:border-r-2 max-lg:bg-background-900 max-lg:shadow-2xl"
 >
   <nav class="flex-1 min-h-0 overflow-y-auto p-3 pt-4 scrollbar-hidden">
     <button
       onclick={onhome}
-      class="flex items-center gap-2 w-full px-2 py-1.5 rounded text-left text-sm font-cinzel uppercase tracking-wider transition-colors cursor-pointer {!activeCollection
+      class="flex items-center gap-2.5 w-full px-2 py-1.5 rounded text-left text-sm font-cinzel uppercase tracking-wider transition-colors cursor-pointer {!activeCollection
         ? 'text-tprimary bg-background-800/40'
         : 'text-tprimary-500 hover:text-tprimary hover:bg-background-800/20'}"
     >
-      <i class="mdi mdi-home-outline text-base"></i>
+      <span class="flex items-center justify-center w-6 h-6 rounded-md bg-background-700/50 shrink-0 transition-colors {!activeCollection ? 'text-tprimary' : 'text-tprimary-600'}">
+        <i class="mdi mdi-home-outline text-sm"></i>
+      </span>
       <span>Codex Home</span>
     </button>
 
-    <div class="mt-3 flex flex-col gap-0.5">
+    <div class="mt-3 flex flex-col gap-1">
       {#each manifest.collections as c (c.id)}
         {@const theme = getTheme(c.colorKey ?? 'slate')}
         {@const isActive = activeCollection?.id === c.id}
-        <div class="flex items-center rounded transition-colors {isActive ? 'bg-background-800/40' : 'hover:bg-background-800/20'}">
-          <button onclick={() => oncollection(c)} class="flex items-center gap-2 flex-1 min-w-0 px-2 py-1.5 text-left cursor-pointer">
-            {#if c.icon}
-              <i class="mdi mdi-{c.icon} text-base {isActive ? theme.accent : 'text-tprimary-600'}"></i>
-            {/if}
-            <span class="text-sm font-cinzel uppercase tracking-wider truncate {isActive ? 'text-tprimary' : 'text-tprimary-400 hover:text-tprimary-100'}">{c.name}</span>
-          </button>
-          <button
-            onclick={() => toggle(c.id)}
-            aria-label={expanded[c.id] ? `Collapse ${c.name}` : `Expand ${c.name}`}
-            class="px-2 py-1.5 cursor-pointer text-tprimary-600 hover:text-tprimary transition-colors"
-          >
-            <i class="mdi {expanded[c.id] ? 'mdi-chevron-down' : 'mdi-chevron-right'} text-base"></i>
-          </button>
-        </div>
-        {#if expanded[c.id]}
-          <div class="flex flex-col gap-0.5 pl-4 ml-2 my-0.5 border-l border-tprimary-900/30">
-            {#each c.entries as e (e.slug)}
-              {@const entryActive = isActive && activeEntry?.slug === e.slug}
-              <button
-                onclick={() => onentry(c, e)}
-                class="block w-full text-left px-2 py-0.5 rounded text-sm transition-colors cursor-pointer truncate {entryActive
-                  ? 'text-tprimary bg-background-700/60 font-semibold'
-                  : 'text-tprimary-500 hover:text-tprimary-100 hover:bg-background-800/30'}"
-              >
-                {e.name}
-              </button>
-            {/each}
+        <div>
+          <div class="flex items-center rounded transition-colors {isActive ? 'bg-background-800/40' : 'hover:bg-background-800/20'}">
+            <button onclick={() => oncollection(c)} class="flex items-center gap-2.5 flex-1 min-w-0 px-2 py-1.5 text-left cursor-pointer">
+              <span class="flex items-center justify-center w-6 h-6 rounded-md bg-background-700/50 shrink-0 transition-colors {isActive ? theme.accent : 'text-tprimary-600'}">
+                {#if c.icon}
+                  <i class="mdi mdi-{c.icon} text-sm"></i>
+                {:else}
+                  <i class="mdi mdi-book-outline text-sm"></i>
+                {/if}
+              </span>
+              <span class="text-sm font-cinzel uppercase tracking-wider truncate {isActive ? 'text-tprimary' : 'text-tprimary-400 hover:text-tprimary-100'}">{c.name}</span>
+            </button>
+            <button
+              onclick={() => toggle(c.id)}
+              aria-label={expanded[c.id] ? `Collapse ${c.name}` : `Expand ${c.name}`}
+              class="px-2 py-1.5 cursor-pointer text-tprimary-600 hover:text-tprimary transition-colors"
+            >
+              <i class="mdi mdi-chevron-right text-base transition-transform duration-200 {expanded[c.id] ? 'rotate-90' : ''}"></i>
+            </button>
           </div>
-        {/if}
+          {#if expanded[c.id]}
+            <div class="flex flex-col gap-0.5 pl-4 ml-2 my-0.5 border-l border-tprimary-900/30" transition:slide|local={{ duration: 180 }}>
+              {#each c.entries as e (e.slug)}
+                {@const entryActive = isActive && activeEntry?.slug === e.slug}
+                <button
+                  onclick={() => onentry(c, e)}
+                  class="block w-full text-left px-2.5 py-1 rounded text-sm transition-all cursor-pointer truncate {entryActive
+                    ? 'text-tprimary bg-background-700/60 font-semibold'
+                    : 'text-tprimary-500 hover:text-tprimary-100 hover:bg-background-800/30'}"
+                  style={entryActive ? `box-shadow: inset 2px 0 0 0 ${theme.accentDotVar}` : ''}
+                >
+                  {e.name}
+                </button>
+              {/each}
+            </div>
+          {/if}
+        </div>
       {/each}
     </div>
   </nav>
+
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 z-10 fade-bottom"></div>
 </aside>
+
+<style>
+  .fade-bottom {
+    background: linear-gradient(to bottom, transparent, var(--color-background-900));
+  }
+</style>

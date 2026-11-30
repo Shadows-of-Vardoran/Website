@@ -75,6 +75,18 @@
     goto(`${resolve('/codex')}?page=${c.id}/${slug}${tab === 'leveling' ? '&tab=leveling' : ''}`);
   }
 
+  // Opens a random entry from any collection.
+  function navigateToRandom() {
+    if (!manifest) return;
+    const pool: { c: CodexCollection; e: CodexEntry }[] = [];
+    for (const c of manifest.collections) {
+      for (const e of c.entries) pool.push({ c, e });
+    }
+    if (pool.length === 0) return;
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    navigateToEntry(pick.c, pick.e);
+  }
+
   // Reset the content scroll and close the mobile drawer whenever the
   // selection changes, including through back and forward navigation.
   let lastSelection = '';
@@ -97,21 +109,42 @@
 </script>
 
 <div class="flex flex-col h-full w-full bg-background-900/50 overflow-hidden">
-  <!-- Top strip: navigation toggle plus the search bar. Phase 2 wires the input. -->
-  <div class="flex items-center gap-3 px-8 max-md:px-4 pt-4 shrink-0">
-    <button onclick={() => (sidebarOpen = !sidebarOpen)} class="lg:hidden text-tprimary hover:text-tprimary-200 cursor-pointer p-1" aria-label="Toggle Codex navigation">
+  <!-- Top strip: navigation toggle, the search bar, and page utilities. Phase 2 wires the input. -->
+  <div class="flex items-center gap-3 pl-3 pr-8 max-md:pr-4 pt-3 pb-3 shrink-0 border-b border-tprimary-900/20">
+    <button
+      onclick={() => (sidebarOpen = !sidebarOpen)}
+      class="lg:hidden text-tprimary hover:text-tprimary-200 hover:bg-background-800/50 rounded-md p-1.5 cursor-pointer transition-colors"
+      aria-label="Toggle Codex navigation"
+    >
       <i class="mdi mdi-menu text-2xl"></i>
     </button>
-    <div class="relative flex-1 max-w-3xl">
-      <i class="mdi mdi-magnify absolute left-3 top-1/2 -translate-y-1/2 text-tprimary-600 pointer-events-none text-lg"></i>
+    <div class="relative w-full max-w-3xl">
+      <i class="mdi mdi-magnify absolute left-2.5 top-1/2 -translate-y-1/2 text-tprimary-600 pointer-events-none"></i>
       <!-- Phase 2 wires this stub into the global search modal. It is disabled on purpose. -->
       <input
         type="text"
         disabled
         placeholder="Search the Codex (coming soon)"
-        class="w-full pl-10 pr-4 py-2 rounded-lg bg-background-800/70 border border-tprimary-900/40 text-tprimary placeholder:text-tprimary-800 cursor-not-allowed opacity-70 focus:outline-none"
+        class="w-full pl-9 pr-16 py-1.5 text-sm rounded bg-background-900/70 border border-tprimary-900/50 text-tprimary placeholder:text-tprimary-700 cursor-not-allowed focus:outline-none transition-colors"
       />
+      <span class="hidden md:flex absolute right-2 top-1/2 -translate-y-1/2 items-center gap-1 pointer-events-none select-none">
+        <kbd class="px-1.5 py-0.5 rounded-sm border border-tprimary-900/50 bg-background-800/60 text-[0.65rem] leading-none font-mono text-tprimary-500">Ctrl</kbd>
+        <kbd class="px-1.5 py-0.5 rounded-sm border border-tprimary-900/50 bg-background-800/60 text-[0.65rem] leading-none font-mono text-tprimary-500">K</kbd>
+      </span>
     </div>
+
+    <div class="grow"></div>
+
+    <!-- Page utilities. -->
+    <button
+      onclick={navigateToRandom}
+      class="flex items-center gap-1.5 px-2.5 py-1.5 rounded border border-tprimary-900/40 bg-background-900/70 hover:bg-tprimary-900/50 text-tprimary-300 text-sm font-cinzel uppercase tracking-wider hover:text-tprimary transition-colors cursor-pointer"
+      aria-label="Open a random Codex entry"
+      title="Open a random Codex entry"
+    >
+      <i class="mdi mdi-dice-d20 text-base"></i>
+      <span class="max-md:hidden">Random</span>
+    </button>
   </div>
 
   <div class="flex flex-1 min-h-0 overflow-hidden">
