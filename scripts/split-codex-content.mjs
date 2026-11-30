@@ -23,8 +23,9 @@ const STATUS_NOTE = 'Season 3 has concluded. This lore carries forward into Seas
 // Rendered below the race cards on the season 3 page. Appended to the races intro.
 const RACES_HYBRIDS_NOTE = 'Hybrids between the races are not allowed this season.';
 
-// UI filler joke entry. Its file is written, but it is kept out of the manifest.
-// Owner decision, 2026-11-29: keep it out of the Codex.
+// UI filler joke entry. Its section stays in the order array because the source
+// still holds it, but no file is written and it is kept out of the manifest.
+// Owner decision, 2026-11-29: keep it out of the Codex and do not write its file.
 const FILLER_NATION_SLUG = 'i-dont-like-empty-ui-spaces';
 
 // Slug plus the source JSON record name used to look up card metadata.
@@ -334,8 +335,8 @@ async function main() {
   for (let i = 0; i < NATIONS.length; i++) {
     const [slug, name] = NATIONS[i];
     const record = readJsonByName(nationsJson, 'nations.json', name);
-    queue(`nations/${slug}.md`, nationSections[slug]);
     if (slug === FILLER_NATION_SLUG) continue;
+    queue(`nations/${slug}.md`, nationSections[slug]);
     const entry = entryBase(slug, record, i + 1);
     if (slug === 'vardoran') entry.featured = true;
     if (slug === 'miscellaneous-regions') entry.wide = true;
@@ -485,7 +486,7 @@ async function main() {
     total += c.entries.length;
   }
   console.log(`  total: ${total}`);
-  console.log(`  excluded from manifest: nations/${FILLER_NATION_SLUG} (file written, owner decision 2026-11-29)`);
+  console.log(`  excluded from manifest: nations/${FILLER_NATION_SLUG} (no file written, owner decision 2026-11-29)`);
 
   console.log(`\nLink rewrites (${rewrites.length}):`);
   for (const r of rewrites) console.log(`  ${r}`);
