@@ -245,12 +245,12 @@
     <button class="absolute inset-0 bg-black/70 backdrop-blur-[2px] cursor-default" onclick={close} aria-label="Close search" tabindex="-1"></button>
 
     <div
-      class="relative w-full max-w-2xl max-h-[70vh] max-md:max-h-[85vh] flex flex-col rounded-lg border border-tprimary-900/50 bg-background-900/95 shadow-2xl shadow-black/60"
+      class="relative w-full max-w-2xl max-h-[70vh] max-md:max-h-[85vh] flex flex-col rounded-lg border border-tprimary-900/20 bg-background-900/95 shadow-2xl shadow-black/60"
       role="dialog"
       aria-modal="true"
       aria-label="Search the Codex"
     >
-      <div class="flex items-center gap-2 px-4 py-3 border-b border-tprimary-900/40 shrink-0">
+      <div class="flex items-center gap-2 px-4 py-3 border-b border-tprimary-900/15 shrink-0">
         <i class="mdi mdi-magnify text-xl text-tprimary-500"></i>
         <input
           bind:this={inputEl}
@@ -263,7 +263,7 @@
           spellcheck="false"
           class="flex-1 bg-transparent text-tprimary placeholder:text-tprimary-700 focus:outline-none text-base"
         />
-        <kbd class="hidden md:inline px-1.5 py-0.5 rounded-sm border border-tprimary-900/50 bg-background-800/60 text-[0.65rem] leading-none font-mono text-tprimary-500">Esc</kbd>
+        <kbd class="hidden md:inline px-1.5 py-0.5 rounded-sm border border-tprimary-900/25 bg-background-800/60 text-[0.65rem] leading-none font-mono text-tprimary-500">Esc</kbd>
       </div>
 
       <div bind:this={listEl} class="overflow-y-auto scrollbar-hidden flex-1 min-h-0 py-2">
@@ -307,7 +307,7 @@
         {/if}
       </div>
 
-      <div class="hidden md:flex items-center gap-4 px-4 py-2 border-t border-tprimary-900/40 text-[0.7rem] text-tprimary-600 shrink-0">
+      <div class="hidden md:flex items-center gap-4 px-4 py-2 border-t border-tprimary-900/15 text-[0.7rem] text-tprimary-600 shrink-0">
         <span><kbd class="font-mono">Up</kbd> <kbd class="font-mono">Down</kbd> to move</span>
         <span><kbd class="font-mono">Enter</kbd> to open</span>
         <span><kbd class="font-mono">Esc</kbd> to close</span>

@@ -125,23 +125,21 @@
     >
       <i class="mdi mdi-menu text-2xl"></i>
     </button>
-    <div class="relative w-full max-w-3xl">
-      <i class="mdi mdi-magnify absolute left-2.5 top-1/2 -translate-y-1/2 text-tprimary-600 pointer-events-none"></i>
-      <!-- Read only focus target. Focus or click opens the global search modal. -->
-      <input
-        type="text"
-        readonly
-        onfocus={() => openSearch()}
-        onclick={() => openSearch()}
-        placeholder="Search the Codex"
-        aria-label="Search the Codex"
-        class="w-full pl-9 pr-16 py-1.5 text-sm rounded bg-background-900/70 border border-tprimary-900/50 text-tprimary placeholder:text-tprimary-700 cursor-pointer hover:border-tprimary-700 focus:outline-none transition-colors"
-      />
-      <span class="hidden md:flex absolute right-2 top-1/2 -translate-y-1/2 items-center gap-1 pointer-events-none select-none">
-        <kbd class="px-1.5 py-0.5 rounded-sm border border-tprimary-900/50 bg-background-800/60 text-[0.65rem] leading-none font-mono text-tprimary-500">Ctrl</kbd>
-        <kbd class="px-1.5 py-0.5 rounded-sm border border-tprimary-900/50 bg-background-800/60 text-[0.65rem] leading-none font-mono text-tprimary-500">K</kbd>
+    <!-- Opens the global search modal. A button, not a text field, because you type in the modal. -->
+    <button
+      type="button"
+      onclick={() => openSearch()}
+      aria-label="Search the Codex"
+      class="group flex items-center gap-2 w-full max-w-3xl px-2.5 py-1.5 rounded border border-tprimary-900/20 bg-background-900/70 hover:bg-tprimary-900/30 hover:border-tprimary-900/40 text-tprimary-500 hover:text-tprimary-200 text-sm cursor-pointer transition-colors"
+    >
+      <i class="mdi mdi-magnify text-base text-tprimary-600 group-hover:text-tprimary-300 transition-colors"></i>
+      <span class="font-cinzel uppercase tracking-wider">Search the Codex</span>
+      <span class="grow"></span>
+      <span class="hidden md:flex items-center gap-1 select-none">
+        <kbd class="px-1.5 py-0.5 rounded-sm border border-tprimary-900/25 bg-background-800/60 text-[0.65rem] leading-none font-mono text-tprimary-500">Ctrl</kbd>
+        <kbd class="px-1.5 py-0.5 rounded-sm border border-tprimary-900/25 bg-background-800/60 text-[0.65rem] leading-none font-mono text-tprimary-500">K</kbd>
       </span>
-    </div>
+    </button>
 
     <div class="grow"></div>
 
