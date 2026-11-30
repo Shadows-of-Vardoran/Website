@@ -64,19 +64,27 @@ function stripHtml(text) {
   );
 }
 
+// Same pattern as WIKI_LINK_PATTERN in src/lib/useMarked.ts. Keep the two in step.
+const WIKI_LINK_PATTERN = /\[\[([^[\]|\n]+?)(?:\|([^[\]\n]+?))?\]\]/g;
+
 // Removes the markdown syntax that would only add noise to the text and snippets.
 function stripMarkdown(text) {
-  return text
-    .replace(/^\s*>\s*\[![a-z]+\]\s*$/gim, ' ')
-    .replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1')
-    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
-    .replace(/^\s{0,3}#{1,6}\s+/gm, '')
-    .replace(/^\s*>\s?/gm, '')
-    .replace(/^\s*(?:[-*+]|\d+\.)\s+/gm, '')
-    .replace(/^\s*\|?\s*:?-{3,}:?\s*(?:\|\s*:?-{3,}:?\s*)*\|?\s*$/gm, ' ')
-    .replace(/^\s*(?:-{3,}|\*{3,}|_{3,})\s*$/gm, ' ')
-    .replace(/\|/g, ' ')
-    .replace(/(\*\*|__|\*|`+|~~)/g, '');
+  return (
+    text
+      // [[Name]] and [[Name|Display Text]] keep only the text the reader sees.
+      // This runs before the pipe removal below.
+      .replace(WIKI_LINK_PATTERN, (_match, target, display) => (display ?? target).trim())
+      .replace(/^\s*>\s*\[![a-z]+\]\s*$/gim, ' ')
+      .replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1')
+      .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+      .replace(/^\s{0,3}#{1,6}\s+/gm, '')
+      .replace(/^\s*>\s?/gm, '')
+      .replace(/^\s*(?:[-*+]|\d+\.)\s+/gm, '')
+      .replace(/^\s*\|?\s*:?-{3,}:?\s*(?:\|\s*:?-{3,}:?\s*)*\|?\s*$/gm, ' ')
+      .replace(/^\s*(?:-{3,}|\*{3,}|_{3,})\s*$/gm, ' ')
+      .replace(/\|/g, ' ')
+      .replace(/(\*\*|__|\*|`+|~~)/g, '')
+  );
 }
 
 function collapse(text) {
