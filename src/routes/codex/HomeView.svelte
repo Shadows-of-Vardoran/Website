@@ -15,10 +15,12 @@
   } = $props();
 
   // Collection descriptions are short markdown blocks. Tiles show them as
-  // plain text so the HTML does not fight the card layout.
+  // plain text so the HTML does not fight the card layout. Wiki links show
+  // their display text.
   function tileDescription(collection: CodexCollection): string {
     if (!collection.description) return '';
     return collection.description
+      .replace(/\[\[([^[\]|\n]+?)(?:\|([^[\]\n]+?))?\]\]/g, (_m, target: string, display?: string) => (display ?? target).trim())
       .replace(/<[^>]+>/g, ' ')
       .replace(/\s+/g, ' ')
       .trim();

@@ -214,6 +214,51 @@ body {
     }
   }
 
+  /* > [!FUNFACT] and > [!HOTSPOT] callouts. They copy the inline Fun Fact boxes
+     in the nation content, a gradient bar on the left and large text beside it.
+     The fun fact bar takes the entry accent from --dot-color. The hotspot bar is amber. */
+  .markdown-alert-funfact,
+  .markdown-alert-hotspot {
+    --callout-color: var(--dot-color, var(--color-tprimary-500));
+    position: relative;
+    margin: 0.5rem 0;
+    padding-left: 1.75rem;
+
+    &::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 0.75rem;
+      border-radius: 0.25rem;
+      border: 1px solid color-mix(in srgb, var(--callout-color) 30%, transparent);
+      background: linear-gradient(to bottom, color-mix(in srgb, var(--callout-color) 60%, transparent), color-mix(in srgb, var(--callout-color) 25%, black));
+    }
+
+    .markdown-alert-title {
+      background: none;
+      color: var(--callout-color);
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin: 0;
+      padding: 0 0.5rem;
+    }
+
+    .markdown-alert-title .mdi {
+      font-size: 1.1rem;
+    }
+
+    p {
+      font-size: 1.2rem;
+    }
+  }
+
+  .markdown-alert-hotspot {
+    --callout-color: var(--color-amber-400);
+  }
+
   summary {
     background: var(--color-background-800);
     border-top-right-radius: 0.25rem;

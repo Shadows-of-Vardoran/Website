@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { fetchContent } from '$lib/fetchContent';
-  import { useMarked } from '$lib/useMarked';
+  import { useMarked, type WikiLinkMap } from '$lib/useMarked';
   import { applyCommandHighlight } from '$lib/codex/highlight';
   import type { CodexCollection } from '$lib/codex/types';
 
@@ -14,12 +14,14 @@
     collection,
     selectedSlug,
     highlightQuery = '',
+    wikiLinks,
     onnavigate,
   }: {
     collection: CodexCollection;
     selectedSlug: string | undefined;
     // Search handoff from the global search modal, the ?q= param.
     highlightQuery?: string;
+    wikiLinks?: WikiLinkMap;
     onnavigate: (slug: string) => void;
   } = $props();
 
@@ -72,7 +74,7 @@
         if (!res.ok) return;
         const text = await res.text();
         raw[entry.slug] = text;
-        html[entry.slug] = await parse(text);
+        html[entry.slug] = await parse(text, { wikiLinks });
       })
     );
     rawBySlug = raw;

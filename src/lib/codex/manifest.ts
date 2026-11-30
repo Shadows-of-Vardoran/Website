@@ -1,4 +1,6 @@
+import { resolve } from '$app/paths';
 import { fetchContent } from '$lib/fetchContent';
+import type { WikiLinkMap } from '$lib/useMarked';
 import type { CodexCollection, CodexEntry, CodexManifest } from './types';
 
 const MANIFEST_PATH = 'codex/collections.json';
@@ -28,6 +30,55 @@ export function findCollection(manifest: CodexManifest, id: string): CodexCollec
 
 export function findEntry(collection: CodexCollection, slug: string): CodexEntry | undefined {
   return collection.entries.find((e) => e.slug === slug);
+}
+
+// The Codex URL of one entry. Every collection layout uses this form.
+export function entryHref(collectionId: string, slug: string): string {
+  return `${resolve('/codex')}?page=${collectionId}/${slug}`;
+}
+
+// Builds the wiki link map for parse(). Keys are lowercased. Each entry is
+// reachable by its 'collection/slug' path, its name, and its aliases. When two
+// entries share a name or alias, the first in manifest order wins, and entry
+// names always win over aliases.
+export function buildWikiRegistry(manifest: CodexManifest): WikiLinkMap {
+  const registry: WikiLinkMap = new Map();
+  const add = (key: string, href: string) => {
+    const k = key.trim().toLowerCase();
+    if (k && !registry.has(k)) registry.set(k, href);
+  };
+  for (const c of manifest.collections) {
+    for (const e of c.entries) add(`${c.id}/${e.slug}`, entryHref(c.id, e.slug));
+  }
+  for (const c of manifest.collections) {
+    for (const e of c.entries) add(e.name, entryHref(c.id, e.slug));
+  }
+  for (const c of manifest.collections) {
+    for (const e of c.entries) for (const alias of e.aliases ?? []) add(alias, entryHref(c.id, e.slug));
+  }
+  return registry;
+}
+
+export interface ResolvedEntry {
+  collection: CodexCollection;
+  entry: CodexEntry;
+}
+
+// Resolves 'collection/slug' references, for example an entry's related list.
+// A reference that does not resolve logs a warning and is skipped.
+export function resolveEntryRefs(manifest: CodexManifest, refs: string[] | undefined, where: string): ResolvedEntry[] {
+  const resolved: ResolvedEntry[] = [];
+  for (const ref of refs ?? []) {
+    const slash = ref.indexOf('/');
+    const collection = slash > 0 ? findCollection(manifest, ref.slice(0, slash)) : undefined;
+    const entry = collection ? findEntry(collection, ref.slice(slash + 1)) : undefined;
+    if (!collection || !entry) {
+      console.warn(`[codex] ${where} has an unknown reference '${ref}'. Use the form 'collection/slug'. Skipped.`);
+      continue;
+    }
+    resolved.push({ collection, entry });
+  }
+  return resolved;
 }
 
 async function load(): Promise<CodexManifest | null> {

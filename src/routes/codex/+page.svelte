@@ -6,8 +6,9 @@
   import ScrollIndicator from '$lib/components/ScrollIndicator.svelte';
   import { fetchContent } from '$lib/fetchContent';
   import { useMarked } from '$lib/useMarked';
-  import { loadManifest } from '$lib/codex/manifest';
+  import { buildWikiRegistry, entryHref, loadManifest } from '$lib/codex/manifest';
   import { openSearch } from '$lib/codex/search.svelte';
+  import Breadcrumbs from '$lib/codex/components/Breadcrumbs.svelte';
   import Sidebar from './Sidebar.svelte';
   import HomeView from './HomeView.svelte';
   import CollectionView from './CollectionView.svelte';
@@ -61,6 +62,9 @@
     return collection.entries.find((e) => e.slug === selection.entrySlug) ?? null;
   });
 
+  // Wiki link targets for every parse call in the Codex views.
+  let wikiLinks = $derived(manifest ? buildWikiRegistry(manifest) : undefined);
+
   let layout = $derived(collection?.layout ?? 'grid');
   let loadFailed = $derived(!loading && manifest === null);
   let collectionNotFound = $derived(!loading && manifest !== null && selection.collectionId !== undefined && collection === null);
@@ -75,7 +79,7 @@
   }
 
   function navigateToEntry(c: CodexCollection, e: CodexEntry) {
-    goto(`${resolve('/codex')}?page=${c.id}/${e.slug}`);
+    goto(entryHref(c.id, e.slug));
   }
 
   function navigateToSpec(c: CodexCollection, slug: string, tab: 'description' | 'leveling') {
@@ -107,10 +111,36 @@
     if (el) el.scrollTop = 0;
   });
 
+  // A plain click on a wiki stub opens the search modal with the stub name and
+  // stays on the page. Modified clicks keep the normal link behavior. This is a
+  // direct listener, so it runs before the SvelteKit router sees the click.
+  $effect(() => {
+    const el = scrollElement;
+    if (!el) return;
+    const onclick = (e: MouseEvent) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const stub = (e.target as Element | null)?.closest?.('a.wiki-stub');
+      if (!(stub instanceof HTMLAnchorElement) || !el.contains(stub)) return;
+      e.preventDefault();
+      openSearch(stub.dataset.wikiStub ?? stub.textContent?.trim() ?? '');
+    };
+    el.addEventListener('click', onclick);
+    return () => el.removeEventListener('click', onclick);
+  });
+
+  // The home view with ?q= opens the search modal with that query. Wiki stub
+  // links use this form, so a shared or middle clicked stub still searches.
+  let lastHomeQuery = '';
+  $effect(() => {
+    const key = !loading && manifest && selection.collectionId === undefined ? highlightQuery : '';
+    if (key && key !== lastHomeQuery) openSearch(key);
+    lastHomeQuery = key;
+  });
+
   onMount(async () => {
     const [m, hubRes] = await Promise.all([loadManifest(), fetchContent('codex/_hub.md')]);
     manifest = m;
-    if (hubRes.ok) hubHtml = await parse(await hubRes.text());
+    if (hubRes.ok) hubHtml = await parse(await hubRes.text(), { wikiLinks: m ? buildWikiRegistry(m) : undefined });
     loading = false;
   });
 </script>
@@ -200,19 +230,30 @@
         {:else if collection}
           {@const col = collection}
           {#if layout === 'picker'}
+            <Breadcrumbs collection={col} {entry} onhome={navigateToHome} oncollection={navigateToCollection} />
             {#key col.id}
-              <PickerLayout collection={col} selectedSlug={entry?.slug} tab={tabParam} {highlightQuery} onnavigate={(slug, tab) => navigateToSpec(col, slug, tab)} />
+              <PickerLayout collection={col} selectedSlug={entry?.slug} tab={tabParam} {highlightQuery} {wikiLinks} onnavigate={(slug, tab) => navigateToSpec(col, slug, tab)} />
             {/key}
           {:else if layout === 'tabs'}
+            <Breadcrumbs collection={col} {entry} onhome={navigateToHome} oncollection={navigateToCollection} />
             {#key col.id}
-              <TabsLayout collection={col} selectedSlug={entry?.slug} {highlightQuery} onnavigate={(slug) => goto(`${resolve('/codex')}?page=${col.id}/${slug}`)} />
+              <TabsLayout collection={col} selectedSlug={entry?.slug} {highlightQuery} {wikiLinks} onnavigate={(slug) => goto(entryHref(col.id, slug))} />
             {/key}
-          {:else if entry}
-            {@const ent = entry}
-            <EntryArticle collection={col} entry={ent} {highlightQuery} onhome={navigateToHome} oncollection={navigateToCollection} />
+          {:else if entry && manifest}
+            <EntryArticle
+              {manifest}
+              collection={col}
+              {entry}
+              {highlightQuery}
+              {wikiLinks}
+              {scrollElement}
+              onhome={navigateToHome}
+              oncollection={navigateToCollection}
+              onentry={navigateToEntry}
+            />
           {:else}
             {#key col.id}
-              <CollectionView collection={col} onentry={navigateToEntry} />
+              <CollectionView collection={col} {wikiLinks} onentry={navigateToEntry} />
             {/key}
           {/if}
         {:else if manifest}
@@ -235,5 +276,18 @@
     color: inherit;
     border-radius: 0.15rem;
     padding: 0 0.1rem;
+  }
+
+  /* Wiki links to entries that are not written yet. The dashed underline is the
+     usual wiki sign for a missing page. */
+  :global(.marked a.wiki-stub) {
+    color: var(--color-tprimary-400);
+    text-decoration: underline dashed;
+    text-underline-offset: 0.2em;
+  }
+
+  :global(.marked a.wiki-stub:hover) {
+    color: var(--color-tprimary-200);
+    text-decoration: underline dashed;
   }
 </style>

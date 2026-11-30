@@ -1,14 +1,22 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { fetchContent } from '$lib/fetchContent';
-  import { useMarked } from '$lib/useMarked';
+  import { useMarked, type WikiLinkMap } from '$lib/useMarked';
   import EntryCard from '$lib/codex/components/EntryCard.svelte';
   import type { CodexCollection, CodexEntry } from '$lib/codex/types';
 
   // Collection landing view. Shows the description, the optional _intro.md
   // block, and the entry cards. The parent remounts this component when the
   // collection changes, so onMount handles the loading.
-  let { collection, onentry }: { collection: CodexCollection; onentry: (c: CodexCollection, e: CodexEntry) => void } = $props();
+  let {
+    collection,
+    wikiLinks,
+    onentry,
+  }: {
+    collection: CodexCollection;
+    wikiLinks?: WikiLinkMap;
+    onentry: (c: CodexCollection, e: CodexEntry) => void;
+  } = $props();
 
   const { parse } = useMarked();
   let descriptionHtml = $state('');
@@ -20,11 +28,11 @@
 
   onMount(async () => {
     const [description, introRes] = await Promise.all([
-      collection.description ? parse(collection.description) : Promise.resolve(''),
+      collection.description ? parse(collection.description, { wikiLinks }) : Promise.resolve(''),
       fetchContent(`codex/${collection.id}/_intro.md`),
     ]);
     descriptionHtml = description;
-    if (introRes.ok) introHtml = await parse(await introRes.text());
+    if (introRes.ok) introHtml = await parse(await introRes.text(), { wikiLinks });
   });
 </script>
 

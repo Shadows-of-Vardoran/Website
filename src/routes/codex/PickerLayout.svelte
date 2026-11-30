@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { fetchContent } from '$lib/fetchContent';
-  import { useMarked } from '$lib/useMarked';
+  import { useMarked, type WikiLinkMap } from '$lib/useMarked';
   import { getTheme } from '$lib/codex/colorThemes';
   import { applyCommandHighlight } from '$lib/codex/highlight';
   import AdvancementPoolCounter from '$lib/codex/components/AdvancementPoolCounter.svelte';
@@ -17,6 +17,7 @@
     selectedSlug,
     tab,
     highlightQuery = '',
+    wikiLinks,
     onnavigate,
   }: {
     collection: CodexCollection;
@@ -24,6 +25,7 @@
     tab: 'description' | 'leveling';
     // Search handoff from the global search modal, the ?q= param.
     highlightQuery?: string;
+    wikiLinks?: WikiLinkMap;
     onnavigate: (slug: string, tab: 'description' | 'leveling') => void;
   } = $props();
 
@@ -102,7 +104,7 @@
       fetchContent(`codex/${collection.id}/_dropping.md`),
     ];
     const responses = await Promise.all(paths);
-    const html = await Promise.all(responses.map((r) => (r.ok ? r.text().then((md) => parse(md)) : Promise.resolve(''))));
+    const html = await Promise.all(responses.map((r) => (r.ok ? r.text().then((md) => parse(md, { wikiLinks })) : Promise.resolve(''))));
     [introHtml, techHtml, poolHtml, dropHtml] = html;
   });
 
@@ -114,8 +116,8 @@
     (async () => {
       const [descRes, lvlRes] = await Promise.all([fetchContent(`codex/${collection.id}/${slug}.md`), fetchContent(`codex/${collection.id}/${slug}.leveling.md`)]);
       const [description, leveling] = await Promise.all([
-        descRes.ok ? parse(await descRes.text()) : Promise.resolve(''),
-        lvlRes.ok ? parse(await lvlRes.text()) : Promise.resolve(''),
+        descRes.ok ? parse(await descRes.text(), { wikiLinks }) : Promise.resolve(''),
+        lvlRes.ok ? parse(await lvlRes.text(), { wikiLinks }) : Promise.resolve(''),
       ]);
       content[slug] = { description, leveling, hasLeveling: lvlRes.ok };
     })();
