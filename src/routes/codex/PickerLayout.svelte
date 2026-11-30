@@ -3,6 +3,7 @@
   import { fetchContent } from '$lib/fetchContent';
   import { useMarked } from '$lib/useMarked';
   import { getTheme } from '$lib/codex/colorThemes';
+  import { applyCommandHighlight } from '$lib/codex/highlight';
   import AdvancementPoolCounter from '$lib/codex/components/AdvancementPoolCounter.svelte';
   import type { CodexCollection, CodexEntry } from '$lib/codex/types';
 
@@ -15,13 +16,18 @@
     collection,
     selectedSlug,
     tab,
+    highlightQuery = '',
     onnavigate,
   }: {
     collection: CodexCollection;
     selectedSlug: string | undefined;
     tab: 'description' | 'leveling';
+    // Search handoff from the global search modal, the ?q= param.
+    highlightQuery?: string;
     onnavigate: (slug: string, tab: 'description' | 'leveling') => void;
   } = $props();
+
+  let detailBodyEl = $state<HTMLDivElement | null>(null);
 
   let introHtml = $state('');
   let techHtml = $state('');
@@ -76,6 +82,16 @@
     if (!selected) return;
     onnavigate(selected.slug, nextTab);
   }
+
+  // Highlight the search handoff terms in the active specialty panel. The keyed
+  // body element is new for each specialty, tab, and load state, so the effect
+  // runs again once the new body is in the DOM. An empty query removes all marks.
+  $effect(() => {
+    const el = detailBodyEl;
+    const query = highlightQuery;
+    if (!el) return;
+    applyCommandHighlight(el, query);
+  });
 
   // Load the four collection level blocks once.
   onMount(async () => {
@@ -211,21 +227,26 @@
         {/if}
       </div>
 
-      <div class="p-5">
-        {#if tab === 'leveling' && selectedContent && selectedContent.hasLeveling}
-          {#if selectedContent.leveling}
-            {@html selectedContent.leveling}
+      <!-- Keyed so a content change replaces the whole body element. The search
+           highlight edits the text nodes inside, and Svelte must not update an
+           {@html} block in place after that. -->
+      {#key `${selected.slug}:${tab}:${selectedContent ? 'ready' : 'loading'}`}
+        <div bind:this={detailBodyEl} class="p-5">
+          {#if tab === 'leveling' && selectedContent && selectedContent.hasLeveling}
+            {#if selectedContent.leveling}
+              {@html selectedContent.leveling}
+            {:else}
+              <div class="text-tprimary-500 italic">Leveling requirements coming soon.</div>
+            {/if}
+          {:else if selectedContent === undefined}
+            <div class="text-tprimary-500 italic animate-pulse">Loading specialty...</div>
+          {:else if selectedContent.description}
+            {@html selectedContent.description}
           {:else}
-            <div class="text-tprimary-500 italic">Leveling requirements coming soon.</div>
+            <div class="text-tprimary-500 italic">Specialty details coming soon.</div>
           {/if}
-        {:else if selectedContent === undefined}
-          <div class="text-tprimary-500 italic animate-pulse">Loading specialty...</div>
-        {:else if selectedContent.description}
-          {@html selectedContent.description}
-        {:else}
-          <div class="text-tprimary-500 italic">Specialty details coming soon.</div>
-        {/if}
-      </div>
+        </div>
+      {/key}
     </div>
   </div>
 {:else}

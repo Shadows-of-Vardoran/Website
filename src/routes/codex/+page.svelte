@@ -7,6 +7,7 @@
   import { fetchContent } from '$lib/fetchContent';
   import { useMarked } from '$lib/useMarked';
   import { loadManifest } from '$lib/codex/manifest';
+  import { openSearch } from '$lib/codex/search.svelte';
   import Sidebar from './Sidebar.svelte';
   import HomeView from './HomeView.svelte';
   import CollectionView from './CollectionView.svelte';
@@ -24,6 +25,7 @@
   //   ?page=<collection>                  collection view
   //   ?page=<collection>/<slug>            entry, specialty, or command tab
   //   &tab=leveling                       leveling tab of a specialty
+  //   &q=<query>                          search handoff, highlights matches
   const { parse } = useMarked();
 
   let loading = $state(true);
@@ -41,6 +43,11 @@
     if (!collectionId) return { collectionId: undefined, entrySlug: undefined };
     return { collectionId, entrySlug };
   });
+
+  // Search handoff from the search modal. The content views highlight these
+  // terms. Any sidebar or tab navigation builds a fresh URL without q, so the
+  // marks clear when you navigate on.
+  let highlightQuery = $derived(page.url.searchParams.get('q')?.trim() ?? '');
 
   let tabParam = $derived(page.url.searchParams.get('tab') === 'leveling' ? ('leveling' as const) : ('description' as const));
 
@@ -109,7 +116,7 @@
 </script>
 
 <div class="flex flex-col h-full w-full bg-background-900/50 overflow-hidden">
-  <!-- Top strip: navigation toggle, the search bar, and page utilities. Phase 2 wires the input. -->
+  <!-- Top strip: navigation toggle, the search bar, and page utilities. -->
   <div class="flex items-center gap-3 pl-3 pr-8 max-md:pr-4 pt-3 pb-3 shrink-0 border-b border-tprimary-900/20">
     <button
       onclick={() => (sidebarOpen = !sidebarOpen)}
@@ -120,12 +127,15 @@
     </button>
     <div class="relative w-full max-w-3xl">
       <i class="mdi mdi-magnify absolute left-2.5 top-1/2 -translate-y-1/2 text-tprimary-600 pointer-events-none"></i>
-      <!-- Phase 2 wires this stub into the global search modal. It is disabled on purpose. -->
+      <!-- Read only focus target. Focus or click opens the global search modal. -->
       <input
         type="text"
-        disabled
-        placeholder="Search the Codex (coming soon)"
-        class="w-full pl-9 pr-16 py-1.5 text-sm rounded bg-background-900/70 border border-tprimary-900/50 text-tprimary placeholder:text-tprimary-700 cursor-not-allowed focus:outline-none transition-colors"
+        readonly
+        onfocus={() => openSearch()}
+        onclick={() => openSearch()}
+        placeholder="Search the Codex"
+        aria-label="Search the Codex"
+        class="w-full pl-9 pr-16 py-1.5 text-sm rounded bg-background-900/70 border border-tprimary-900/50 text-tprimary placeholder:text-tprimary-700 cursor-pointer hover:border-tprimary-700 focus:outline-none transition-colors"
       />
       <span class="hidden md:flex absolute right-2 top-1/2 -translate-y-1/2 items-center gap-1 pointer-events-none select-none">
         <kbd class="px-1.5 py-0.5 rounded-sm border border-tprimary-900/50 bg-background-800/60 text-[0.65rem] leading-none font-mono text-tprimary-500">Ctrl</kbd>
@@ -193,15 +203,15 @@
           {@const col = collection}
           {#if layout === 'picker'}
             {#key col.id}
-              <PickerLayout collection={col} selectedSlug={entry?.slug} tab={tabParam} onnavigate={(slug, tab) => navigateToSpec(col, slug, tab)} />
+              <PickerLayout collection={col} selectedSlug={entry?.slug} tab={tabParam} {highlightQuery} onnavigate={(slug, tab) => navigateToSpec(col, slug, tab)} />
             {/key}
           {:else if layout === 'tabs'}
             {#key col.id}
-              <TabsLayout collection={col} selectedSlug={entry?.slug} onnavigate={(slug) => goto(`${resolve('/codex')}?page=${col.id}/${slug}`)} />
+              <TabsLayout collection={col} selectedSlug={entry?.slug} {highlightQuery} onnavigate={(slug) => goto(`${resolve('/codex')}?page=${col.id}/${slug}`)} />
             {/key}
           {:else if entry}
             {@const ent = entry}
-            <EntryArticle collection={col} entry={ent} onhome={navigateToHome} oncollection={navigateToCollection} />
+            <EntryArticle collection={col} entry={ent} {highlightQuery} onhome={navigateToHome} oncollection={navigateToCollection} />
           {:else}
             {#key col.id}
               <CollectionView collection={col} onentry={navigateToEntry} />
@@ -218,3 +228,14 @@
     </main>
   </div>
 </div>
+
+<style>
+  /* Marks from the shared helpers in $lib/codex/highlight.ts. Used by the search
+     handoff and by the commands tab filter. */
+  :global(.search-highlight) {
+    background-color: color-mix(in srgb, var(--color-teal-700) 35%, transparent);
+    color: inherit;
+    border-radius: 0.15rem;
+    padding: 0 0.1rem;
+  }
+</style>

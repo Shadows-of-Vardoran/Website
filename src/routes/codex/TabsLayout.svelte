@@ -13,10 +13,13 @@
   let {
     collection,
     selectedSlug,
+    highlightQuery = '',
     onnavigate,
   }: {
     collection: CodexCollection;
     selectedSlug: string | undefined;
+    // Search handoff from the global search modal, the ?q= param.
+    highlightQuery?: string;
     onnavigate: (slug: string) => void;
   } = $props();
 
@@ -50,9 +53,11 @@
     onnavigate(slug);
   }
 
+  // The tab filter box wins while it has text. Otherwise the search handoff
+  // query highlights the active tab. An empty query removes all marks.
   $effect(() => {
     const el = commandContentEl;
-    const query = commandSearch;
+    const query = commandSearch.trim() ? commandSearch : highlightQuery;
     if (!el) return;
     applyCommandHighlight(el, query);
   });
@@ -130,12 +135,3 @@
     {/each}
   </div>
 </div>
-
-<style>
-  :global(.search-highlight) {
-    background-color: color-mix(in srgb, var(--color-teal-700) 35%, transparent);
-    color: inherit;
-    border-radius: 0.15rem;
-    padding: 0 0.1rem;
-  }
-</style>

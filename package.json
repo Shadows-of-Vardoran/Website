@@ -3,14 +3,16 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
+    "predev": "yarn gen:codex",
     "dev": "vite dev",
-    "build": "vite build",
+    "build": "yarn gen:codex && vite build",
     "preview": "vite preview",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
     "lint": "prettier --check . && eslint .",
     "format": "prettier --write .",
-    "gen:commands": "node scripts/generate-commands.mjs"
+    "gen:commands": "node scripts/generate-commands.mjs",
+    "gen:codex": "node scripts/generate-codex-index.mjs"
   },
   "dependencies": {
     "@codemirror/commands": "^6.10.3",
@@ -33,6 +35,7 @@
     "lodash": "^4.17.21",
     "marked": "^17.0.0",
     "marked-alert": "^2.1.2",
+    "minisearch": "^7.2.0",
     "mitt": "^3.0.1",
     "moment": "^2.30.1",
     "photoswipe": "^5.4.4",

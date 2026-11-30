@@ -2,6 +2,7 @@
   import { fetchContent } from '$lib/fetchContent';
   import { useMarked } from '$lib/useMarked';
   import { getTheme } from '$lib/codex/colorThemes';
+  import { applyCommandHighlight } from '$lib/codex/highlight';
   import type { CodexCollection, CodexEntry } from '$lib/codex/types';
 
   // Single entry article. Stays mounted while the owner browses within the
@@ -9,17 +10,29 @@
   let {
     collection,
     entry,
+    highlightQuery = '',
     onhome,
     oncollection,
   }: {
     collection: CodexCollection;
     entry: CodexEntry;
+    // Search handoff from the global search modal, the ?q= param.
+    highlightQuery?: string;
     onhome: () => void;
     oncollection: (c: CodexCollection) => void;
   } = $props();
 
   const { parse } = useMarked();
   let bodyHtml = $state('');
+  let bodyEl = $state<HTMLDivElement | null>(null);
+
+  // Runs after the body renders. An empty query removes all marks.
+  $effect(() => {
+    const el = bodyEl;
+    const query = highlightQuery;
+    if (!el || !bodyHtml) return;
+    applyCommandHighlight(el, query);
+  });
   let fileMissing = $state(false);
   let theme = $derived(getTheme(entry.colorKey ?? 'slate'));
 
@@ -54,7 +67,7 @@
       <div class="text-lg text-tprimary-400 italic mb-6">{entry.tagline}</div>
     {/if}
     {#if bodyHtml}
-      <div class="text-tprimary-200 leading-relaxed" style="--dot-color: {theme.accentDotVar}">{@html bodyHtml}</div>
+      <div bind:this={bodyEl} class="text-tprimary-200 leading-relaxed" style="--dot-color: {theme.accentDotVar}">{@html bodyHtml}</div>
     {:else if fileMissing}
       <div class="text-tprimary-500 italic">This entry has no written content yet.</div>
     {:else}

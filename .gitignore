@@ -7,6 +7,9 @@ docs
 /.svelte-kit
 /build
 
+# Generated Codex search index, built by `yarn gen:codex`
+/static/content/codex/search-index.json
+
 # OS
 .DS_Store
 Thumbs.db

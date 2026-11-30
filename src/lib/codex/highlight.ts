@@ -1,6 +1,6 @@
-// Search highlight helpers for command tab content. Ported from
-// src/routes/season-3/+page.svelte. The matching <mark class="search-highlight">
-// style lives in the codex commands browse page.
+// Search highlight helpers. Ported from src/routes/season-3/+page.svelte. The
+// commands tab filter and the search handoff (?q=) both use them. The matching
+// <mark class="search-highlight"> style lives in src/routes/codex/+page.svelte.
 
 export function applyCommandHighlight(el: HTMLElement, query: string) {
   el.querySelectorAll('mark.search-highlight').forEach((mark) => {
