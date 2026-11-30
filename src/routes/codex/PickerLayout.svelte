@@ -5,9 +5,10 @@
   import { getTheme } from '$lib/codex/colorThemes';
   import { applyCommandHighlight } from '$lib/codex/highlight';
   import AdvancementPoolCounter from '$lib/codex/components/AdvancementPoolCounter.svelte';
+  import { groupEntries } from '$lib/codex/manifest';
   import type { CodexCollection, CodexEntry } from '$lib/codex/types';
 
-  // Specialties style two panel layout. The entry list groups by category,
+  // Specialties style two panel layout. The entry list groups by entry group,
   // the detail panel reads {slug}.md and {slug}.leveling.md lazily. The parent
   // owns the URL, so all selection changes flow out through onnavigate.
   const { parse } = useMarked();
@@ -43,31 +44,16 @@
   }
   let content = $state<Record<string, SpecContent | undefined>>({});
 
-  let groups = $derived.by(() => {
-    const order: string[] = [];
-    const map = new Map<string, CodexEntry[]>();
-    for (const e of collection.entries) {
-      const cat = e.category ?? 'other';
-      if (!map.has(cat)) {
-        map.set(cat, []);
-        order.push(cat);
-      }
-      map.get(cat)!.push(e);
-    }
-    return order.map((category) => ({ category, entries: map.get(category)! }));
-  });
+  let groups = $derived(groupEntries(collection));
 
   let selected = $derived(collection.entries.find((e) => e.slug === selectedSlug) ?? collection.entries[0]);
   let selectedTheme = $derived(getTheme(selected?.colorKey ?? 'slate'));
   let selectedContent = $derived(selected ? content[selected.slug] : undefined);
+  let selectedGroup = $derived(collection.entryGroups?.find((g) => g.id === selected?.group));
 
-  function categoryLabel(category: string): string {
-    return category.charAt(0).toUpperCase() + category.slice(1);
-  }
-
-  function categoryBadge(category: string | undefined): string {
-    if (category === 'magical') return 'bg-cyan-900/40 text-cyan-300';
-    if (category === 'profession') return 'bg-amber-900/40 text-amber-300';
+  function groupBadge(groupId: string): string {
+    if (groupId === 'magical') return 'bg-cyan-900/40 text-cyan-300';
+    if (groupId === 'profession') return 'bg-amber-900/40 text-amber-300';
     return 'bg-background-700/60 text-tprimary-400';
   }
 
@@ -171,11 +157,13 @@
 
 {#if collection.entries.length > 0 && selected}
   <div class="grid grid-cols-1 md:grid-cols-[220px_1fr] gap-4">
-    <!-- Left: Category lists -->
+    <!-- Left: entry group lists -->
     <div class="flex flex-col gap-3">
-      {#each groups as group (group.category)}
+      {#each groups as group (group.group?.id ?? '')}
         <div>
-          <div class="text-xs font-cinzel text-tprimary-500 uppercase tracking-wider mb-1.5">{categoryLabel(group.category)}</div>
+          {#if group.group}
+            <div class="text-xs font-cinzel text-tprimary-500 uppercase tracking-wider mb-1.5">{group.group.name}</div>
+          {/if}
           <div class="flex flex-col gap-0.5">
             {#each group.entries as spec (spec.slug)}
               {@const theme = getTheme(spec.colorKey ?? 'slate')}
@@ -203,8 +191,8 @@
           <i class="mdi mdi-{selected.icon} text-3xl leading-none {selectedTheme.accent}"></i>
         {/if}
         <span class="text-xl font-cinzel font-bold leading-none {selectedTheme.accent}">{selected.name}</span>
-        {#if selected.category}
-          <span class="text-xs font-cinzel uppercase tracking-wider px-2 py-0.5 rounded leading-none {categoryBadge(selected.category)}">{selected.category}</span>
+        {#if selectedGroup}
+          <span class="text-xs font-cinzel uppercase tracking-wider px-2 py-0.5 rounded leading-none {groupBadge(selectedGroup.id)}">{selectedGroup.name}</span>
         {/if}
       </div>
 

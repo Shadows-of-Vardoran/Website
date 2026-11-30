@@ -501,7 +501,7 @@ Specialties have three ranks. Advancing from one rank to the next means picking 
 <details open>
 <summary>Click to expand or collapse</summary>
 
-Every specialty has one master list of options on the [Season 3 page](/season-3#specialties). The same list is used whether you're going from Novice to Practicing or Proficient to Seasoned, only the point total required changes:
+Every specialty has one master list of options on the Leveling tab of its [Codex page](/codex?page=specialties). The same list is used whether you're going from Novice to Practicing or Proficient to Seasoned, only the point total required changes:
 
 - **Novice (0) to Practicing (1):** 5 points.
 - **Practicing (1) to Proficient (2):** 7 points.
@@ -583,7 +583,7 @@ A tier advancement requires a <span class="text-accent">checkpoint</span>. The m
 
 > [!EXAMPLE] You reach <span class="text-accent">Blood Magic 1</span> on day 0. That is Blood Magic's checkpoint. Any option you complete from day 0 onward can count toward Blood Magic 2's point total, no matter how much later you actually spend a banked rank-up to claim it. Once Blood Magic 2 is granted, that becomes the new checkpoint, and anything you completed before that grant, even during that same stretch, no longer counts toward Blood Magic 3. Only options completed after the new checkpoint do.
 
-Rank-ups themselves are paid for out of your <span class="text-warm">Advancement Pool</span>. See the Advancement Pool on the [Season 3 page](/season-3#specialties) for how those are earned and spent. <span class="text-warm">A specialty can only rank up again after a minimum of 3 real days have passed since its last rank-up.</span> This limit is per specialty. Different specialties can rank up on the same day. It's just the same specialty that needs 3 days between its own rank-ups.
+Rank-ups themselves are paid for out of your <span class="text-warm">Advancement Pool</span>. See the Advancement Pool on the [Specialties page of the Codex](/codex?page=specialties) for how those are earned and spent. <span class="text-warm">A specialty can only rank up again after a minimum of 3 real days have passed since its last rank-up.</span> This limit is per specialty. Different specialties can rank up on the same day. It's just the same specialty that needs 3 days between its own rank-ups.
 
 </details>
 
@@ -598,7 +598,7 @@ Dropping clears the slot completely. The specialty resets to rank 0, exactly as 
 
 If new specialties are added mid-season, dropping an existing specialty to make room for one of them always counts as a solid reason on its own.
 
-See Dropping a Specialty on the [Season 3 page](/season-3#specialties) for the full mechanic.
+See Dropping a Specialty on the [Specialties page of the Codex](/codex?page=specialties) for the full mechanic.
 
 </details>
 

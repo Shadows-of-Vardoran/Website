@@ -1,7 +1,7 @@
 import { resolve } from '$app/paths';
 import { fetchContent } from '$lib/fetchContent';
 import type { WikiLinkMap } from '$lib/useMarked';
-import type { CodexCollection, CodexEntry, CodexManifest } from './types';
+import type { CodexCollection, CodexEntry, CodexEntryGroup, CodexGroup, CodexManifest, GroupedEntries } from './types';
 
 const MANIFEST_PATH = 'codex/collections.json';
 
@@ -30,6 +30,20 @@ export function findCollection(manifest: CodexManifest, id: string): CodexCollec
 
 export function findEntry(collection: CodexCollection, slug: string): CodexEntry | undefined {
   return collection.entries.find((e) => e.slug === slug);
+}
+
+// The collections of each sidebar group, in manifest order. Groups with no
+// collections are left out.
+export function collectionsByGroup(manifest: CodexManifest): { group: CodexGroup; collections: CodexCollection[] }[] {
+  return manifest.groups.map((group) => ({ group, collections: manifest.collections.filter((c) => c.group === group.id) })).filter((g) => g.collections.length > 0);
+}
+
+// Splits a collection's entries into its entry groups, in entryGroups order.
+// Empty groups are left out. Without entryGroups, all entries go in one group
+// with a null heading.
+export function groupEntries(collection: CodexCollection, entries: CodexEntry[] = collection.entries): GroupedEntries[] {
+  if (!collection.entryGroups) return [{ group: null, entries }];
+  return collection.entryGroups.map((group) => ({ group, entries: entries.filter((e) => e.group === group.id) })).filter((g) => g.entries.length > 0);
 }
 
 // The Codex URL of one entry. Every collection layout uses this form.
@@ -132,6 +146,9 @@ function validateManifest(data: unknown): CodexManifest | null {
     return null;
   }
   const raw = data as Record<string, unknown>;
+  const groups = validateGroupList(raw.groups, 'groups');
+  if (!groups) return null;
+  const groupIds = new Set(groups.map((g) => g.id));
   if (!Array.isArray(raw.collections)) {
     malformed('collections', 'must be an array');
     return null;
@@ -144,6 +161,11 @@ function validateManifest(data: unknown): CodexManifest | null {
   raw.collections.forEach((rawCollection, ci) => {
     const collection = validateCollection(rawCollection, `collections[${ci}]`);
     if (!collection) {
+      valid = false;
+      return;
+    }
+    if (!groupIds.has(collection.group)) {
+      malformed(`collections[${ci}].group`, `must be the id of one of the groups, got '${collection.group}'`);
       valid = false;
       return;
     }
@@ -161,9 +183,43 @@ function validateManifest(data: unknown): CodexManifest | null {
   const statusNote = optionalString(raw.statusNote, 'statusNote');
   if (statusNote === null) return null;
 
-  const manifest: CodexManifest = { collections };
+  const manifest: CodexManifest = { groups, collections };
   if (statusNote !== undefined) manifest.statusNote = statusNote;
   return manifest;
+}
+
+// Validates a list of { id, name } objects with unique slug ids. Used for the
+// manifest groups and for a collection's entryGroups.
+function validateGroupList(value: unknown, where: string): CodexGroup[] | CodexEntryGroup[] | null {
+  if (!Array.isArray(value)) {
+    malformed(where, 'must be an array');
+    return null;
+  }
+  const list: CodexGroup[] = [];
+  const ids = new Set<string>();
+  for (let i = 0; i < value.length; i++) {
+    const item = value[i];
+    if (typeof item !== 'object' || item === null || Array.isArray(item)) {
+      malformed(`${where}[${i}]`, 'must be an object');
+      return null;
+    }
+    const g = item as Record<string, unknown>;
+    const id = requireString(g.id, `${where}[${i}].id`);
+    if (!id) return null;
+    if (!SLUG_PATTERN.test(id)) {
+      malformed(`${where}[${i}].id`, `must be lowercase and hyphenated, got '${id}'`);
+      return null;
+    }
+    if (ids.has(id)) {
+      malformed(`${where}[${i}].id`, `must be unique, '${id}' is used twice`);
+      return null;
+    }
+    ids.add(id);
+    const name = requireString(g.name, `${where}[${i}].name`);
+    if (!name) return null;
+    list.push({ id, name });
+  }
+  return list;
 }
 
 function validateCollection(raw: unknown, where: string): CodexCollection | null {
@@ -181,6 +237,14 @@ function validateCollection(raw: unknown, where: string): CodexCollection | null
   }
   const name = requireString(c.name, `${where}.name`);
   if (!name) return null;
+  const group = requireString(c.group, `${where}.group`);
+  if (!group) return null;
+  let entryGroups: CodexEntryGroup[] | undefined;
+  if (c.entryGroups !== undefined) {
+    const list = validateGroupList(c.entryGroups, `${where}.entryGroups`);
+    if (!list) return null;
+    entryGroups = list;
+  }
   if (c.layout !== undefined && !LAYOUTS.includes(c.layout as (typeof LAYOUTS)[number])) {
     malformed(`${where}.layout`, `must be one of ${LAYOUTS.join(', ')}`);
     return null;
@@ -212,6 +276,17 @@ function validateCollection(raw: unknown, where: string): CodexCollection | null
       valid = false;
       return;
     }
+    // With entryGroups, every entry needs a known group, or it would not show.
+    if (entryGroups && !entryGroups.some((g) => g.id === entry.group)) {
+      malformed(`${where}.entries[${ei}].group`, `must be the id of one of the collection's entryGroups, got '${entry.group ?? ''}'`);
+      valid = false;
+      return;
+    }
+    if (!entryGroups && entry.group !== undefined) {
+      malformed(`${where}.entries[${ei}].group`, 'needs entryGroups on the collection');
+      valid = false;
+      return;
+    }
     slugs.add(entry.slug);
     entries.push(entry);
   });
@@ -221,7 +296,8 @@ function validateCollection(raw: unknown, where: string): CodexCollection | null
   // Stable sort, so entries with equal order keep their manifest order.
   entries.sort((a, b) => a.order - b.order);
 
-  const collection: CodexCollection = { id, name, entries };
+  const collection: CodexCollection = { id, name, group, entries };
+  if (entryGroups !== undefined) collection.entryGroups = entryGroups;
   if (icon !== undefined) collection.icon = icon;
   if (colorKey !== undefined) collection.colorKey = colorKey;
   if (description !== undefined) collection.description = description;
@@ -230,7 +306,7 @@ function validateCollection(raw: unknown, where: string): CodexCollection | null
 }
 
 // Returns false when the field is present but invalid.
-function setOptionalString(target: CodexEntry, field: 'tagline' | 'colorKey' | 'icon' | 'blurb', value: unknown, where: string): boolean {
+function setOptionalString(target: CodexEntry, field: 'tagline' | 'colorKey' | 'icon' | 'blurb' | 'group', value: unknown, where: string): boolean {
   const parsed = optionalString(value, `${where}.${field}`);
   if (parsed === undefined) return true;
   if (parsed === null) return false;
@@ -264,16 +340,7 @@ function validateEntry(raw: unknown, where: string): CodexEntry | null {
   if (!setOptionalString(entry, 'colorKey', e.colorKey, where)) return null;
   if (!setOptionalString(entry, 'icon', e.icon, where)) return null;
   if (!setOptionalString(entry, 'blurb', e.blurb, where)) return null;
-
-  const category = optionalString(e.category, `${where}.category`);
-  if (category === null) return null;
-  if (category !== undefined) {
-    if (category !== 'magical' && category !== 'profession') {
-      malformed(`${where}.category`, `must be 'magical' or 'profession', got '${category}'`);
-      return null;
-    }
-    entry.category = category;
-  }
+  if (!setOptionalString(entry, 'group', e.group, where)) return null;
 
   const aliases = optionalStringArray(e.aliases, `${where}.aliases`);
   if (aliases === null) return null;

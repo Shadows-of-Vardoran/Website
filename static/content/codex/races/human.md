@@ -15,7 +15,7 @@
 
 ## Mechanics
 
-Humans are mortal and carry no innate magic. Blood magic is entirely beyond their reach. They select a blood type at creation and advance it through progression quests. Limited to 2 magic schools at a time, but can change which schools they channel through sufficient RP.
+Humans are mortal and carry no innate magic. Blood magic is entirely beyond their reach. They select a blood type at creation and raise its quality by eating fish. Limited to 2 magic schools at a time, but can change which schools they channel through sufficient RP.
 
 <div class="grid grid-cols-2 max-md:grid-cols-1 gap-4 mt-7">
   <div class="p-4 rounded bg-background-800/60 border border-tprimary-900/30">
@@ -34,7 +34,7 @@ Humans are mortal and carry no innate magic. Blood magic is entirely beyond thei
 - Passive +75 resistance to holy damage.
 - Can bottle their own blood once per day using [`.sov drawblood`](/codex?page=commands/mortality).
 - Can change which 2 magic schools they channel through sufficient RP.
-- Blood type starts between 30 and 39% and can be advanced through progression quests.
+- Blood quality starts at a fixed 30%. You raise it by eating fish.
 - One of only two races (humans and vampires) capable of wielding necromancy/unholy magic.
   </div>
 </div>
@@ -83,61 +83,5 @@ Humans are mortal and carry no innate magic. Blood magic is entirely beyond thei
   <div class="w-3 rounded bg-gradient-to-b from-sky-800/60 to-sky-950/80 flex-shrink-0 border border-sky-900/30"></div>
   <div class="flex-1 text-[1.2rem]">
     <p>You are required to have naturalistic skin, hair, and eye colors. To represent brown eyes, use the orange eye color option.</p>
-  </div>
-</div>
-
-## Blood Percentage Progression
-
-Humans who survive long enough to increase their blood percentage will be given progression quests tied to their current blood level. Each quest advances you into the next range. For example, if you are in your 30s, completing the First Steps quest raises you into your 40s.
-
-Log your progress in your character's journal. When you are ready for an upgrade, open a contract ticket to receive the blood quality increase.
-
-<div class="md:table w-full border-collapse max-md:space-y-3 mt-4 ml-4">
-  <div class="md:table-row max-md:hidden border-b border-tprimary-900/30">
-    <div class="md:table-cell font-cinzel font-bold uppercase text-xs tracking-wider text-tprimary-500 pb-2 pr-2">Blood %</div>
-    <div class="md:table-cell font-cinzel font-bold uppercase text-xs tracking-wider text-tprimary-500 pb-2 pr-2 md:min-w-[240px]">Quest</div>
-    <div class="md:table-cell font-cinzel font-bold uppercase text-xs tracking-wider text-tprimary-500 pb-2">Description</div>
-  </div>
-
-  <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 max-md:border max-md:border-tprimary-900/30">
-    <div class="md:table-cell md:align-top md:py-2 md:pr-2 md:whitespace-nowrap max-md:font-cinzel max-md:font-bold max-md:text-warm max-md:text-sm">30's → 40's</div>
-    <div class="md:table-cell md:align-top md:py-2 md:pr-2 md:min-w-[240px] max-md:font-cinzel max-md:font-bold max-md:text-tprimary-300 max-md:text-sm max-md:mb-1">First Steps</div>
-    <div class="md:table-cell md:align-top md:py-2">Establish a connection with at least two characters outside of your sigil, documented through Bats exchanges. The correspondence should reflect genuine interaction rather than brief or transactional messages.</div>
-  </div>
-
-  <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 max-md:border max-md:border-tprimary-900/30">
-    <div class="md:table-cell md:align-top md:py-2 md:pr-2 md:whitespace-nowrap max-md:font-cinzel max-md:font-bold max-md:text-warm max-md:text-sm">40's → 50's</div>
-    <div class="md:table-cell md:align-top md:py-2 md:pr-2 md:min-w-[240px] max-md:font-cinzel max-md:font-bold max-md:text-tprimary-300 max-md:text-sm max-md:mb-1">Connection and Commitment</div>
-    <div class="md:table-cell md:align-top md:py-2">Give a gift to a character that yours has formed a connection with. Ideally the gift should be handpicked for a notable RP reason.</div>
-  </div>
-
-  <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 max-md:border max-md:border-tprimary-900/30">
-    <div class="md:table-cell md:align-top md:py-2 md:pr-2 md:whitespace-nowrap max-md:font-cinzel max-md:font-bold max-md:text-warm max-md:text-sm">50's → 60's</div>
-    <div class="md:table-cell md:align-top md:py-2 md:pr-2 md:min-w-[240px] max-md:font-cinzel max-md:font-bold max-md:text-tprimary-300 max-md:text-sm max-md:mb-1">Known Faces</div>
-    <div class="md:table-cell md:align-top md:py-2">Meet at least four characters outside of your sigil and document each encounter in your character's journal. Each entry should include a brief summary of who they are and how the interaction went.</div>
-  </div>
-
-  <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 max-md:border max-md:border-tprimary-900/30">
-    <div class="md:table-cell md:align-top md:py-2 md:pr-2 md:whitespace-nowrap max-md:font-cinzel max-md:font-bold max-md:text-warm max-md:text-sm">60's → 70's</div>
-    <div class="md:table-cell md:align-top md:py-2 md:pr-2 md:min-w-[240px] max-md:font-cinzel max-md:font-bold max-md:text-tprimary-300 max-md:text-sm max-md:mb-1">Woven In</div>
-    <div class="md:table-cell md:align-top md:py-2">Contribute something lasting to the public record. Distribute a written work to the general public, whether via Waygate or by distributing it to at least 10 people in character. It should reflect your character's perspective and voice. It does not have to be publicly attributed to them if they prefer otherwise.</div>
-  </div>
-
-  <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 max-md:border max-md:border-tprimary-900/30">
-    <div class="md:table-cell md:align-top md:py-2 md:pr-2 md:whitespace-nowrap max-md:font-cinzel max-md:font-bold max-md:text-warm max-md:text-sm">70's → 80's</div>
-    <div class="md:table-cell md:align-top md:py-2 md:pr-2 md:min-w-[240px] max-md:font-cinzel max-md:font-bold max-md:text-tprimary-300 max-md:text-sm max-md:mb-1">Known Quantity</div>
-    <div class="md:table-cell md:align-top md:py-2">Assist three different characters outside your sigil for something your character is known for, whether a skill, a specialty, knowledge, or a service. Document each instance through journals. You can prompt these requests yourself by offering advice in a specialty, or simply offering your help and being taken up on the offer.</div>
-  </div>
-
-  <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 max-md:border max-md:border-tprimary-900/30">
-    <div class="md:table-cell md:align-top md:py-2 md:pr-2 md:whitespace-nowrap max-md:font-cinzel max-md:font-bold max-md:text-warm max-md:text-sm">80's → 90's</div>
-    <div class="md:table-cell md:align-top md:py-2 md:pr-2 md:min-w-[240px] max-md:font-cinzel max-md:font-bold max-md:text-tprimary-300 max-md:text-sm max-md:mb-1">Pinnacle Part 1</div>
-    <div class="md:table-cell md:align-top md:py-2">Begin work towards completing a major beat in your character's story, or begin documenting the process if you have not already. This can be an achievement of a long term and meaningful goal, a turning point where you find yourself pursuing something new, or some other form of self discovery or actualization. You do not need to complete your goal for Pinnacle Part 1, but identifiable progress or completion of intermediary goals must be made. You may be asked to complete an individualized quest to represent this progress.</div>
-  </div>
-
-  <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 max-md:border max-md:border-tprimary-900/30">
-    <div class="md:table-cell md:align-top md:py-2 md:pr-2 md:whitespace-nowrap max-md:font-cinzel max-md:font-bold max-md:text-warm max-md:text-sm">90's → 100's</div>
-    <div class="md:table-cell md:align-top md:py-2 md:pr-2 md:min-w-[240px] max-md:font-cinzel max-md:font-bold max-md:text-tprimary-300 max-md:text-sm max-md:mb-1">Pinnacle Part 2</div>
-    <div class="md:table-cell md:align-top md:py-2">Complete the ultimate goal identified in Pinnacle Part 1, with an individualized quest to represent this achievement. Document the journey, steps, or answers you found at the end of your path.</div>
   </div>
 </div>

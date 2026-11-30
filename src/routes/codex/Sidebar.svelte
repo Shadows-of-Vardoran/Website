@@ -1,9 +1,12 @@
 <script lang="ts">
   import { slide } from 'svelte/transition';
   import { getTheme } from '$lib/codex/colorThemes';
+  import { collectionsByGroup, groupEntries } from '$lib/codex/manifest';
   import type { CodexCollection, CodexEntry, CodexManifest } from '$lib/codex/types';
 
-  // Left navigation. Collections expand to list their entries. The header
+  // Left navigation. Collections sit under group headings and expand to list
+  // their entries, with entry group subheadings when the collection has them.
+  // Only the active collection opens by default. The header
   // navigates to the collection view, the chevron only toggles the group.
   // Below the lg breakpoint the sidebar renders as a fixed drawer and the
   // parent controls visibility through the open prop.
@@ -25,6 +28,7 @@
     onentry: (c: CodexCollection, e: CodexEntry) => void;
   } = $props();
 
+  let sections = $derived(collectionsByGroup(manifest));
   let expanded = $state<Record<string, boolean>>({});
 
   $effect(() => {
@@ -54,49 +58,59 @@
       <span>Codex Home</span>
     </button>
 
-    <div class="mt-3 flex flex-col gap-1">
-      {#each manifest.collections as c (c.id)}
-        {@const theme = getTheme(c.colorKey ?? 'slate')}
-        {@const isActive = activeCollection?.id === c.id}
-        <div>
-          <div class="flex items-center rounded transition-colors {isActive ? 'bg-background-800/40' : 'hover:bg-background-800/20'}">
-            <button onclick={() => oncollection(c)} class="flex items-center gap-2.5 flex-1 min-w-0 px-2 py-1.5 text-left cursor-pointer">
-              <span class="flex items-center justify-center w-6 h-6 rounded-md bg-background-700/50 shrink-0 transition-colors {isActive ? theme.accent : 'text-tprimary-600'}">
-                {#if c.icon}
-                  <i class="mdi mdi-{c.icon} text-sm"></i>
-                {:else}
-                  <i class="mdi mdi-book-outline text-sm"></i>
-                {/if}
-              </span>
-              <span class="text-sm font-cinzel uppercase tracking-wider truncate {isActive ? 'text-tprimary' : 'text-tprimary-400 hover:text-tprimary-100'}">{c.name}</span>
-            </button>
-            <button
-              onclick={() => toggle(c.id)}
-              aria-label={expanded[c.id] ? `Collapse ${c.name}` : `Expand ${c.name}`}
-              class="px-2 py-1.5 cursor-pointer text-tprimary-600 hover:text-tprimary transition-colors"
-            >
-              <i class="mdi mdi-chevron-right text-base transition-transform duration-200 {expanded[c.id] ? 'rotate-90' : ''}"></i>
-            </button>
-          </div>
-          {#if expanded[c.id]}
-            <div class="flex flex-col gap-0.5 pl-4 ml-2 my-0.5 border-l border-tprimary-900/30" transition:slide|local={{ duration: 180 }}>
-              {#each c.entries as e (e.slug)}
-                {@const entryActive = isActive && activeEntry?.slug === e.slug}
+    {#each sections as section (section.group.id)}
+      <div class="mt-5 mb-1.5 px-2 text-[0.7rem] font-cinzel font-bold uppercase tracking-[0.2em] text-tprimary-700 select-none">{section.group.name}</div>
+      <div class="flex flex-col gap-1">
+        {#each section.collections as c (c.id)}
+          {@const theme = getTheme(c.colorKey ?? 'slate')}
+          {@const isActive = activeCollection?.id === c.id}
+          <div>
+            <div class="flex items-center rounded transition-colors {isActive ? 'bg-background-800/40' : 'hover:bg-background-800/20'}">
+              <button onclick={() => oncollection(c)} class="flex items-center gap-2.5 flex-1 min-w-0 px-2 py-1.5 text-left cursor-pointer">
+                <span class="flex items-center justify-center w-6 h-6 rounded-md bg-background-700/50 shrink-0 transition-colors {isActive ? theme.accent : 'text-tprimary-600'}">
+                  {#if c.icon}
+                    <i class="mdi mdi-{c.icon} text-sm"></i>
+                  {:else}
+                    <i class="mdi mdi-book-outline text-sm"></i>
+                  {/if}
+                </span>
+                <span class="text-sm font-cinzel uppercase tracking-wider truncate {isActive ? 'text-tprimary' : 'text-tprimary-400 hover:text-tprimary-100'}">{c.name}</span>
+              </button>
+              {#if c.entries.length > 0}
                 <button
-                  onclick={() => onentry(c, e)}
-                  class="block w-full text-left px-2.5 py-1 rounded text-sm transition-all cursor-pointer truncate {entryActive
-                    ? 'text-tprimary bg-background-700/60 font-semibold'
-                    : 'text-tprimary-500 hover:text-tprimary-100 hover:bg-background-800/30'}"
-                  style={entryActive ? `box-shadow: inset 2px 0 0 0 ${theme.accentDotVar}` : ''}
+                  onclick={() => toggle(c.id)}
+                  aria-label={expanded[c.id] ? `Collapse ${c.name}` : `Expand ${c.name}`}
+                  class="px-2 py-1.5 cursor-pointer text-tprimary-600 hover:text-tprimary transition-colors"
                 >
-                  {e.name}
+                  <i class="mdi mdi-chevron-right text-base transition-transform duration-200 {expanded[c.id] ? 'rotate-90' : ''}"></i>
                 </button>
-              {/each}
+              {/if}
             </div>
-          {/if}
-        </div>
-      {/each}
-    </div>
+            {#if expanded[c.id] && c.entries.length > 0}
+              <div class="flex flex-col gap-0.5 pl-4 ml-2 my-0.5 border-l border-tprimary-900/30" transition:slide|local={{ duration: 180 }}>
+                {#each groupEntries(c) as g (g.group?.id ?? '')}
+                  {#if g.group}
+                    <div class="px-2.5 pt-2 pb-0.5 text-[0.65rem] font-cinzel uppercase tracking-wider text-tprimary-700 select-none">{g.group.name}</div>
+                  {/if}
+                  {#each g.entries as e (e.slug)}
+                    {@const entryActive = isActive && activeEntry?.slug === e.slug}
+                    <button
+                      onclick={() => onentry(c, e)}
+                      class="block w-full text-left px-2.5 py-1 rounded text-sm transition-all cursor-pointer truncate {entryActive
+                        ? 'text-tprimary bg-background-700/60 font-semibold'
+                        : 'text-tprimary-500 hover:text-tprimary-100 hover:bg-background-800/30'}"
+                      style={entryActive ? `box-shadow: inset 2px 0 0 0 ${theme.accentDotVar}` : ''}
+                    >
+                      {e.name}
+                    </button>
+                  {/each}
+                {/each}
+              </div>
+            {/if}
+          </div>
+        {/each}
+      </div>
+    {/each}
   </nav>
 
   <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 z-10 fade-bottom"></div>

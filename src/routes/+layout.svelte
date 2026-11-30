@@ -54,7 +54,7 @@
       </div>
     </div>
 
-    <div class="flex flex-col items-center z-2 max-md:hidden">
+    <div class="flex flex-col items-center shrink-0 z-2 max-md:hidden">
       <div class="min-w-38 h-fit border-testing flex flex-col gap-4 pt-10 pb-12 px-5 relative ml-5 mt-6 mr-5">
         <!-- <img src={tower} alt="Tower" class="w-full -translate-x-4" /> -->
         <div class="absolute inset-0 background-fade pointer-events-none"></div>
@@ -73,7 +73,7 @@
         <button onclick={() => goto(resolve('/rules'))} class="nav-tower-button">RP Rules</button>
         <button onclick={() => goto(resolve('/glossary'))} class="nav-tower-button">Glossary</button>
         <button onclick={() => goto(resolve('/guides'))} class="nav-tower-button">Guides</button>
-        <button onclick={() => goto(resolve('/season-3'))} class="nav-tower-button">Season 3</button>
+        <button onclick={() => goto(resolve('/codex'))} class="nav-tower-button">Codex</button>
         <button onclick={() => goto(resolve('/media'))} class="nav-tower-button">Media</button>
         <button onclick={() => openSearch()} class="nav-tower-button flex items-center justify-center" aria-label="Search the Codex" title="Search the Codex (Ctrl K)">
           <i class="mdi mdi-magnify"></i>
@@ -117,7 +117,7 @@
     </div>
   {/if}
 
-  <div class="flex grow h-full overflow-hidden z-3 max-md:h-full">
+  <div class="flex grow min-w-0 h-full overflow-hidden z-3 max-md:h-full">
     <slot />
   </div>
 

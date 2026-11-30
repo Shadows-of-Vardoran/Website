@@ -113,7 +113,7 @@
            {@html} block in place after that. -->
       {#key `${collection.id}/${entry.slug}:${bodyHtml ? 'ready' : 'loading'}`}
         {#if bodyHtml}
-          <div bind:this={bodyEl} class="text-tprimary-200 leading-relaxed" style="--dot-color: {theme.accentDotVar}">{@html bodyHtml}</div>
+          <div bind:this={bodyEl} class="entry-body text-tprimary-200 leading-relaxed" style="--dot-color: {theme.accentDotVar}">{@html bodyHtml}</div>
         {:else if fileMissing}
           <div class="text-tprimary-500 italic">This entry has no written content yet.</div>
         {:else}
@@ -158,6 +158,13 @@
 </section>
 
 <style>
+  /* Caps the line length of running text for readability. Only text elements
+     get the cap, so tables, card grids, and other blocks keep the full width.
+     The ch unit follows each element's own font size. */
+  .entry-body :global(:is(p, li, blockquote)) {
+    max-width: 75ch;
+  }
+
   .fade-background-up {
     background: linear-gradient(to top, var(--color-background-900), transparent 100%);
     border-radius: 20px;

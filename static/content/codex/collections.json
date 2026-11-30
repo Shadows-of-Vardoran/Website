@@ -1,9 +1,88 @@
 {
   "statusNote": "Season 3 has concluded. This lore carries forward into Season 4, which begins January to February. Whitelists are closed for now.",
+  "groups": [
+    {
+      "id": "history",
+      "name": "History"
+    },
+    {
+      "id": "world",
+      "name": "The World"
+    },
+    {
+      "id": "peoples",
+      "name": "Peoples and Powers"
+    },
+    {
+      "id": "playing",
+      "name": "Playing on SoV"
+    }
+  ],
   "collections": [
+    {
+      "id": "cosmology",
+      "name": "Cosmology and Realms",
+      "group": "world",
+      "icon": "earth",
+      "colorKey": "indigo",
+      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    The shape of the world, the realms beyond it, and the sky above it.\r\n  </p>\r\n</div>",
+      "layout": "grid",
+      "entries": []
+    },
+    {
+      "id": "magic",
+      "name": "Magic",
+      "group": "world",
+      "icon": "creation",
+      "colorKey": "teal",
+      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    What magic is, where it comes from, and how it moves through the world and through you.\r\n  </p>\r\n</div>",
+      "layout": "grid",
+      "entries": []
+    },
+    {
+      "id": "schools",
+      "name": "Schools of Magic",
+      "group": "world",
+      "icon": "book-open-variant",
+      "colorKey": "violet",
+      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    There are ten schools of magic. Six are native to the Magic Realm. Four are native to the Mortal Realm.\r\n  </p>\r\n</div>",
+      "layout": "grid",
+      "entryGroups": [
+        {
+          "id": "magic-realm",
+          "name": "Magic Realm Schools"
+        },
+        {
+          "id": "mortal-realm",
+          "name": "Mortal Realm Schools"
+        }
+      ],
+      "entries": []
+    },
+    {
+      "id": "materials",
+      "name": "Materials and Artifice",
+      "group": "world",
+      "icon": "diamond-stone",
+      "colorKey": "cyan",
+      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    Gems, strange substances, and the devices that people build from them.\r\n  </p>\r\n</div>",
+      "layout": "grid",
+      "entries": []
+    },
+    {
+      "id": "creatures",
+      "name": "Creatures and Afflictions",
+      "group": "world",
+      "icon": "paw",
+      "colorKey": "red",
+      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    The monsters, curses, and plagues that magic brought into the world.\r\n  </p>\r\n</div>",
+      "layout": "grid",
+      "entries": []
+    },
     {
       "id": "nations",
       "name": "Nations and Regions",
+      "group": "peoples",
       "icon": "flag",
       "colorKey": "gold",
       "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    The great powers and untamed lands that shape the fate of mortals and immortals alike. Each nation and region carries its own laws, faiths, and grudges into an uneasy world. From the storm-wrapped scholars of Norus to the blood-soaked halls of Qalidran, every border tells a story of survival, conquest, and conviction.\r\n  </p>\r\n</div>",
@@ -135,6 +214,7 @@
     {
       "id": "religions",
       "name": "Religions",
+      "group": "peoples",
       "icon": "hands-pray",
       "colorKey": "violet",
       "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    Across every nation and culture, faith shapes the lives of mortals and immortals alike. These are the religions and belief systems that define the spiritual landscape of the known world.\r\n  </p>\r\n</div>",
@@ -187,6 +267,7 @@
     {
       "id": "organizations",
       "name": "Organizations",
+      "group": "peoples",
       "icon": "account-group",
       "colorKey": "teal",
       "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    Beyond the borders of nations, factions and orders pursue their own agendas in Vardoran and beyond. Some serve the public good. Others serve only themselves. Whether they operate in the open or in the shadows, their influence reaches every corner of the known world.\r\n  </p>\r\n</div>",
@@ -261,6 +342,7 @@
     {
       "id": "races",
       "name": "Playable Races",
+      "group": "playing",
       "icon": "human",
       "colorKey": "sky",
       "layout": "grid",
@@ -310,16 +392,27 @@
     {
       "id": "specialties",
       "name": "Specialties",
+      "group": "playing",
       "icon": "auto-fix",
       "colorKey": "amber",
       "layout": "picker",
+      "entryGroups": [
+        {
+          "id": "magical",
+          "name": "Magical"
+        },
+        {
+          "id": "profession",
+          "name": "Profession"
+        }
+      ],
       "entries": [
         {
           "slug": "blood-magic",
           "name": "Blood Magic",
           "icon": "water",
           "colorKey": "red",
-          "category": "magical",
+          "group": "magical",
           "order": 1
         },
         {
@@ -327,7 +420,7 @@
           "name": "Unholy Magic",
           "icon": "skull",
           "colorKey": "green",
-          "category": "magical",
+          "group": "magical",
           "order": 2
         },
         {
@@ -335,7 +428,7 @@
           "name": "Storm Magic",
           "icon": "lightning-bolt",
           "colorKey": "yellow",
-          "category": "magical",
+          "group": "magical",
           "order": 3
         },
         {
@@ -343,7 +436,7 @@
           "name": "Frost Magic",
           "icon": "snowflake",
           "colorKey": "cyan",
-          "category": "magical",
+          "group": "magical",
           "order": 4
         },
         {
@@ -351,7 +444,7 @@
           "name": "Illusion Magic",
           "icon": "eye",
           "colorKey": "teal",
-          "category": "magical",
+          "group": "magical",
           "order": 5
         },
         {
@@ -359,7 +452,7 @@
           "name": "Chaos Magic",
           "icon": "lightning-bolt",
           "colorKey": "chaos",
-          "category": "magical",
+          "group": "magical",
           "order": 6
         },
         {
@@ -367,7 +460,7 @@
           "name": "Light Magic",
           "icon": "weather-sunny",
           "colorKey": "yellow",
-          "category": "magical",
+          "group": "magical",
           "order": 7
         },
         {
@@ -375,7 +468,7 @@
           "name": "Shadow Magic",
           "icon": "owl",
           "colorKey": "gray",
-          "category": "magical",
+          "group": "magical",
           "order": 8
         },
         {
@@ -383,7 +476,7 @@
           "name": "Elemental Magic",
           "icon": "fire",
           "colorKey": "orange",
-          "category": "magical",
+          "group": "magical",
           "order": 9
         },
         {
@@ -391,7 +484,7 @@
           "name": "Druidic Magic",
           "icon": "sprout",
           "colorKey": "green",
-          "category": "magical",
+          "group": "magical",
           "order": 10
         },
         {
@@ -399,7 +492,7 @@
           "name": "Architect",
           "icon": "chess-rook",
           "colorKey": "slate",
-          "category": "profession",
+          "group": "profession",
           "order": 11
         },
         {
@@ -407,7 +500,7 @@
           "name": "Blacksmith",
           "icon": "hammer",
           "colorKey": "amber",
-          "category": "profession",
+          "group": "profession",
           "order": 12
         },
         {
@@ -415,7 +508,7 @@
           "name": "Tailor",
           "icon": "scissors-cutting",
           "colorKey": "rose",
-          "category": "profession",
+          "group": "profession",
           "order": 13
         },
         {
@@ -423,7 +516,7 @@
           "name": "Alchemy",
           "icon": "flask",
           "colorKey": "emerald",
-          "category": "profession",
+          "group": "profession",
           "order": 14
         },
         {
@@ -431,7 +524,7 @@
           "name": "Ritualism",
           "icon": "candle",
           "colorKey": "purple",
-          "category": "profession",
+          "group": "profession",
           "order": 15
         },
         {
@@ -439,7 +532,7 @@
           "name": "Martial Arts",
           "icon": "karate",
           "colorKey": "red",
-          "category": "profession",
+          "group": "profession",
           "order": 16
         },
         {
@@ -447,7 +540,7 @@
           "name": "Doctor",
           "icon": "medical-bag",
           "colorKey": "lime",
-          "category": "profession",
+          "group": "profession",
           "order": 17
         },
         {
@@ -455,7 +548,7 @@
           "name": "Engineer",
           "icon": "cog",
           "colorKey": "blue",
-          "category": "profession",
+          "group": "profession",
           "order": 18
         },
         {
@@ -463,7 +556,7 @@
           "name": "Rancher",
           "icon": "barn",
           "colorKey": "chartreuse",
-          "category": "profession",
+          "group": "profession",
           "order": 19
         },
         {
@@ -471,7 +564,7 @@
           "name": "Ranger",
           "icon": "bow-arrow",
           "colorKey": "green",
-          "category": "profession",
+          "group": "profession",
           "order": 20
         },
         {
@@ -479,7 +572,7 @@
           "name": "Mutant",
           "icon": "dna",
           "colorKey": "yellow",
-          "category": "profession",
+          "group": "profession",
           "order": 21
         },
         {
@@ -487,7 +580,7 @@
           "name": "Corrupted",
           "icon": "virus",
           "colorKey": "violet",
-          "category": "profession",
+          "group": "profession",
           "order": 22
         }
       ]
@@ -495,6 +588,7 @@
     {
       "id": "commands",
       "name": "Commands",
+      "group": "playing",
       "icon": "console",
       "colorKey": "slate",
       "layout": "tabs",
@@ -604,6 +698,7 @@
     {
       "id": "systems",
       "name": "Systems and Rules",
+      "group": "playing",
       "icon": "cog",
       "colorKey": "stone",
       "layout": "grid",

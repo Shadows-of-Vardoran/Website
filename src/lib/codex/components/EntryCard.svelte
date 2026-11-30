@@ -59,9 +59,6 @@
         {#if entry.tagline}
           <div class="text-base text-tprimary-400 italic">{entry.tagline}</div>
         {/if}
-        {#if entry.blurb}
-          <div class="text-sm text-tprimary-500 mt-1 leading-snug">{entry.blurb}</div>
-        {/if}
       </div>
       <div class="text-tprimary-500 text-lg">
         <i class="mdi mdi-chevron-right text-xl"></i>
