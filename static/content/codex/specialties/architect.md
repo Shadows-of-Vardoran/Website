@@ -18,7 +18,7 @@ magics and the tools to push them beyond their ordinary limits.
 
 - Access to a custom set of modding features via chat commands, allowing you to
   spend coin to spawn decorative furniture from around the world. See the
-  [Architect Commands](/codex/commands?tab=architect) section for command syntax and usage.
+  [Architect Commands](/codex?page=commands/architect) section for command syntax and usage.
 - Place spawned furniture freely in free build mode.
 - Move objects in free build mode with much higher granularity than normal.
 - All architect abilities are scoped to castle territory bounds.

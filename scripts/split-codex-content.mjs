@@ -173,8 +173,8 @@ function readJsonByName(records, fileName, name) {
   return rec;
 }
 
-// Rewrites #cmd-<tab> anchors to /codex/commands?tab=<tab> and warns about any other
-// internal anchor, which is left as-is for the owner to decide. Plan section 5.4.
+// Rewrites #cmd-<tab> anchors to /codex?page=commands/<tab> and warns about any
+// other internal anchor, which is left as-is for the owner to decide. Plan section 5.4.
 function rewriteLinks(relPath, md) {
   let out = md;
   const commandTabIds = new Set(COMMAND_TABS.map(([id]) => id));
@@ -210,9 +210,9 @@ function rewriteLinks(relPath, md) {
   for (const [id] of COMMAND_TABS) {
     const occurrences = out.split(`(#cmd-${id})`).length - 1 + (out.split(`href="#cmd-${id}"`).length - 1);
     if (occurrences === 0) continue;
-    out = out.split(`(#cmd-${id})`).join(`(/codex/commands?tab=${id})`);
-    out = out.split(`href="#cmd-${id}"`).join(`href="/codex/commands?tab=${id}"`);
-    rewrites.push(`${relPath}: #cmd-${id} -> /codex/commands?tab=${id} (${occurrences}x)`);
+    out = out.split(`(#cmd-${id})`).join(`(/codex?page=commands/${id})`);
+    out = out.split(`href="#cmd-${id}"`).join(`href="/codex?page=commands/${id}"`);
+    rewrites.push(`${relPath}: #cmd-${id} -> /codex?page=commands/${id} (${occurrences}x)`);
   }
 
   return out;

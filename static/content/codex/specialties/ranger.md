@@ -21,4 +21,4 @@ the ranger holds ground and lets the arrow, bolt, or ranged spell do the work.
 
 - Access to a selection of ranged combat abilities at each specialty level,
   focused on the physical rather than the magical. Use the
-  [Abilities Commands](/codex/commands?tab=abilities) to assign abilities to your spell slots.
+  [Abilities Commands](/codex?page=commands/abilities) to assign abilities to your spell slots.

@@ -27,5 +27,5 @@ workplace. It is where intention meets metal.
 - Weapons forged by a blacksmith can normally only be reforged by that same
   blacksmith. Blacksmiths may toggle this restriction off for weapons they have
   forged.
-- See the [Blacksmithing Commands](/codex/commands?tab=blacksmithing) section for command
+- See the [Blacksmithing Commands](/codex?page=commands/blacksmithing) section for command
   syntax and usage.

@@ -26,7 +26,7 @@ potion is not being a doctor. The specialty exists because the work demands it.
 - Individuals under the mortality contract can only receive medical RP from a
   specialist doctor. Use `.sov treat <player>` to treat a critical injury or
   `.sov revive` to revive a nearby downed player. See the
-  [Doctor Commands](/codex/commands?tab=doctor) section for details.
+  [Doctor Commands](/codex?page=commands/doctor) section for details.
 - Doctors can perform medical RP on themselves. Self-treatment follows the same
   rules as treating others.
 - Use custom commands to revive someone or bring them off their knees without

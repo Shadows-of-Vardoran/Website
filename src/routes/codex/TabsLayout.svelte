@@ -1,23 +1,34 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { replaceState } from '$app/navigation';
-  import { page } from '$app/state';
   import { fetchContent } from '$lib/fetchContent';
   import { useMarked } from '$lib/useMarked';
   import { applyCommandHighlight } from '$lib/codex/highlight';
   import type { CodexCollection } from '$lib/codex/types';
 
   // Commands style tab layout. All tab files load once on mount, so the search
-  // box can filter tabs by content. ?tab=<slug> deep links preselect a tab.
+  // box can filter tabs by content. The parent owns the URL, so tab selection
+  // flows out through onnavigate.
   const { parse } = useMarked();
 
-  let { collection }: { collection: CodexCollection } = $props();
+  let {
+    collection,
+    selectedSlug,
+    onnavigate,
+  }: {
+    collection: CodexCollection;
+    selectedSlug: string | undefined;
+    onnavigate: (slug: string) => void;
+  } = $props();
 
-  let activeTab = $state('');
   let commandSearch = $state('');
   let commandContentEl: HTMLDivElement | undefined = $state();
   let rawBySlug = $state<Record<string, string>>({});
   let htmlBySlug = $state<Record<string, string>>({});
+
+  let activeTab = $derived.by<string>(() => {
+    if (selectedSlug && collection.entries.some((e) => e.slug === selectedSlug)) return selectedSlug;
+    return collection.entries[0]?.slug ?? '';
+  });
 
   let commandMatchingTabs = $derived.by(() => {
     if (!commandSearch.trim()) return new Set<string>();
@@ -36,17 +47,8 @@
   });
 
   function selectTab(slug: string) {
-    activeTab = slug;
-    replaceState('?tab=' + slug, {});
+    onnavigate(slug);
   }
-
-  // Deep link: ?tab=<slug> preselects the tab.
-  $effect(() => {
-    const tab = page.url.searchParams.get('tab');
-    if (tab && activeTab !== tab && collection.entries.some((e) => e.slug === tab)) {
-      activeTab = tab;
-    }
-  });
 
   $effect(() => {
     const el = commandContentEl;
@@ -70,9 +72,6 @@
     );
     rawBySlug = raw;
     htmlBySlug = html;
-    if (!activeTab && collection.entries.length > 0) {
-      activeTab = collection.entries[0].slug;
-    }
   });
 </script>
 

@@ -23,4 +23,4 @@ recreate them in their own flesh.
 
 - Access to a selection of mutant abilities and shapeshifts at each specialty
   level, drawn from the mutant monsters of Gloomrot. Use the
-  [Abilities Commands](/codex/commands?tab=abilities) to assign abilities to your spell slots.
+  [Abilities Commands](/codex?page=commands/abilities) to assign abilities to your spell slots.

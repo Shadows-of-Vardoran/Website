@@ -26,4 +26,4 @@ trees and into the forest around them.
 
 - Access to a selection of corrupted abilities and shapeshifts at each specialty
   level, drawn from the warped creatures of Oakveil. Use the
-  [Abilities Commands](/codex/commands?tab=abilities) to assign abilities to your spell slots.
+  [Abilities Commands](/codex?page=commands/abilities) to assign abilities to your spell slots.

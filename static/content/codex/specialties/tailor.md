@@ -16,9 +16,9 @@ well-cut cloak.
 ## Features
 
 - Access to custom command-based crafting recipes for all aesthetic cloaks and
-  hats in the game. See the [Crafting Commands](/codex/commands?tab=crafting) section for
+  hats in the game. See the [Crafting Commands](/codex?page=commands/crafting) section for
   command syntax and usage.
 - Reinforce armor to significantly increase its maximum durability. Once
   reinforced, that armor piece can only be repaired by a tailor (not necessarily
   the same one). Normal armor can still be crafted and repaired by anyone. See
-  the [Tailoring Commands](/codex/commands?tab=tailoring) section for command syntax and usage.
+  the [Tailoring Commands](/codex?page=commands/tailoring) section for command syntax and usage.

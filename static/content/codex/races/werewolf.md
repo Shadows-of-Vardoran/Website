@@ -56,8 +56,8 @@
 - When a critical injury is processed and resolved, it is expended. Each expended critical injury costs one life. Once a werewolf has gone through all nine lives, the mortality contract collapses and the character dies.
 - Unlike humans, MedRP is not required to recover from a critical injury.
 - When a werewolf sustains a critical injury, they receive a temporary debuff. This debuff lasts approximately one hour and resolves on its own.
-- A doctor may optionally provide MedRP to remove the debuff early, but this is not required for survival. See the [Doctor Commands](/codex/commands?tab=doctor) section for available commands.
-- Check your injury status at any time with [`.sov mortality status`](/codex/commands?tab=mortality).
+- A doctor may optionally provide MedRP to remove the debuff early, but this is not required for survival. See the [Doctor Commands](/codex?page=commands/doctor) section for available commands.
+- Check your injury status at any time with [`.sov mortality status`](/codex?page=commands/mortality).
 </div>
 
 ## Becoming & RPing a Werewolf

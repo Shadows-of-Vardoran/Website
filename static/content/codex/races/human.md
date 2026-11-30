@@ -32,7 +32,7 @@ Humans are mortal and carry no innate magic. Blood magic is entirely beyond thei
     <span class="font-cinzel text-xs uppercase tracking-wider text-tprimary-500 block mb-2">Benefits</span>
 - Immune to garlic, silver, and sunlight.
 - Passive +75 resistance to holy damage.
-- Can bottle their own blood once per day using [`.sov drawblood`](/codex/commands?tab=mortality).
+- Can bottle their own blood once per day using [`.sov drawblood`](/codex?page=commands/mortality).
 - Can change which 2 magic schools they channel through sufficient RP.
 - Blood type starts between 30 and 39% and can be advanced through progression quests.
 - One of only two races (humans and vampires) capable of wielding necromancy/unholy magic.
@@ -47,9 +47,9 @@ Humans are mortal and carry no innate magic. Blood magic is entirely beyond thei
     <p>Humans have 3 lives, aka 3 critical injuries. Critical injuries are processed one at a time. You can never have more than one open critical injury at once. When a critical injury is processed and resolved, it is expended and costs you one life.</p>
     <ul>
       <li>Medical RP must be received within 3 IRL days of a critical injury to survive it.</li>
-      <li>Must be treated by a doctor specialist using <a href="/codex/commands?tab=doctor"><code>.sov treat &lt;player&gt;</code></a> or <a href="/codex/commands?tab=doctor"><code>.sov revive</code></a>.</li>
+      <li>Must be treated by a doctor specialist using <a href="/codex?page=commands/doctor"><code>.sov treat &lt;player&gt;</code></a> or <a href="/codex?page=commands/doctor"><code>.sov revive</code></a>.</li>
       <li>When human recieve their third critical injury or a critical injury goes untreated for longer than the 3 IRL day window, they die. Upon death the player may take the next 3 IRL days to choose to kill the character or turn into a vampire.</li>
-      <li>Check your injury status at any time with <a href="/codex/commands?tab=mortality"><code>.sov mortality status</code></a>.</li>
+      <li>Check your injury status at any time with <a href="/codex?page=commands/mortality"><code>.sov mortality status</code></a>.</li>
     </ul>
   </div>
 </div>

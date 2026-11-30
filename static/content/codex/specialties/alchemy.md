@@ -21,4 +21,4 @@ things are becomes the power to change what they do.
 
 - Access to alchemy-themed abilities at each specialty level, such as a thrown
   healing potion or a thrown fire potion. Use the
-  [Abilities Commands](/codex/commands?tab=abilities) to assign abilities to your spell slots.
+  [Abilities Commands](/codex?page=commands/abilities) to assign abilities to your spell slots.

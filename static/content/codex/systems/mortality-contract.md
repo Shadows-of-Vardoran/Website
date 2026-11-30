@@ -43,9 +43,9 @@ Any PvE bag drop that does not empty your blood pool is a minor injury. Your blo
 
 You have three IRL days to receive MedRP. MedRP must be provided by a player who holds the Doctoring specialty at any tier. MedRP from a player without this specialty does not count toward surviving a critical injury.
 
-When MedRP is successfully completed, the treating doctor uses `.sov treat <player>` to resolve the critical injury. See the [Doctor Commands](/codex/commands?tab=doctor) section for details.
+When MedRP is successfully completed, the treating doctor uses `.sov treat <player>` to resolve the critical injury. See the [Doctor Commands](/codex?page=commands/doctor) section for details.
 
-You can check your own injury count and treatment deadlines at any time with `.sov mortality status`. See the [Mortality Commands](/codex/commands?tab=mortality) section for details.
+You can check your own injury count and treatment deadlines at any time with `.sov mortality status`. See the [Mortality Commands](/codex?page=commands/mortality) section for details.
 
 If MedRP is not received within the three day window, it counts as a proper death under the terms of your race's mortality settings.
 

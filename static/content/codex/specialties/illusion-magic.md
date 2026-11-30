@@ -39,4 +39,4 @@ is never exactly what it is, and that gap is always visible in the work.
 ## Features
 
 - Access to illusion magic-themed abilities at each specialty level. Use the
-  [Abilities Commands](/codex/commands?tab=abilities) to assign abilities to your spell slots.
+  [Abilities Commands](/codex?page=commands/abilities) to assign abilities to your spell slots.

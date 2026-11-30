@@ -1,7 +1,5 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { replaceState } from '$app/navigation';
-  import { page } from '$app/state';
   import { fetchContent } from '$lib/fetchContent';
   import { useMarked } from '$lib/useMarked';
   import { getTheme } from '$lib/codex/colorThemes';
@@ -9,18 +7,26 @@
   import type { CodexCollection, CodexEntry } from '$lib/codex/types';
 
   // Specialties style two panel layout. The entry list groups by category,
-  // the detail panel reads {slug}.md and {slug}.leveling.md lazily.
+  // the detail panel reads {slug}.md and {slug}.leveling.md lazily. The parent
+  // owns the URL, so all selection changes flow out through onnavigate.
   const { parse } = useMarked();
 
-  let { collection }: { collection: CodexCollection } = $props();
+  let {
+    collection,
+    selectedSlug,
+    tab,
+    onnavigate,
+  }: {
+    collection: CodexCollection;
+    selectedSlug: string | undefined;
+    tab: 'description' | 'leveling';
+    onnavigate: (slug: string, tab: 'description' | 'leveling') => void;
+  } = $props();
 
   let introHtml = $state('');
   let techHtml = $state('');
   let poolHtml = $state('');
   let dropHtml = $state('');
-
-  let selectedSlug = $state<string | undefined>(undefined);
-  let activeTab = $state<'description' | 'leveling'>('description');
 
   interface SpecContent {
     description: string;
@@ -57,39 +63,19 @@
     return 'bg-background-700/60 text-tprimary-400';
   }
 
-  function syncUrl() {
-    if (!selected) return;
-    const params = new URLSearchParams();
-    params.set('spec', selected.slug);
-    if (activeTab === 'leveling') params.set('tab', 'leveling');
-    replaceState(`?${params.toString()}`, {});
-  }
-
   function selectSpec(spec: CodexEntry) {
-    selectedSlug = spec.slug;
     // Keep the leveling tab only when the new specialty has leveling content.
-    if (activeTab === 'leveling' && content[spec.slug] && !content[spec.slug]!.hasLeveling) {
-      activeTab = 'description';
+    let nextTab = tab;
+    if (tab === 'leveling' && content[spec.slug] && !content[spec.slug]!.hasLeveling) {
+      nextTab = 'description';
     }
-    syncUrl();
+    onnavigate(spec.slug, nextTab);
   }
 
-  function selectTab(tab: 'description' | 'leveling') {
-    activeTab = tab;
-    syncUrl();
+  function selectTab(nextTab: 'description' | 'leveling') {
+    if (!selected) return;
+    onnavigate(selected.slug, nextTab);
   }
-
-  // Deep links: ?spec=<slug> preselects the specialty, ?tab=leveling opens the tab.
-  $effect(() => {
-    const spec = page.url.searchParams.get('spec');
-    const tab = page.url.searchParams.get('tab');
-    if (spec && selectedSlug !== spec && collection.entries.some((e) => e.slug === spec)) {
-      selectedSlug = spec;
-    }
-    if ((tab === 'leveling' || tab === 'description') && activeTab !== tab) {
-      activeTab = tab;
-    }
-  });
 
   // Load the four collection level blocks once.
   onMount(async () => {
@@ -207,7 +193,7 @@
       <div class="flex gap-0 px-5 mt-3 border-b border-tprimary-900/30" style="--tab-accent: {selectedTheme.accentDotVar}">
         <button
           onclick={() => selectTab('description')}
-          class="tab-btn px-3 py-2 text-xs font-cinzel uppercase tracking-wider cursor-pointer transition-all rounded-t border border-b-0 {activeTab !== 'leveling'
+          class="tab-btn px-3 py-2 text-xs font-cinzel uppercase tracking-wider cursor-pointer transition-all rounded-t border border-b-0 {tab !== 'leveling'
             ? selectedTheme.border + ' text-tprimary font-bold bg-background-800/60 -mb-px'
             : 'border-transparent text-tprimary-500'}"
         >
@@ -216,7 +202,7 @@
         {#if selectedContent?.hasLeveling}
           <button
             onclick={() => selectTab('leveling')}
-            class="tab-btn px-3 py-2 text-xs font-cinzel uppercase tracking-wider cursor-pointer transition-all rounded-t border border-b-0 {activeTab === 'leveling'
+            class="tab-btn px-3 py-2 text-xs font-cinzel uppercase tracking-wider cursor-pointer transition-all rounded-t border border-b-0 {tab === 'leveling'
               ? selectedTheme.border + ' text-tprimary font-bold bg-background-800/60 -mb-px'
               : 'border-transparent text-tprimary-500'}"
           >
@@ -226,7 +212,7 @@
       </div>
 
       <div class="p-5">
-        {#if activeTab === 'leveling' && selectedContent && selectedContent.hasLeveling}
+        {#if tab === 'leveling' && selectedContent && selectedContent.hasLeveling}
           {#if selectedContent.leveling}
             {@html selectedContent.leveling}
           {:else}

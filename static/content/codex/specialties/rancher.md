@@ -54,8 +54,8 @@ the harvest and the land gives back more for it.
 
 ## Features
 
-- The Trapper's Net is an ability. Use the [Abilities Commands](/codex/commands?tab=abilities)
+- The Trapper's Net is an ability. Use the [Abilities Commands](/codex?page=commands/abilities)
   to assign it to your spell slots.
 - Access to rancher chat commands for capturing, placing, tending, and managing
-  your animals. See the [Rancher Commands](/codex/commands?tab=rancher) section for
+  your animals. See the [Rancher Commands](/codex?page=commands/rancher) section for
   command syntax and usage.

@@ -41,4 +41,4 @@ energy.
 ## Features
 
 - Access to frost magic-themed abilities at each specialty level. Use the
-  [Abilities Commands](/codex/commands?tab=abilities) to assign abilities to your spell slots.
+  [Abilities Commands](/codex?page=commands/abilities) to assign abilities to your spell slots.
