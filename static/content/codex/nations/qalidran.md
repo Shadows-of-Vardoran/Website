@@ -6,7 +6,7 @@
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
   <div class="flex-1 text-[1.2rem]">
-    <p>In the year 1-PA (945-AF) the Progenitor, the first vampire, descended into the mortal realm. In year 2-PA the Progenitor created his first three sirelings: the First Descendant, the Second Descendant, and the Third Descendant. The Three Descendants founded Qalidran on a remote peninsula in 2-PA (969-AF). They intended to create a country for vampires, by vampires, where they are the ruling, and only, social class.</p>
+    <p>In the year 1-PA (945-AF) the Progenitor, the first vampire, walked the earth. In year 2-PA the Progenitor created his first three sirelings: the First Descendant, the Second Descendant, and the Third Descendant. The Three Descendants founded Qalidran on a remote peninsula in 2-PA (969-AF). They intended to create a country for vampires, by vampires, where they are the ruling, and only, social class.</p>
     <p>The first three descendants created the world's first castle heart with their sire's assistance, and the first vampiric clan. They turned the worthy, powerful and resourceful humans who earned their way into their ranks with their prowess alone. Those without skill, without utility, would never be granted the gift of undeath.</p>
     <p>Vampirism began to spread. Other bloodlines were born, some from the descendants' sirelings, others from curse or the land itself. Most flocked to Qalidran, as it offered blood, castle magics, and safe haven from the scourge of light worshipers.</p>
     <p>They gathered their forces, recruiting vampires to their cause. The Progenitor is their creator, their god, and their master.</p>

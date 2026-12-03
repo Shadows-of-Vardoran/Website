@@ -10,8 +10,8 @@ export interface CodexGroup {
   name: string;
 }
 
-// A subgroup of entries inside one collection, for example the Magic Realm
-// schools. Entries point to their subgroup through CodexEntry.group.
+// A subgroup of entries inside one collection, for example the Frameworks
+// in Schools of Magic. Entries point to their subgroup through CodexEntry.group.
 export interface CodexEntryGroup {
   id: string;
   name: string;

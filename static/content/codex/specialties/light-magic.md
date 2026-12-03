@@ -19,7 +19,7 @@ that natural limitation is the school's ceiling.
 
 ## What You Can Do
 
-- Reveal the true state of things, piercing concealment, illusion, and disguise
+- Restore things to their true state, which makes plain what they truly are
   (with consent).
 - Restore things toward their natural true state, including healing injuries by
   pushing the body back toward what it should be (with consent).
@@ -42,3 +42,6 @@ that natural limitation is the school's ceiling.
 
 - Access to light magic-themed abilities at each specialty level. Use the
   [Abilities Commands](/codex?page=commands/abilities) to assign abilities to your spell slots.
+
+For how light magic works in the world, with examples of what it can and cannot
+do, see [Light Magic](/codex?page=schools/light-magic) in Schools of Magic.

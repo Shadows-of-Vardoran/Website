@@ -21,11 +21,11 @@
   "collections": [
     {
       "id": "cosmology",
-      "name": "Cosmology and Realms",
+      "name": "Cosmology",
       "group": "world",
       "icon": "earth",
       "colorKey": "indigo",
-      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    The shape of the world, the realms beyond it, and the sky above it.\r\n  </p>\r\n</div>",
+      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    The shape of the world, the sky above it, and the nature of the people who live in it.\r\n  </p>\r\n</div>",
       "layout": "grid",
       "entries": []
     },
@@ -35,7 +35,7 @@
       "group": "world",
       "icon": "creation",
       "colorKey": "teal",
-      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    What magic is, where it comes from, and how it moves through the world and through you.\r\n  </p>\r\n</div>",
+      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    What is known about magic, how it behaves, and how it moves through the world and through you.\r\n  </p>\r\n</div>",
       "layout": "grid",
       "entries": []
     },
@@ -45,19 +45,60 @@
       "group": "world",
       "icon": "book-open-variant",
       "colorKey": "violet",
-      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    There are ten schools of magic. Six are native to the Magic Realm. Four are native to the Mortal Realm.\r\n  </p>\r\n</div>",
+      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    There are ten known schools of magic. Eight are schools in the traditional sense. Druidic and Elemental magic are frameworks, ways of directing magic through a view of the natural world.\r\n  </p>\r\n</div>",
       "layout": "grid",
       "entryGroups": [
         {
-          "id": "magic-realm",
-          "name": "Magic Realm Schools"
+          "id": "schools",
+          "name": "Schools"
         },
         {
-          "id": "mortal-realm",
-          "name": "Mortal Realm Schools"
+          "id": "frameworks",
+          "name": "Frameworks"
         }
       ],
-      "entries": []
+      "entries": [
+        {
+          "slug": "light-magic",
+          "name": "Light Magic",
+          "order": 1,
+          "tagline": "Reveals and restores the truth",
+          "colorKey": "yellow",
+          "icon": "weather-sunny",
+          "group": "schools",
+          "related": ["schools/shadow-magic", "specialties/light-magic", "organizations/church-of-luminance"]
+        },
+        {
+          "slug": "shadow-magic",
+          "name": "Shadow Magic",
+          "order": 2,
+          "tagline": "Warps things away from their true state",
+          "colorKey": "gray",
+          "icon": "owl",
+          "group": "schools",
+          "related": ["schools/light-magic", "specialties/shadow-magic", "organizations/noctum"]
+        },
+        {
+          "slug": "frost-magic",
+          "name": "Frost Magic",
+          "order": 3,
+          "tagline": "Takes energy away",
+          "colorKey": "cyan",
+          "icon": "snowflake",
+          "group": "schools",
+          "related": ["schools/storm-magic", "specialties/frost-magic", "religions/faith-of-shifting-eons"]
+        },
+        {
+          "slug": "storm-magic",
+          "name": "Storm Magic",
+          "order": 4,
+          "tagline": "Gathers energy together",
+          "colorKey": "yellow",
+          "icon": "lightning-bolt",
+          "group": "schools",
+          "related": ["schools/frost-magic", "specialties/storm-magic", "religions/faith-of-shifting-eons"]
+        }
+      ]
     },
     {
       "id": "materials",
@@ -377,7 +418,7 @@
           "order": 4,
           "tagline": "Ancient. Elsewhere. Not from here.",
           "colorKey": "violet",
-          "blurb": "You are a Mytt, a being whose form is suffused with raw magical energy. Mortal flesh anchors you to the physical world, but your spirit brushes against realms beyond. Magic is not something you study. It is something you are. Spells flow through you like breath, and the veil between worlds is thinner in your presence."
+          "blurb": "You are a Mytt, a being whose form is suffused with raw magical energy. Mortal flesh anchors you to the physical world, but you were never wholly of it. Magic is not something you study. It is something you are. Spells flow through you like breath, and the veil between worlds is thinner in your presence."
         },
         {
           "slug": "talam",

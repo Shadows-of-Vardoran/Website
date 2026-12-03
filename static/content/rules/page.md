@@ -72,7 +72,7 @@ You arrange consent via Discord or by a quick out-of-character check-in using th
 
 ### 2. Lingering Wound RP
 
-- If you want your character to have a near-death experience or lasting damage, you may engage in Lingering Wound RP. This includes long-lasting afflictions or sicknesses, loss of limbs, a soul trapped between realms with a chance to return to a still-intact body, or large wounds that take significant time to heal.
+- If you want your character to have a near-death experience or lasting damage, you may engage in Lingering Wound RP. This includes long-lasting afflictions or sicknesses, loss of limbs, a soul trapped between life and death with a chance to return to a still-intact body, or large wounds that take significant time to heal.
 - Any wound or condition from Lingering Wound RP must have a cure.
 - Treatment of lingering wounds must follow the magic and technological settings of the season. Do not use modern medical practices.
 - Healing is consensual. You cannot force a wounded player to accept your specific cure, even though wounds and afflictions must have a cure.

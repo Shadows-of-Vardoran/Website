@@ -39,7 +39,7 @@
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
   <div class="flex-1 text-[1.2rem]">
-    <p>Mytts are composed of 3 magical schools, locked at whitelist. When selecting their schools, they choose one from each of three pairs: Storm or Frost, Chaos or Illusion, and Light or Shadow. Picking one locks out the other from that pair. Their blood pool represents magical energy, not a biological resource, and depletes over time as they exist in the Mortal Realm. They do not consume blood. Instead, they restore their pool by consuming magically aligned materials tied to their schools.</p>
+    <p>Mytts are composed of 3 magical schools, locked at whitelist. When selecting their schools, they choose one from each of three pairs: Storm or Frost, Chaos or Illusion, and Light or Shadow. Picking one locks out the other from that pair. Their blood pool represents magical energy, not a biological resource, and depletes over time as they exist in this world. They do not consume blood. Instead, they restore their pool by consuming magically aligned materials tied to their schools.</p>
     <div class="md:table w-full border-collapse max-md:space-y-3 mt-4 ml-4">
       <div class="md:table-row max-md:hidden border-b border-tprimary-900/30">
         <div class="md:table-cell font-cinzel font-bold uppercase text-xs tracking-wider text-tprimary-500 pb-2 pr-2">School</div>
