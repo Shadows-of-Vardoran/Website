@@ -6,6 +6,7 @@
   import brBorderDecoration1 from '$lib/assets/br_border_decoration_1.png';
   import separator1 from '$lib/assets/separator_1.png';
   import { fly } from 'svelte/transition';
+  import { CODEX_PUBLIC } from '$lib/codex/launch';
 
   let open = $state(false);
 
@@ -49,7 +50,11 @@
       <button onclick={() => navigate('/rules')} class="nav-tower-button py-2 min-h-12 w-full text-center">RP Rules</button>
       <button onclick={() => navigate('/glossary')} class="nav-tower-button py-2 min-h-12 w-full text-center">Glossary</button>
       <button onclick={() => navigate('/guides')} class="nav-tower-button py-2 min-h-12 w-full text-center">Guides</button>
-      <button onclick={() => navigate('/codex')} class="nav-tower-button py-2 min-h-12 w-full text-center">Codex</button>
+      {#if CODEX_PUBLIC}
+        <button onclick={() => navigate('/codex')} class="nav-tower-button py-2 min-h-12 w-full text-center">Codex</button>
+      {:else}
+        <button onclick={() => navigate('/season-3')} class="nav-tower-button py-2 min-h-12 w-full text-center">Season 3</button>
+      {/if}
       <button onclick={() => navigate('/media')} class="nav-tower-button py-2 min-h-12 w-full text-center">Media</button>
     </nav>
 

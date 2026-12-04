@@ -13,7 +13,7 @@
   import AdminUnlock from '$lib/components/AdminUnlock.svelte';
   import MobileNav from '$lib/components/MobileNav.svelte';
   import SearchModal from '$lib/components/SearchModal.svelte';
-  import { openSearch } from '$lib/codex/search.svelte';
+  import { CODEX_PUBLIC } from '$lib/codex/launch';
 
   let mobileNav: MobileNav;
 
@@ -41,9 +41,6 @@
         <img src={teethLogo} alt="Logo" class="w-12 h-12 logo-drop-shadow" />
       </button>
       <div class="flex items-center gap-1">
-        <button onclick={() => openSearch()} class="text-tprimary hover:text-primary transition-colors duration-150 cursor-pointer p-2" aria-label="Search the Codex">
-          <i class="mdi mdi-magnify text-2xl"></i>
-        </button>
         <button
           onclick={() => mobileNav.toggleDrawer()}
           class="text-tprimary hover:text-primary transition-colors duration-150 cursor-pointer p-2"
@@ -73,11 +70,12 @@
         <button onclick={() => goto(resolve('/rules'))} class="nav-tower-button">RP Rules</button>
         <button onclick={() => goto(resolve('/glossary'))} class="nav-tower-button">Glossary</button>
         <button onclick={() => goto(resolve('/guides'))} class="nav-tower-button">Guides</button>
-        <button onclick={() => goto(resolve('/codex'))} class="nav-tower-button">Codex</button>
+        {#if CODEX_PUBLIC}
+          <button onclick={() => goto(resolve('/codex'))} class="nav-tower-button">Codex</button>
+        {:else}
+          <button onclick={() => goto(resolve('/season-3'))} class="nav-tower-button">Season 3</button>
+        {/if}
         <button onclick={() => goto(resolve('/media'))} class="nav-tower-button">Media</button>
-        <button onclick={() => openSearch()} class="nav-tower-button flex items-center justify-center" aria-label="Search the Codex" title="Search the Codex (Ctrl K)">
-          <i class="mdi mdi-magnify"></i>
-        </button>
         <!-- </div> -->
 
         <img
