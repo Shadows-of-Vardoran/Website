@@ -68,6 +68,18 @@ Unlike a sapphire, a charged topaz does not slowly even out with its surrounding
 
 In combat, a storm mage gathers energy and releases it. Condensed storm energy takes on the look of yellow lightning, and it behaves much as you would expect lightning to behave when someone controls it.
 
+## Known Uses in History
+
+**Storm is not lightning.** Derin Callain built a metal tower to channel storm energy into a chest of topaz. The tower overloaded, and the way it failed showed that storm magic and natural lightning are not the same thing. Derin also found that gold carries storm energy and silver stops it, and he rebuilt his study with silver safe zones.
+
+**The accumulators.** Reya Noir found that at a hotspot, storm magic can take hold of the thick ambient magic of that place and steer it into the matching gem. She charged an emerald, a miststone, and an amethyst this way, with no skill in unholy, illusion, or chaos magic. Building on that discovery, she designed the magical accumulator, a standing device that gathers the ambient magic at a hotspot and charges gems of that hotspot's school. A network of accumulators now stands open to the public.
+
+**Reading a wound.** Derin Callain probed a wounded man's magical flow with storm and found that magic cannot move through flesh that silver has burned. With the damage found, Honey Noir cut the burned tissue away and closed the wounds with light.
+
+**Finding the weak point.** During the breach of the ward on Dracula's castle door, storm mages probed the ward to feel where its energy ran thinnest, and guided the other casters to strike there.
+
+**Jewelry that fits the wearer.** Storm can trace the paths that magic takes through a person's body. Jewelers who work with mages use this to shape a piece so that its metal follows the wearer's own paths.
+
 ## What Storm Magic Can Do
 
 - Gather energy, ordinary or magical, and concentrate it.

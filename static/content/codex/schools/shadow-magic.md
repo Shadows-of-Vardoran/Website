@@ -114,7 +114,15 @@ No mortal can give up all knowledge of themselves. Every person keeps some core 
 
 ## Known Uses in History
 
-Dracula emerged in 1256 AF and spent years gathering power. In 1264 AF he began his campaign of slaughter and conquest with a force beyond blood magic, a force that would later be called shadow magic. It was the second magic the world had ever seen, and the first that did not belong to vampires alone. No army could stop him until the Church of Luminance answered with light.
+**Dracula's campaign.** Dracula emerged in 1256 AF and spent years gathering power. In 1264 AF he began his campaign of slaughter and conquest with a force beyond blood magic, a force that would later be called shadow magic. It was the second magic the world had ever seen, and the first that did not belong to vampires alone. No army could stop him until the Church of Luminance answered with light.
+
+**Shadow as art.** Wolf warped wood of many kinds with shadow and recorded what happened. The same working gave different results. The wood dissolved into a toxic mist, turned yellow and sweet smelling, or melted into goop, and one attempt left it simply twisted. Wolf came to describe shadow as an art form, closer to mixing colors than following a recipe.
+
+**Gold and silver.** Alina Graves sent shadow through gold chains, and it moved through them easily. The gold warped into a hard, jagged, foul smelling rock that was no longer gold at all. Silver bars beside the chains were untouched, because silver burned the shadow away before it could reach them. Many shadow mages now keep silver at hand as a safety measure.
+
+**A cage of thorns.** Wolf and a druid set out to grow a cage that could hold a wisp. Their first attempt grew caustic plants that attacked them. On the second attempt, with a clear intent to contain, shadow and druidic magic together grew a cage of root and shadow with barbs that pointed outward.
+
+**The ward on Dracula's door.** The ward on the door of Dracula's castle was mostly blood magic with a layer of shadow, and the shadow hardened when it was struck. Valenthia Du Angelus planned the breach. Shadow mages led by Amarilis pulled the hardened shadow aside with hundreds of charged obsidian, frost mages drained it away, chaos pierced the weak point, and storm mages guided the work. The ward tore open.
 
 ## Opposite
 
