@@ -97,6 +97,28 @@
           "icon": "lightning-bolt",
           "group": "schools",
           "related": ["schools/frost-magic", "specialties/storm-magic", "religions/faith-of-shifting-eons"]
+        },
+        {
+          "slug": "illusion-magic",
+          "name": "Illusion Magic",
+          "order": 5,
+          "tagline": "Brings the imagined into the world",
+          "colorKey": "teal",
+          "icon": "eye",
+          "group": "schools",
+          "aliases": ["Creation Magic"],
+          "related": ["schools/chaos-magic", "specialties/illusion-magic"]
+        },
+        {
+          "slug": "chaos-magic",
+          "name": "Chaos Magic",
+          "order": 6,
+          "tagline": "Erases what it touches",
+          "colorKey": "chaos",
+          "icon": "lightning-bolt",
+          "group": "schools",
+          "aliases": ["Unmaking"],
+          "related": ["schools/illusion-magic", "specialties/chaos-magic"]
         }
       ]
     },

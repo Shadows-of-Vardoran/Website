@@ -62,18 +62,6 @@ In combat, a frost mage makes small, contained zones of very low energy. Ice for
 
 A thrown chunk of frost ice hits like an extremely cold object. It strikes the target, and it pulls energy out of them where it lands.
 
-## Known Uses in History
-
-**Honey ice cream.** Hywel Abner channeled frost around a bowl of honey cream, freezing and mixing it at once. The heat he pulled out gathered around the bowl, and at the end he sent it out of an open window so the treat would not thaw. He published the method for anyone to use.
-
-**Frost against chaos.** Frost can shield an object from chaos unmaking, and it can strip away chaos that clings to a surface. The protection does not run both ways. Chaos erases ice with ease.
-
-**Cracking an enchantment.** Frost mages have learned to break an enchantment by draining one part of the working at a time, the way a thief works a lock. It works, but it often damages the enchanted item along with the enchantment.
-
-**Holding a crowd.** A frost mage does not have to drain one target at a time. A skilled mage can drain a whole area at once, slowing and stiffening everyone in it. This is a favorite of guards who must hold off a pack of attackers.
-
-**Field medicine.** Physicians use gentle frost to bring down a fever or the swelling around a wound before they treat it. Engineers use the same care to numb the stored energy in a storm powered device, so that it can be opened safely.
-
 ## What Frost Magic Can Do
 
 - Make a place, an object, or a body extremely cold by pulling the energy out of it.
@@ -90,6 +78,18 @@ A thrown chunk of frost ice hits like an extremely cold object. It strikes the t
 - Make magical ice. Frost ice is always ordinary ice.
 - Stop gravity. An object drained of energy still falls.
 - Drain magical energy as easily or as predictably as ordinary energy.
+
+## Known Uses in History
+
+**Honey ice cream.** Hywel Abner channeled frost around a bowl of honey cream, freezing and mixing it at once. The heat he pulled out gathered around the bowl, and at the end he sent it out of an open window so the treat would not thaw. He published the method for anyone to use.
+
+**Frost against chaos.** Frost can shield an object from chaos unmaking, and it can strip away chaos that clings to a surface. The protection does not run both ways. Chaos erases ice with ease.
+
+**Cracking an enchantment.** Frost mages have learned to break an enchantment by draining one part of the working at a time, the way a thief works a lock. It works, but it often damages the enchanted item along with the enchantment.
+
+**Holding a crowd.** A frost mage does not have to drain one target at a time. A skilled mage can drain a whole area at once, slowing and stiffening everyone in it. This is a favorite of guards who must hold off a pack of attackers.
+
+**Field medicine.** Physicians use gentle frost to bring down a fever or the swelling around a wound before they treat it. Engineers use the same care to numb the stored energy in a storm powered device, so that it can be opened safely.
 
 ## Opposite
 
