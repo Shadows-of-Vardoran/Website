@@ -41,6 +41,12 @@ This is harder than taking warmth. Warmth always behaves the same way. Magic doe
 
 **Mytts.** A Mytt lives on magic, and draining one is cruel. Mytts describe it as suffocating. A Mytt drained of all their magic will die, though, as Mytts always do, they reconstitute in a new body.
 
+## A Wall Against Magic
+
+Because frost takes power away, a frost mage can make a hollow that power cannot cross. A spell that reaches a place drained of warmth and power falters and fades, the way a fire dies when it reaches bare stone. No other school stands against the flow of magic so well.
+
+This makes frost the classic safeguard. Ritualists who attempt a dangerous working often keep a frost mage at the edge of the circle, ready to drain away any power that slips loose. In a fight, frost mages are prized as defenders, standing between their allies and the spells thrown at them.
+
 ## Sapphires
 
 Sapphire is the gem of frost. A sapphire prepared by a frost mage holds no power. It holds an emptiness, the way a sealed jar can hold nothing at all. A mage who draws on a prepared sapphire draws on that stored hollow, and can reach colder and further than they could alone.
@@ -75,6 +81,8 @@ No one fully understands why frost works as it does, and the question is old.
 
 **Honey ice cream.** Hywel Abner channeled frost around a bowl of honey cream, freezing and mixing it at once. The heat pulled out of the cream gathered around the bowl, and at the end Hywel sent it out of an open window so the treat would not thaw. Hywel published the method for anyone to use.
 
+**Clearing the way for healers.** A curse buries itself among a patient's own magic, and the noise of it all can hide the damage the curse is doing. Healers working against curses often ask a frost mage to drain the stray magic away from the patient first. With the interference cleared, a blood mage or another healer can sense the damage underneath and set to work on it.
+
 **Cracking an enchantment.** Frost mages have learned to break an enchantment by draining one part of the working at a time, the way a thief works a lock. It works, but it often damages the enchanted item along with the enchantment.
 
 **Holding a crowd.** A frost mage does not have to drain one target at a time. A skilled mage can drain a whole area at once, slowing and stiffening everyone in it. This is a favorite of guards who must hold off a pack of attackers.
@@ -89,6 +97,7 @@ No one fully understands why frost works as it does, and the question is old.
 - Chill a drink, frost a window, or freeze a puddle or a bucket of water.
 - Keep food fresh, or keep a body from decaying.
 - Use frost in combat, including ice shields, ice spears, and slowing an enemy who is fighting you.
+- Block or weaken spells aimed at you or your allies in combat.
 - Bring down a fever or swelling, as part of treatment.
 
 **RP with care.** Follow the limits, and get consent when another player's character is affected.
@@ -96,6 +105,7 @@ No one fully understands why frost works as it does, and the question is old.
 - Drain the magic from another character, a ward, an enchantment, or a charged gem. Remember that draining magic is unpredictable.
 - Drain a Mytt. This is very painful for them. Draining them completely kills them, and they then reconstitute.
 - Freeze an area with other characters in it.
+- Stand as a safeguard at a ritual, ready to drain away power that slips loose. Agree on this with whoever leads the ritual.
 
 **Open a ticket.**
 - Effects on a large scale, such as freezing a lake, a building, or the weather.
