@@ -92,13 +92,13 @@ Light magic works normally on Humans, Talam, and Werewolves. A Talam's body is t
 
 ### Vampires
 
-Vampirism is a separation from humanity, so a vampire is not in their true state. Light magic heals a vampire's minor injuries, but the vampire finds it uncomfortable. When a large amount of light acts on a vampire's whole body, it tries to pull them back toward being human. Their vampirism resists, and it is very painful. In extreme cases the vampire turns to ash and must reconstitute.
+Vampirism is a separation from humanity, so a Vampire is not in their true state. Light magic heals a Vampire's minor injuries, but the Vampire finds it uncomfortable. When a large amount of light acts on a Vampire's whole body, it tries to pull them back toward being Human. Their vampirism resists, and it is very painful. In extreme cases the Vampire turns to ash and must reconstitute.
 
 Vampires can practice light magic. They must take care when they turn it on themselves, and use it only in very small, focused amounts.
 
 ### Blood Samples
 
-Light magic can turn a sample of vampire blood, or of Werewolf blood, back into living human blood.
+Light magic can turn a sample of Vampire blood, or of Werewolf blood, back into living Human blood.
 
 ### Mytts
 
@@ -124,11 +124,9 @@ The two do not simply cancel each other out in a fight. See [[Opposites]] for ho
 
 Quartz is the gem of light magic. A quartz stores light magic and nothing else. See [[Gems]].
 
-Light magic cannot fill a gem with power. Holding power is not part of a gem's true state, and light magic does not make power out of nothing.
-
 ## Light in a Fight
 
-When light magic takes a visible form, it takes the form of light. <span class="text-accent">It is real light.</span> It can blind, and it can light up a dark room. It is not sunlight, though, and it does not burn vampires the way the sun does. Sunlight is something separate.
+When light magic takes a visible form, it takes the form of light. <span class="text-accent">It is real light.</span> It can blind, and it can light up a dark room. It is not sunlight, though, and it does not burn Vampires the way the sun does. Sunlight is something separate.
 
 A mage can condense this light enough to strike with it. In practice, mages use it to make small round barriers, to fire beams and bolts, and to bathe others in healing light. A mage could shape it into other forms, but a shape lasts only while the mage keeps channeling, and it is of doubtful use.
 
@@ -172,7 +170,7 @@ When a patient came in with a punctured lung and shattered bones, Dr. Edward Oak
 
 ### Blood Made Living Again
 
-Selina Bright tested light magic on samples of vampire blood and Werewolf blood. Both turned back into living human blood, of the same type the person had before they were turned. This is one of the most important discoveries yet in the search to understand these conditions.
+Selina Bright tested light magic on samples of Vampire blood and Werewolf blood. Both turned back into living Human blood, of the same type the person had before they were turned. This is one of the most important discoveries yet in the search to understand these conditions.
 
 ### The Farbane Fires
 
@@ -180,11 +178,11 @@ When fire burned inside the great trees of Farbane, mages of several schools wor
 
 ## Rules at a Glance, OOC
 
-<span class="text-warm">If this page says light magic can do it, you can RP it.</span> You do not need a ticket. Everything described above, from mending a broken vase to turning a vampire blood sample back into human blood, is yours to use. Play it with confidence.
+<span class="text-warm">If this page says light magic can do it, you can RP it.</span> You do not need a ticket. Everything described above, from mending a broken vase to turning a Vampire blood sample back into Human blood, is yours to use. Play it with confidence.
 
 ### Respect Other Players
 
-Get consent before you use light magic on another player's character, as with any magic. This includes healing them and striking them. Light is very painful for a vampire in large amounts on the whole body, and it can turn them to ash, after which they reconstitute. You may RP this freely, with the vampire's player's consent. Light is also far stronger on a Mytt than on anyone else.
+Get consent before you use light magic on another player's character, as with any magic. This includes healing them and striking them. Light is very painful for a Vampire in large amounts on the whole body, and it can turn them to ash, after which they reconstitute. You may RP this freely, with the Vampire's player's consent. Light is also far stronger on a Mytt than on anyone else.
 
 ### When to Open a Ticket
 
@@ -209,9 +207,8 @@ Open a ticket when you want to do any of these.
 - Light magic cannot read, change, or restore a mind, a memory, or an idea.
 - Light magic cannot detect a spoken lie or make a person honest.
 - Light magic cannot act on will.
-- Light magic cannot fill a gem with energy.
 - Light magic cannot uncover something that is only out of sight.
-- A vampire who practices light magic may use it on themselves only in very small, focused amounts.
+- A Vampire who practices light magic may use it on themselves only in very small, focused amounts.
 
 ### With Other Schools
 

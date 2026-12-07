@@ -43,7 +43,7 @@ A druid who wanted to learn one of the four could stop practicing druidic magic 
 
 ## Who Practices Druidic Magic
 
-Most druids are Talam, but they are not the only ones. Humans and Werewolves practice druidic magic too. Some vampires do, though it is rare. Mytts cannot practice it at all.
+Most druids are Talam, but they are not the only ones. Humans and Werewolves practice druidic magic too. Some Vampires do, though it is rare. Mytts cannot practice it at all.
 
 ## Where It Came From
 

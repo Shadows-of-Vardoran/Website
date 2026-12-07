@@ -1,6 +1,6 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-red-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-red-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Only vampires can channel blood magic. Humans, Talam, Werewolves, and Mytts cannot. Anyone can still make use of it through rituals and crafted devices.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-red-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-red-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Only Vampires can channel blood magic. Humans, Talam, Werewolves, and Mytts cannot. Anyone can still make use of it through rituals and crafted devices.</span></div>
 
-Blood magic moves life. It never makes it. A blood mage draws life out of one living body, carries it, and gives it to another, and every gift is paid for by someone. It is the oldest magic the world has known, and for centuries it belonged to vampires alone.
+Blood magic moves life. It never makes it. A blood mage draws life out of one living body, carries it, and gives it to another, and every gift is paid for by someone. It is the oldest magic the world has known, and for centuries it belonged to Vampires alone.
 
 ## Blood Carries Life
 
@@ -12,9 +12,9 @@ This is why every working of blood magic takes the form of blood. When a blood m
 
 <span class="text-warm">Life force cannot be made out of nothing, and blood magic cannot destroy it.</span> A blood mage can only move it from one vessel to another. It moves from a source to the mage, from the mage to someone else, or from one person to another. The account must always balance.
 
-A vampire who heals someone must find that life force somewhere. Either they spend their own, or they draw it from another living source as they heal. In the middle of a fight, most vampires simply spend their own.
+A Vampire who heals someone must find that life force somewhere. Either they spend their own, or they draw it from another living source as they heal. In the middle of a fight, most Vampires simply spend their own.
 
-The exchange can be felt on both sides. To the vampire, drawn life force arrives as a second pulse, warm and quick, beating under their own. The one it is drawn from grows light-headed and weak, as after a long bleed.
+The exchange can be felt on both sides. To the Vampire, drawn life force arrives as a second pulse, warm and quick, beating under their own. The one it is drawn from grows light-headed and weak, as after a long bleed.
 
 > "Nothing is made," blood mages say. "Someone always pays."
 
@@ -23,14 +23,14 @@ The exchange can be felt on both sides. To the vampire, drawn life force arrives
 Every working of blood magic needs three things.
 
 1. <span class="text-warm">A living source.</span> The life force must come from a living creature, a person or an animal. It cannot come from the dead, from the air, or from objects. The source does not need to be willing. It only needs to be alive.
-2. <span class="text-warm">A vampire to channel it.</span> Only vampires can channel blood magic through their own bodies. A mortal who tries it finds the life force tearing through a body that cannot hold it.
+2. <span class="text-warm">A Vampire to channel it.</span> Only Vampires can channel blood magic through their own bodies. A mortal who tries it finds the life force tearing through a body that cannot hold it.
 3. <span class="text-warm">A physical connection.</span> The source, the mage, and the target must be joined by something physical. That link is almost always blood.
 
 > "The dead have nothing to give."
 
 ## Who Can Use It
 
-Anyone can make use of blood magic, even those who cannot channel it. A ritual or a crafted device can hold blood magic and carry it through itself, instead of through a person's body. A human doctor can heal a wound with a blood working, as long as the life force runs through the working and not through the doctor. This is true of every school, not only blood. With the right tools, anyone can make use of magic that they cannot channel themselves.
+Anyone can make use of blood magic, even those who cannot channel it. A ritual or a crafted device can hold blood magic and carry it through itself, instead of through a person's body. A Human doctor can heal a wound with a blood working, as long as the life force runs through the working and not through the doctor. This is true of every school, not only blood. With the right tools, anyone can make use of magic that they cannot channel themselves.
 
 ## Plants
 
@@ -50,15 +50,15 @@ This is the root of vampiric shapeshifting, and of more lasting changes made thr
 
 ### Mytts
 
-Blood magic works on a Mytt's body too. Drastic changes cause a Mytt severe pain, and they can kill a Mytt just as they could kill a human. A Mytt who dies this way reconstitutes in a new body.
+Blood magic works on a Mytt's body too. Drastic changes cause a Mytt severe pain, and they can kill a Mytt just as they could kill a Human. A Mytt who dies this way reconstitutes in a new body.
 
 ## Keeping Someone Alive
 
-Blood magic can keep a living body going past the point where it would fail, by feeding it life force from outside. This buys healers time to try other measures. <span class="text-accent">It is one of the few kinds of healing that only a vampire can give.</span>
+Blood magic can keep a living body going past the point where it would fail, by feeding it life force from outside. This buys healers time to try other measures. <span class="text-accent">It is one of the few kinds of healing that only a Vampire can give.</span>
 
 ## Silver
 
-<span class="text-warm">Silver is the great weakness of blood magic.</span> It blocks the flow of life force. Against a vampire, silver does more than wound. It stops the vampire from using blood magic to heal the wound. This is why silver is so devastating to vampires in particular. For more on vampires, see [[Vampire]].
+<span class="text-warm">Silver is the great weakness of blood magic.</span> It blocks the flow of life force. Against a Vampire, silver does more than wound. It stops the Vampire from using blood magic to heal the wound. This is why silver is so devastating to Vampires in particular. For more on Vampires, see [[Vampire]].
 
 ## Rubies and Crystals
 
@@ -82,17 +82,17 @@ The natural philosophers of the Archivum are divided. One side holds that life i
 
 ### In Qalidran
 
-In Qalidran, blood magic is the holy magic. The Great Temple teaches that vampires carry a spark of the Progenitor's divinity in their blood, and that their command over blood is his gift. To the faithful, a vampire who heals with blood is sharing that gift, and they call the craft the <span class="text-accent">Scarlet Gift</span>. A Qalidric vampire who hears light magic called holy will likely think you mean blood. See [[The Great Temple of Qalidran]].
+In Qalidran, blood magic is the holy magic. The Great Temple teaches that Vampires carry a spark of the Progenitor's divinity in their blood, and that their command over blood is his gift. To the faithful, a Vampire who heals with blood is sharing that gift, and they call the craft the <span class="text-accent">Scarlet Gift</span>. A Qalidric Vampire who hears light magic called holy will likely think you mean blood. See [[The Great Temple of Qalidran]].
 
 ### Within the Church of Luminance
 
-The faithful of the Church of Luminance are divided. Most hold that many kinds of magic can serve the good of all beneath the Light, and some would grant even this one a place, though few priests would say so to a vampire. A smaller, harder faction, the one that took up arms against Dracula, holds that light magic alone is the god's gift, and that every other magic is a temptation. To them, blood magic is the plainest proof. It makes nothing. It only takes, and every life a blood mage gives was taken from someone else. They call it the <span class="text-accent">Red Theft</span>. See [[Church of Luminance]].
+The faithful of the Church of Luminance are divided. Most hold that many kinds of magic can serve the good of all beneath the Light, and some would grant even this one a place, though few priests would say so to a Vampire. A smaller, harder faction, the one that took up arms against Dracula, holds that light magic alone is the god's gift, and that every other magic is a temptation. To them, blood magic is the plainest proof. It makes nothing. It only takes, and every life a blood mage gives was taken from someone else. They call it the <span class="text-accent">Red Theft</span>. See [[Church of Luminance]].
 
 ## Known Uses in History
 
 ### Regrowing a Hand
 
-Vampires have regrown lost flesh with blood magic for as long as there have been vampires. In Vardoran, Listelle LaBlanc designed a ritual of this kind after Beau lost both hands. The ritual ringed a pool of blood essence with rubies to steer its flow, and in the pool new bone, tendon, and muscle grew. The hands regrew quickly. Listelle's design became the base for later regrowth rituals.
+Vampires have regrown lost flesh with blood magic for as long as there have been Vampires. In Vardoran, Listelle LaBlanc designed a ritual of this kind after Beau lost both hands. The ritual ringed a pool of blood essence with rubies to steer its flow, and in the pool new bone, tendon, and muscle grew. The hands regrew quickly. Listelle's design became the base for later regrowth rituals.
 
 ### Holding a Wound
 
@@ -135,10 +135,10 @@ Open a ticket when you want to do any of these.
 - The life force must come from a living creature. Blood magic cannot draw it from the dead, from the air, or from objects.
 - Blood magic cannot take hold of the life force of plants.
 - When you heal someone, you spend your own life force or draw it from another living source.
-- Only vampires can channel blood magic through their own bodies. Everyone else can use it only through rituals and crafted devices.
+- Only Vampires can channel blood magic through their own bodies. Everyone else can use it only through rituals and crafted devices.
 - Every working needs a physical connection, almost always blood.
 - Blood magic always takes the form of blood.
-- Silver blocks blood magic. A vampire cannot heal a silver wound with blood magic.
+- Silver blocks blood magic. A Vampire cannot heal a silver wound with blood magic.
 - The more complex a change to a body, the greater the risk that the subject dies.
 
 ### With Other Schools

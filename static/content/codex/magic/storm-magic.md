@@ -30,7 +30,7 @@ Storm mages can learn to sense how magical energy moves. This is not a passive s
 
 With practice, a storm mage can use this to find hidden enchantments, trace active spells, and notice odd or hidden features in a working. This makes storm mages valuable for studying magical events, finding enchantments that are hard to see, and mapping how energy moves through a place.
 
-It has limits. A Mytt's body is built much like a human's, so an ordinary storm mage cannot tell a Mytt from a human this way. A very experienced one probably can.
+It has limits. A Mytt's body is built much like a Human's, so an ordinary storm mage cannot tell a Mytt from a Human this way. A very experienced one probably can.
 
 ## Losing Control
 

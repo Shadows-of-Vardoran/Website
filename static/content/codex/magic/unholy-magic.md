@@ -1,4 +1,4 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-green-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-green-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Only vampires and humans can practice unholy magic. Talam, Werewolves, and Mytts cannot. Anyone can still make use of it through rituals and crafted devices.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-green-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-green-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Only Vampires and Humans can practice unholy magic. Talam, Werewolves, and Mytts cannot. Anyone can still make use of it through rituals and crafted devices.</span></div>
 
 Unholy magic imposes will onto magic. An unholy mage does not work with the nature of magic, the way a storm or frost mage does. They fill it with their own intent, and the magic carries out what they want. It is the school of the stubborn, and of the dead, who can be more stubborn still.
 
@@ -14,7 +14,7 @@ An unholy mage takes raw magic and soaks it with their will. They give it a comm
 
 Those who practice it say imposing will feels like pressing a seal into cooling wax. There is a steady push behind the eyes, then a moment when the shape takes and the thing begins to move.
 
-Only vampires and humans can learn to work unholy magic. Mastering it takes as much dedication as any other school.
+Only Vampires and Humans can learn to work unholy magic. Mastering it takes as much dedication as any other school.
 
 ## Animating the Inanimate
 
@@ -151,7 +151,7 @@ Open a ticket when you want to do any of these.
 - Unholy magic cannot bring the dead back to life. Animation is not resurrection.
 - An animated thing is never alive or aware. It follows only the commands it was given.
 - Mental fragments are used up. Once they are spent, that person cannot be reached again.
-- Only vampires and humans can practice unholy magic. Everyone else can use it only through rituals and crafted devices.
+- Only Vampires and Humans can practice unholy magic. Everyone else can use it only through rituals and crafted devices.
 - An emerald stores only unholy magic, and scourgestone carries only unholy magic.
 
 ### With Other Schools

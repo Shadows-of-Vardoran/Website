@@ -54,7 +54,7 @@ When a warping goes in a direction you did not want, light magic can pull it bac
 
 ## Shadow and the Races
 
-**Vampires.** Shadow magic does not strengthen, heal, or empower a vampire. A vampire is already warped away from their true state, and shadow magic only warps them further.
+**Vampires.** Shadow magic does not strengthen, heal, or empower a Vampire. A Vampire is already warped away from their true state, and shadow magic only warps them further.
 
 **Mytts.** Shadow magic affects a Mytt the same way it affects anyone else.
 
@@ -92,7 +92,7 @@ Stygian shards are shadow magic in crystal form. They form during the rituals th
 - Heal or restore anything.
 - Touch a person's mind, memory, perception, or will.
 - Control the result of a warping completely.
-- Strengthen or empower a vampire.
+- Strengthen or empower a Vampire.
 
 ## Shadow Magic in Combat
 
@@ -116,7 +116,7 @@ No mortal can give up all knowledge of themselves. Every person keeps some core 
 
 ### Dracula's campaign
 
-Dracula emerged in 1256 AF and spent years gathering power. In 1264 AF he began his campaign of slaughter and conquest with a force beyond blood magic, a force that would later be called shadow magic. It was the second magic the world had ever seen, and the first that did not belong to vampires alone. No army could stop him until the Church of Luminance answered with light.
+Dracula emerged in 1256 AF and spent years gathering power. In 1264 AF he began his campaign of slaughter and conquest with a force beyond blood magic, a force that would later be called shadow magic. It was the second magic the world had ever seen, and the first that did not belong to Vampires alone. No army could stop him until the Church of Luminance answered with light.
 
 ### Shadow as art
 
