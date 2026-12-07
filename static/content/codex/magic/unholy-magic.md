@@ -28,7 +28,7 @@ Unholy magic is not elemental magic. An elemental mage moves stone by force. An 
 
 ## Commands Held in Stone
 
-<span class="text-accent">Scourgestone holds the command, unholy magic carries it out, and a charged emerald gives it power.</span> An artificer can set a series of commands into scourgestone, and unholy magic will carry them out, step by step. With all three, a device can work through its commands on its own, with no mage guiding it from moment to moment.
+<span class="text-accent">Scourgestone holds the command, unholy magic carries it out, and a charged emerald gives it power.</span> An artificer can set a whole series of commands into the stone, and a device built this way works through them step by step, with no mage guiding it from moment to moment.
 
 Scourgestone carries only unholy magic, and that makes it the base for magical jewelry. Unholy magic shapes and directs other magic, so a piece set in scourgestone acts as a mold that a working can be poured into. A result is far easier to reach this way than by shaping the working in the open.
 
