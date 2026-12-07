@@ -150,7 +150,18 @@
           "icon": "sprout",
           "group": "frameworks",
           "aliases": ["Druidism"],
-          "related": ["specialties/druidic-magic", "races/talam"]
+          "related": ["schools/elemental-magic", "specialties/druidic-magic", "races/talam"]
+        },
+        {
+          "slug": "elemental-magic",
+          "name": "Elemental Magic",
+          "order": 10,
+          "tagline": "Moves fire, water, earth, wind, and lightning",
+          "colorKey": "orange",
+          "icon": "fire",
+          "group": "frameworks",
+          "aliases": ["Elementalism"],
+          "related": ["schools/druidic-magic", "specialties/elemental-magic"]
         }
       ]
     },

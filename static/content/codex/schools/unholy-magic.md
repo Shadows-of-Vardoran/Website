@@ -104,7 +104,7 @@ A rarer combat use draws on mental fragments. A mage can pull fragments together
 
 **Laying a will to rest.** A mage visited an old grave, repaired the broken headstone, and stirred the ground with unholy magic to reach the dead man's mental fragments. Calling to the fragments did nothing. Only when the mage commanded them with his full will did they come together. The dead man spoke, and then the mage laid him to rest.
 
-**Only the rules they are given.** A student animated a mannequin to stand guard, and it attacked the staff who came near. She animated a suit of clothes to fetch things, and it fetched the same thing over and over. Animated objects follow exactly the instructions they are given, and nothing more. A wise necromancer thinks through every instruction before stamping it.
+**Only the rules they are given.** A student animated a mannequin to stand guard, and it attacked the staff who came near. The same student animated a suit of clothes to fetch things, and it fetched the same thing over and over. Animated objects follow exactly the instructions they are given, and nothing more. A wise necromancer thinks through every instruction before stamping it.
 
 **The Lady of the Crypt.** A being known as the Lady of the Crypt ruled a crypt full of the dead through her own stamped instructions. Listelle LaBlanc led a band of willful casters against her. They joined their wills to cancel her instructions, and Listelle projected her will across the crypt through charged emeralds. Together they rewrote the intent of a cage built for torture, subdued the Lady, and found the Unholy Obelisk.
 

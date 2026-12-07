@@ -81,7 +81,7 @@ A thrown chunk of frost ice hits like an extremely cold object. It strikes the t
 
 ## Known Uses in History
 
-**Honey ice cream.** Hywel Abner channeled frost around a bowl of honey cream, freezing and mixing it at once. The heat he pulled out gathered around the bowl, and at the end he sent it out of an open window so the treat would not thaw. He published the method for anyone to use.
+**Honey ice cream.** Hywel Abner channeled frost around a bowl of honey cream, freezing and mixing it at once. The heat pulled out of the cream gathered around the bowl, and at the end Hywel sent it out of an open window so the treat would not thaw. Hywel published the method for anyone to use.
 
 **Frost against chaos.** Frost can shield an object from chaos unmaking, and it can strip away chaos that clings to a surface. The protection does not run both ways. Chaos erases ice with ease.
 

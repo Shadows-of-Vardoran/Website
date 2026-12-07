@@ -78,7 +78,7 @@ Blood magic always takes the form of blood. In combat it appears as streams of b
 
 ## Known Uses in History
 
-**Regrowing a hand.** Vampires have used blood magic to regrow lost flesh for as long as there have been vampires. In Vardoran, Listelle LaBlanc designed a ritual of this kind after Beau lost both hands. She ringed a pool of blood essence with rubies to steer its flow, and in the pool new bone, tendon, and muscle grew. The hands regrew quickly. Her design became the base for later regrowth rituals.
+**Regrowing a hand.** Vampires have used blood magic to regrow lost flesh for as long as there have been vampires. In Vardoran, Listelle LaBlanc designed a ritual of this kind after Beau lost both hands. The ritual ringed a pool of blood essence with rubies to steer its flow, and in the pool new bone, tendon, and muscle grew. The hands regrew quickly. Listelle's design became the base for later regrowth rituals.
 
 **Holding a wound.** Blood magic is a powerful aid in surgery. A blood mage can hold a patient's blood in place across a deep wound, and force it back when the patient moves, while another healer stitches. It is exhausting work for the blood mage, but it keeps the patient from bleeding out.
 

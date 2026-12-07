@@ -92,7 +92,7 @@ In combat, a storm mage gathers energy and releases it. Condensed storm energy t
 
 **Storm is not lightning.** Derin Callain built a metal tower to channel storm energy into a chest of topaz. The tower overloaded, and the way it failed showed that storm magic and natural lightning are not the same thing. Derin also found that gold carries storm energy and silver stops it, and he rebuilt his study with silver safe zones.
 
-**The accumulators.** Reya Noir found that at a hotspot, storm magic can take hold of the thick ambient magic of that place and steer it into the matching gem. She charged an emerald, a miststone, and an amethyst this way, with no skill in unholy, illusion, or chaos magic. Building on that discovery, she designed the magical accumulator, a standing device that gathers the ambient magic at a hotspot and charges gems of that hotspot's school. A network of accumulators now stands open to the public.
+**The accumulators.** Reya Noir found that at a hotspot, storm magic can take hold of the thick ambient magic of that place and steer it into the matching gem. Reya charged an emerald, a miststone, and an amethyst this way, with no skill in unholy, illusion, or chaos magic. Building on that discovery, Reya designed the magical accumulator, a standing device that gathers the ambient magic at a hotspot and charges gems of that hotspot's school. A network of accumulators now stands open to the public.
 
 **Reading a wound.** Derin Callain probed a wounded man's magical flow with storm and found that magic cannot move through flesh that silver has burned. With the damage found, Honey Noir cut the burned tissue away and closed the wounds with light.
 
