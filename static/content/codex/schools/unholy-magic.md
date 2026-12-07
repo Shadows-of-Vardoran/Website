@@ -46,6 +46,8 @@ Most ambient magical energy in the world has no school. In some places, it takes
 
 Graveyards become unholy hotspots on their own. The mental fragments in the buried bodies leak a trace of their lingering will into the area. That will soaks into the ambient magic around it, and the magic becomes unholy energy. Battlefields can do the same.
 
+The living leak will too, but only a little. One person's will, even a strong one, is far too faint to matter. In theory, though, a place where many people push their will hard, again and again, over a long time, could slowly build up enough to become an unholy hotspot. This is rare, and no one is quite sure how it could be done on purpose.
+
 When the energy at any hotspot grows thick enough, it can cause magical effects all by itself. At a chaos hotspot, something might simply be erased. At an unholy hotspot, something gets animated, and since the will in a graveyard came from the dead, it is usually the dead that rise. This is why so many graveyards have skeletons walking in them.
 
 A thick unholy hotspot also helps a practitioner. The will already in the ground gives the mage material to work with, so they do not have to supply it all themselves.
