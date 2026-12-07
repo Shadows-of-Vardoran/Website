@@ -1,83 +1,81 @@
-Frost magic removes energy. Cold and ice are not the magic itself. They are what happens when energy leaves a place. A frost mage does not create cold. They take away heat, and cold is what is left behind.
+Frost magic takes warmth away. A frost mage does not make cold. They draw the warmth out of a thing, and cold is what remains when the warmth is gone. Ice, frost, and the bite of a winter wind are only the shadow that the missing warmth leaves behind.
 
-## Energy
+## What Frost Takes
 
-Frost magic and [[Storm Magic|storm magic]] act on the same thing, which is energy. This means energy of every kind, the ordinary warmth and motion of the world and magical energy alike. Scholars do not draw a hard line between the two. To a frost or storm mage, energy is energy.
+To a frost mage, warmth is more than heat. It is the quiet life in a thing, the motion in water, the heat in blood, and the restless stir of the world. Frost magic takes all of it, and it takes magic too.
 
-The two schools pull in opposite directions. Storm gathers energy and concentrates it. Frost takes energy away and disperses it.
+Its opposite is [[Storm Magic|storm magic]]. A storm mage gathers that same restless power together until it bursts. A frost mage draws it away until all is still. The two schools reach for the same thing from opposite ends.
 
-## The World Pushes Back
+> "Cold is not given. It is taken."
 
-The world always tries to even itself out. Energy flows from places that have more of it into places that have less. When a frost mage pulls energy out of a place, the world immediately starts to fill the gap again.
+## The World Will Not Stay Empty
 
-This means frost effects only last while the mage keeps channeling. When the mage stops, the cold begins to fade, and the surroundings warm it back up. A wall of ice that a frost mage has raised melts at a normal rate once the channeling stops.
+Every frost mage learns the same lesson early. The world will not stay empty. The moment a mage draws the warmth out of a place, the world begins to pour it back, and the cold lasts only as long as the mage keeps pulling.
 
-This is not a weakness of frost in particular. It is how the school works. Every frost effect is a moment of imbalance that the world is constantly trying to correct.
+When the mage stops, the cold fades. A wall of ice that a frost mage has raised melts as any ice would, at its own pace, once the mage lets it go. Every working of frost is a moment of stillness that the world is already undoing.
 
-## The Ice Is Ordinary
+> "You do not ask the tide why it comes in," frost mages say. "You learn when."
 
-Frost ice is ordinary ice. When a frost mage pulls the energy out of a place, the place gets very cold, and the water in the air or on the ground freezes. The ice is a side effect of the cold, and the cold is a side effect of the missing energy. At no point is the ice itself magical.
+## The Ice Is Only Ice
 
-This is different from an elemental mage who makes ice. An [[Elemental Magic|elemental mage]] makes ice by taking control of the water itself and pressing it together. A frost mage makes ice by taking the energy away and letting the water freeze on its own.
+Frost ice is ordinary ice. When a frost mage drains the warmth from a place, the water in the air and on the ground freezes on its own. There is no magic in the ice itself. It is simply what water does when the warmth is gone.
 
-## Frost and the Body
+Elementalists make ice too, but in a different way. An [[Elemental Magic|elementalist]] takes hold of the water itself and presses it into ice. A frost mage takes the warmth away and lets the water freeze.
 
-When a frost mage pulls energy out of a living body, the body cools down sharply. Everything that extreme cold does to a body can follow.
+## Frost and the Living
 
-- The body's movements slow as its insides start to freeze up.
-- The heart slows.
-- Flesh can suffer frostbite.
+A body drained of its warmth suffers everything that the deepest winter can do.
+
+- Its movements slow, as it stiffens from within.
+- Its heart slows.
+- Its flesh can be bitten by frost.
 - Enough of it can kill.
 
-Frost can also be used to keep things. Food kept cold by frost magic does not spoil, and a corpse kept cold does not decay.
+Frost also keeps. Food held cold by a frost mage does not spoil, and the dead held cold do not decay. Healers and undertakers both have reason to value a frost mage.
 
-## Draining Magical Energy
+## Draining Magic
 
-Because frost acts on all energy, a frost mage can also pull magical energy out of things. A frost mage can drain a ward, a charged gem, a spell that is in progress, or even another mage.
+A frost mage can draw magic out of things as well as warmth. A skilled one can drain a ward, empty a charged gem, starve a spell that is being cast, or even pull the magic out of another mage.
 
-This is harder than draining ordinary energy. Ordinary energy behaves the same way every time. Magical energy does not. It behaves differently depending on what kind of magic it is, what it was made to do, and how it was put together. Pulling magical energy out of a ward, out of a curse, or out of a person's [[Meridians|meridians]] gives a different result every time, and the mage must adapt. Most frost mages only attempt this after they have mastered ordinary energy.
+This is harder than taking warmth. Warmth always behaves the same way. Magic does not. Every working is different, shaped by its school, its purpose, and the hand that made it, and drawing it out of a ward or a curse or a person's [[Meridians|meridians]] never goes quite the same way twice. Most frost mages leave it alone until they have mastered warmth.
 
-**Mytts.** A Mytt's body runs on magical energy. Draining a Mytt is extremely unpleasant for them, and they describe it as a feeling of suffocating. A Mytt who is completely deprived of magical energy will eventually die.
+**Mytts.** A Mytt lives on magic, and draining one is cruel. Mytts describe it as suffocating. A Mytt drained of all their magic will die.
 
 ## Sapphires
 
-Sapphire is the gem of frost magic. A sapphire used for frost does not store energy. It stores the lack of it. A frost mage empties the sapphire of energy, and the sapphire holds that emptiness the way a sealed jar holds a vacuum.
+Sapphire is the gem of frost. A sapphire prepared by a frost mage holds no power. It holds an emptiness, the way a sealed jar can hold nothing at all. A mage who draws on a prepared sapphire draws on that stored hollow, and can reach colder and further than they could alone.
 
-When a frost mage channels through a prepared sapphire, they draw on that stored emptiness instead of making a new one from nothing. This lets them make stronger or longer effects than they could make alone.
-
-The world pushes back on sapphires too. A sapphire that holds an emptiness slowly takes in energy from its surroundings until the emptiness is filled. The mage must empty it again before it is useful. See [[Gems]].
+The world will not let a sapphire stay empty either. Over time it fills again, slowly, with the warmth around it, and must be emptied once more before it is useful. See [[Gems]].
 
 ## Builders Who Know How Things Break
 
-Frost mages learn a great deal about how things fail. Pulling the energy out of stone, metal, wood, and flesh shows where each one is weak, and where it cracks under stress. A frost mage who has frozen and shattered a dozen kinds of stone knows more about stone than most builders learn in a lifetime.
+Frost mages come to know how things fail. Draining the warmth from stone, metal, wood, and flesh shows where each one is weak, and where it will crack. A frost mage who has frozen and shattered a dozen kinds of stone knows more about stone than most masons learn in a lifetime.
 
-This makes frost mages surprisingly good builders, architects, and engineers. They understand materials from the side of failure, and that teaches them how to build things that do not fail.
+This is why so many frost mages become fine builders and engineers.
 
-## Frost Magic in Combat
+> "Know where it breaks, and you know how to build it."
 
-In combat, a frost mage makes small, contained zones of very low energy. Ice forms around these zones on its own, from the water in the area. By shaping the low energy zones, the mage shapes the ice.
+## Frost in a Fight
 
-- A flat plane of low energy becomes a shield of ice.
-- A long, narrow zone becomes a spear of ice that the mage can throw.
+In a fight, a frost mage drains small pockets of the air until they are bitterly cold, and the water in the air freezes around them. By shaping the pockets, the mage shapes the ice. A flat sheet of cold becomes a shield. A long, narrow one becomes a spear to throw.
 
-A thrown chunk of frost ice hits like an extremely cold object. It strikes the target, and it pulls energy out of them where it lands.
+A spear of frost ice strikes like any hard, bitter cold thing. Where it lands, it drinks the warmth from whoever it hits.
 
-## What Frost Magic Can Do
+## What Is Argued
 
-- Make a place, an object, or a body extremely cold by pulling the energy out of it.
-- Freeze water into ice, and shape that ice into shields, spears, and walls.
-- Slow a living body, stop its heart, or kill it with cold.
-- Keep food and corpses from decaying.
-- Drain magical energy from a ward, a gem, a spell, or a mage.
-- Teach its practitioners how materials break.
+No one fully understands why frost works as it does, and the question is old.
 
-## What Frost Magic Cannot Do
+**The natural philosophers** of the Archivum are divided. One side holds that warmth is a subtle fluid that runs through all things, always flowing from the warm to the cold, and that a frost mage simply draws it off. The other side holds that warmth is not a substance at all, but the restless motion of the smallest parts of things, and that a frost mage stills that motion. Both sides can explain the ice. Neither can explain why the world fights so hard to fill an emptiness.
 
-- Create cold out of nothing. It only takes energy away.
-- Hold an effect once the mage stops channeling. The world fills the gap again.
-- Make magical ice. Frost ice is always ordinary ice.
-- Stop gravity. An object drained of energy still falls.
-- Drain magical energy as easily or as predictably as ordinary energy.
+**In Hafjallheim,** where many follow the Faith of Shifting Eons, frost is seen as the gift of the Frost Father, who blankets the land so that it may rest. To the faithful, a frost mage does not take anything. They bring stillness, and stillness is holy. It is a time for rest and reflection before the Storm Speaker calls the world to act again.
+
+**In some villages,** people say that a frost mage steals the life out of whatever they touch. Mothers keep them away from the sick, and some will not let a frost mage near a newborn. Frost mages find this tiresome, though they cannot say it is entirely wrong.
+
+## What No One Yet Understands
+
+- **Why the world fills an emptiness at all.** It always does, and it never stops. No one knows what drives it.
+- **Why only sapphire can hold an emptiness.** Other gems hold power. Only sapphire holds its absence.
+- **Why frost can guard against chaos.** Frost can shield a thing from being unmade, and strip away chaos that clings to it. Yet chaos erases ice with ease. No one knows why the protection runs only one way.
 
 ## Known Uses in History
 
@@ -89,11 +87,39 @@ A thrown chunk of frost ice hits like an extremely cold object. It strikes the t
 
 **Holding a crowd.** A frost mage does not have to drain one target at a time. A skilled mage can drain a whole area at once, slowing and stiffening everyone in it. This is a favorite of guards who must hold off a pack of attackers.
 
-**Field medicine.** Physicians use gentle frost to bring down a fever or the swelling around a wound before they treat it. Engineers use the same care to numb the stored energy in a storm powered device, so that it can be opened safely.
+**Field medicine.** Physicians use gentle frost to bring down a fever or the swelling around a wound before they treat it. Engineers use the same care to numb the stored power in a storm-driven device, so that it can be opened safely.
 
-## Opposite
+## Rules at a Glance
 
-Frost and storm are opposites. Frost takes energy away. [[Storm Magic|Storm]] gathers it together. See [[Opposites]] for how the pairs relate.
+*This section is out of character. It tells you what you can RP on your own, and when to open a ticket.*
+
+**RP it freely.** No ticket.
+- Chill a drink, frost a window, or freeze a puddle or a bucket of water.
+- Keep food fresh, or keep a body from decaying.
+- Use frost in combat, including ice shields, ice spears, and slowing an enemy who is fighting you.
+- Bring down a fever or swelling, as part of treatment.
+
+**RP with care.** Follow the limits, and get consent when another player's character is affected.
+- Freeze another character, cause frostbite, or slow their heart.
+- Drain the magic from another character, a ward, an enchantment, or a charged gem. Remember that draining magic is unpredictable.
+- Drain a Mytt. This is very painful for them, and draining them completely kills them.
+- Freeze an area with other characters in it.
+
+**Open a ticket.**
+- Effects on a large scale, such as freezing a lake, a building, or the weather.
+- Anything meant to be permanent, or a ritual with lasting results.
+- Anything that touches the restricted categories on the [RP Limitations](/codex?page=systems/rp-limitations) page.
+
+**Hard limits.**
+- Frost cannot create cold. It can only take warmth away.
+- The cold fades when you stop channeling. Ice then melts at a normal rate.
+- Frost ice is ordinary ice.
+- Frost cannot stop a thing from falling.
+
+**With other schools.**
+- **Storm** is the opposite. It gathers what frost takes away.
+- **Chaos** cannot unmake what frost shields, but chaos erases ice easily.
+- **Elemental** magic makes ice by moving water, not by taking warmth.
 
 ## Practicing Frost Magic
 
