@@ -39,7 +39,7 @@ A frost mage can draw magic out of things as well as warmth. A skilled one can d
 
 This is harder than taking warmth. Warmth always behaves the same way. Magic does not. Every working is different, shaped by its school, its purpose, and the hand that made it, and drawing it out of a ward or a curse or a person's [[Meridians|meridians]] never goes quite the same way twice. Most frost mages leave it alone until they have mastered warmth.
 
-**Mytts.** A Mytt lives on magic, and draining one is cruel. Mytts describe it as suffocating. A Mytt drained of all their magic will die.
+**Mytts.** A Mytt lives on magic, and draining one is cruel. Mytts describe it as suffocating. A Mytt drained of all their magic will die, though, as Mytts always do, they reconstitute in a new body.
 
 ## Sapphires
 
@@ -102,7 +102,7 @@ No one fully understands why frost works as it does, and the question is old.
 **RP with care.** Follow the limits, and get consent when another player's character is affected.
 - Freeze another character, cause frostbite, or slow their heart.
 - Drain the magic from another character, a ward, an enchantment, or a charged gem. Remember that draining magic is unpredictable.
-- Drain a Mytt. This is very painful for them, and draining them completely kills them.
+- Drain a Mytt. This is very painful for them. Draining them completely kills them, and they then reconstitute.
 - Freeze an area with other characters in it.
 
 **Open a ticket.**
