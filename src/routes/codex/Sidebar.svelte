@@ -6,8 +6,9 @@
 
   // Left navigation. Collections sit under group headings and expand to list
   // their entries, with entry group subheadings when the collection has them.
-  // Only the active collection opens by default. The header
-  // navigates to the collection view, the chevron only toggles the group.
+  // Only the active collection opens by default. The whole header toggles
+  // the dropdown. The first item in each dropdown, Overview, opens the
+  // collection view.
   // Below the lg breakpoint the sidebar renders as a fixed drawer and the
   // parent controls visibility through the open prop.
   let {
@@ -64,30 +65,43 @@
         {#each section.collections as c (c.id)}
           {@const theme = getTheme(c.colorKey ?? 'slate')}
           {@const isActive = activeCollection?.id === c.id}
+          {@const overviewActive = isActive && !activeEntry}
           <div>
-            <div class="flex items-center rounded transition-colors {isActive ? 'bg-background-800/40' : 'hover:bg-background-800/20'}">
-              <button onclick={() => oncollection(c)} class="flex items-center gap-2.5 flex-1 min-w-0 px-2 py-1.5 text-left cursor-pointer">
-                <span class="flex items-center justify-center w-6 h-6 rounded-md bg-background-700/50 shrink-0 transition-colors {isActive ? theme.accent : 'text-tprimary-600'}">
-                  {#if c.icon}
-                    <i class="mdi mdi-{c.icon} text-sm"></i>
-                  {:else}
-                    <i class="mdi mdi-book-outline text-sm"></i>
-                  {/if}
-                </span>
-                <span class="text-sm font-cinzel uppercase tracking-wider truncate {isActive ? 'text-tprimary' : 'text-tprimary-400 hover:text-tprimary-100'}">{c.name}</span>
-              </button>
-              {#if c.entries.length > 0}
-                <button
-                  onclick={() => toggle(c.id)}
-                  aria-label={expanded[c.id] ? `Collapse ${c.name}` : `Expand ${c.name}`}
-                  class="px-2 py-1.5 cursor-pointer text-tprimary-600 hover:text-tprimary transition-colors"
-                >
-                  <i class="mdi mdi-chevron-right text-base transition-transform duration-200 {expanded[c.id] ? 'rotate-90' : ''}"></i>
-                </button>
-              {/if}
-            </div>
-            {#if expanded[c.id] && c.entries.length > 0}
+            <!-- The whole header toggles the dropdown. The collection page
+                 itself opens from the Overview item inside the dropdown. -->
+            <button
+              onclick={() => toggle(c.id)}
+              aria-expanded={!!expanded[c.id]}
+              class="group/col flex items-center gap-2.5 w-full px-2 py-1.5 rounded text-left cursor-pointer transition-colors {isActive
+                ? 'bg-background-800/40'
+                : 'hover:bg-background-800/20'}"
+            >
+              <span class="flex items-center justify-center w-6 h-6 rounded-md bg-background-700/50 shrink-0 {theme.accent}">
+                <i class="mdi mdi-{c.icon ?? 'book-outline'} text-sm"></i>
+              </span>
+              <span
+                class="flex-1 min-w-0 text-sm font-cinzel uppercase tracking-wider truncate {isActive ? 'text-tprimary' : 'text-tprimary-400 group-hover/col:text-tprimary-100'}"
+                >{c.name}</span
+              >
+              <!-- inline-block, because a rotate has no effect on an inline element. -->
+              <i
+                class="mdi mdi-chevron-right inline-block text-base leading-none text-tprimary-600 group-hover/col:text-tprimary transition-transform duration-200 {expanded[c.id]
+                  ? 'rotate-90'
+                  : ''}"
+                aria-hidden="true"
+              ></i>
+            </button>
+            {#if expanded[c.id]}
               <div class="flex flex-col gap-0.5 pl-4 ml-2 my-0.5 border-l border-tprimary-900/30" transition:slide|local={{ duration: 180 }}>
+                <button
+                  onclick={() => oncollection(c)}
+                  class="block w-full text-left px-2.5 py-1 rounded text-sm transition-all cursor-pointer truncate {overviewActive
+                    ? 'text-tprimary bg-background-700/60 font-semibold'
+                    : 'text-tprimary-500 hover:text-tprimary-100 hover:bg-background-800/30'}"
+                  style={overviewActive ? `box-shadow: inset 2px 0 0 0 ${theme.accentDotVar}` : ''}
+                >
+                  Overview
+                </button>
                 {#each groupEntries(c) as g (g.group?.id ?? '')}
                   {#if g.group}
                     <div class="px-2.5 pt-2 pb-0.5 text-[0.65rem] font-cinzel uppercase tracking-wider text-tprimary-700 select-none">{g.group.name}</div>
@@ -102,7 +116,7 @@
                     <div class="relative group/entry">
                       {#if showIcon}
                         <i
-                          class="mdi mdi-{e.icon} absolute -left-3.5 top-1/2 -translate-y-1/2 text-sm leading-none pointer-events-none transition-opacity {entryTheme.accent} {entryActive
+                          class="mdi mdi-{e.icon} absolute -left-2.5 top-1/2 -translate-y-1/2 text-sm leading-none pointer-events-none transition-opacity {entryTheme.accent} {entryActive
                             ? 'opacity-100'
                             : 'opacity-70 group-hover/entry:opacity-100'}"
                           aria-hidden="true"
