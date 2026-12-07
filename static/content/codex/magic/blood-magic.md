@@ -54,7 +54,7 @@ Blood magic works on a Mytt's body too. Drastic changes cause a Mytt severe pain
 
 ## Keeping Someone Alive
 
-Blood magic can keep a living body going past the point where it would fail, by feeding it life force from outside. This buys healers time to try other measures. It is one of the few kinds of healing that only a vampire can give.
+Blood magic can keep a living body going past the point where it would fail, by feeding it life force from outside. This buys healers time to try other measures. <span class="text-accent">It is one of the few kinds of healing that only a vampire can give.</span>
 
 ## Silver
 
