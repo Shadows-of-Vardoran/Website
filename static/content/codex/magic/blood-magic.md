@@ -110,9 +110,7 @@ Spectre Dyscrasia, or Ghostblood, let spectres treat a living body as a host. Dr
 
 Vampire healers have kept dying patients alive by feeding them a steady flow of life force through a ritual, drawn from willing donors or from animals. They have held patients stable for hours or days, until another healer could repair what was killing them. The same kind of ritual can help someone with a long illness, by topping up their failing strength again and again over time.
 
-## Rules at a Glance
-
-*This section is out of character.*
+## Rules at a Glance, OOC
 
 <span class="text-warm">If this page says blood magic can do it, you can RP it.</span> You do not need a ticket. Everything described above, from striking with blood to regrowing a lost hand, is yours to use. Play it with confidence.
 

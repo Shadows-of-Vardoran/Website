@@ -101,9 +101,7 @@ A frost mage does not have to drain one target at a time. A skilled mage can dra
 
 Physicians use gentle frost to bring down a fever or the swelling around a wound before they treat it. Engineers use the same care to numb the stored power in a storm-driven device, so that it can be opened safely.
 
-## Rules at a Glance
-
-*This section is out of character.*
+## Rules at a Glance, OOC
 
 **If this page says frost can do it, you can RP it.** You do not need a ticket. Everything described above, from chilling a drink to shielding your allies from a spell, is yours to use. Play it with confidence.
 
