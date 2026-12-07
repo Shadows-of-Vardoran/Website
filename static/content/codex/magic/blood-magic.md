@@ -12,6 +12,8 @@ Life force cannot be made out of nothing, and blood magic cannot destroy it. A b
 
 A vampire who heals someone must find that life force somewhere. Either they spend their own, or they draw it from another living source as they heal. In the middle of a fight, most vampires simply spend their own.
 
+The exchange can be felt on both sides. To the vampire, drawn life force arrives as a second pulse, warm and quick, beating under their own. The one it is drawn from grows light-headed and weak, as after a long bleed.
+
 > "Nothing is made," blood mages say. "Someone always pays."
 
 ## What Every Working Needs
@@ -36,7 +38,9 @@ Plants are alive, and they have life force of their own, but blood magic cannot 
 
 ## Shaping the Body
 
-A skilled blood mage has deep command over the body. With enough effort, they can heal a wound, regrow a lost limb, or change the shape of bone and flesh. They can move muscle from one body to another, or give a creature a hide it was never born with. In extreme cases, they could even grow a limb that was never there.
+A skilled blood mage has deep command over the body. With enough effort, they can heal a wound, regrow a lost limb, or change the shape of bone and flesh. They can move muscle from one body to another, or give a creature a hide it was never born with.
+
+The rarest masters can even grow a limb that was never there. This is far beyond the reach of most blood mages, and it takes very great skill. Open a ticket before you RP it.
 
 Whether the subject survives is another matter. The more complex the change, the more skill it takes, and the greater the risk that the body will not survive it.
 
@@ -72,9 +76,9 @@ Everyone agrees on what blood magic does. Few agree on why.
 
 **The natural philosophers** of the Archivum are divided. One side holds that life is a subtle vital spirit, carried in the blood the way warmth is carried in water, and that a blood mage moves the spirit by moving the blood that holds it. The other side holds that life dwells in every part of the body, and that blood is only its road, the way a river is a road for goods. To them, this is why a blood mage can reshape bone and muscle by working only on the blood. Both sides can explain the healing. Neither can explain why silver stops the current dead.
 
-**In Qalidran,** blood magic is the holy magic. The Great Temple teaches that vampires carry a spark of the Progenitor's divinity in their blood, and that their power over blood is his gift. To the faithful, a vampire who heals with blood is sharing that gift, and they call the craft the Scarlet Gift. A Qalidric vampire who hears light magic called holy will likely think you mean blood. See [[The Great Temple of Qalidran]].
+**In Qalidran,** blood magic is the holy magic. The Great Temple teaches that vampires carry a spark of the Progenitor's divinity in their blood, and that their command over blood is his gift. To the faithful, a vampire who heals with blood is sharing that gift, and they call the craft the Scarlet Gift. A Qalidric vampire who hears light magic called holy will likely think you mean blood. See [[The Great Temple of Qalidran]].
 
-**The Church of Luminance** sees it the other way. The Church teaches that life belongs to Luminance alone, and that no one may take it from one body and spend it in another. The faithful point to the first rule of the craft. A blood mage makes nothing, so every life a blood mage gives was taken from someone else. The Church calls the craft the Red Theft, and calls those who practice it thieves. See [[Church of Luminance]].
+**Within the Church of Luminance,** the view depends on the sect. The followers of Solarus, the stronger voice in Vardoran, hold that light is the magic of truth, and that every other school is a shadow of it or of something false. To them, blood magic is the plainest proof. It makes nothing. It only takes, and every life a blood mage gives was taken from someone else. They call it the Red Theft. The Goldsteeple sect holds that all magic is a gift of the Light, this one too, though few of its priests would say so to a vampire. See [[Church of Luminance]].
 
 ## Known Uses in History
 
@@ -99,6 +103,7 @@ Everyone agrees on what blood magic does. Few agree on why.
 **Open a ticket when you want to do any of these.**
 - Push past what this page describes, or try an edge case that the page does not cover.
 - Run an experiment and get guidance on how it turns out.
+- Grow a limb that was never there.
 - Do something with a big impact, such as draining a crowd at once or keeping a whole ward of patients alive.
 - Make something permanent, or run a ritual with lasting results.
 - Touch anything in the restricted categories on the [RP Limitations](/codex?page=systems/rp-limitations) page.
@@ -116,7 +121,6 @@ Everyone agrees on what blood magic does. Few agree on why.
 
 **With other schools.**
 - **Unholy** is not the opposite of blood. The two have a natural closeness and complement each other. See [[Unholy Magic]] and [[Opposites]].
-- **Druidic** magic may one day help a blood mage breed a plant that blood magic can reach. No one has done it yet.
 
 ## Practicing Blood Magic
 
