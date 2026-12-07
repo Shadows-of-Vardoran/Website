@@ -1,3 +1,5 @@
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-cyan-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-cyan-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Mytts may practice storm magic or frost magic, but not both.</span></div>
+
 Frost magic takes warmth away. A frost mage does not make cold. They draw the warmth out of a thing, and cold is what remains when the warmth is gone. Ice, frost, and the bite of a winter wind are only the shadow that the missing warmth leaves behind.
 
 ## What Frost Takes

@@ -1,3 +1,5 @@
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-red-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-red-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Only vampires can channel blood magic. Humans, Talam, werewolves, and Mytts cannot. Anyone can still make use of it through rituals and crafted devices.</span></div>
+
 Blood magic moves life. It never makes it. A blood mage draws life out of one living body, carries it, and gives it to another, and every gift is paid for by someone. It is the oldest magic the world has known, and for centuries it belonged to vampires alone.
 
 ## Blood Carries Life
@@ -28,9 +30,7 @@ Every working of blood magic needs three things.
 
 ## Who Can Use It
 
-Only vampires can channel blood magic. Humans, Talam, werewolves, and Mytts cannot.
-
-Anyone can still make use of it. A ritual or a crafted device can hold blood magic and carry it through itself, instead of through a person's body. A human doctor can heal a wound with a blood working, as long as the life force runs through the working and not through the doctor. This is true of every school, not only blood. With the right tools, anyone can make use of magic that they cannot channel themselves.
+Anyone can make use of blood magic, even those who cannot channel it. A ritual or a crafted device can hold blood magic and carry it through itself, instead of through a person's body. A human doctor can heal a wound with a blood working, as long as the life force runs through the working and not through the doctor. This is true of every school, not only blood. With the right tools, anyone can make use of magic that they cannot channel themselves.
 
 ## Plants
 
@@ -40,9 +40,9 @@ Plants are alive, and they have life force of their own, but blood magic cannot 
 
 A skilled blood mage has deep command over the body. With enough effort, they can heal a wound, regrow a lost limb, or change the shape of bone and flesh. They can move muscle from one body to another, or give a creature a hide it was never born with.
 
-The rarest masters can even grow a limb that was never there. This is far beyond the reach of most blood mages, and it takes very great skill. Open a ticket before you RP it.
-
 Whether the subject survives is another matter. The more complex the change, the more skill it takes, and the greater the risk that the body will not survive it.
+
+The rarest masters can even grow a limb that was never there. This is far beyond the reach of most blood mages, and it takes very great skill.
 
 This is the root of vampiric shapeshifting, and of more lasting changes made through ritual. It is also among the most unsettling things that any school can do.
 
@@ -78,7 +78,7 @@ Everyone agrees on what blood magic does. Few agree on why.
 
 **In Qalidran,** blood magic is the holy magic. The Great Temple teaches that vampires carry a spark of the Progenitor's divinity in their blood, and that their command over blood is his gift. To the faithful, a vampire who heals with blood is sharing that gift, and they call the craft the Scarlet Gift. A Qalidric vampire who hears light magic called holy will likely think you mean blood. See [[The Great Temple of Qalidran]].
 
-**Within the Church of Luminance,** the view depends on the sect. The followers of Solarus, the stronger voice in Vardoran, hold that light is the magic of truth, and that every other school is a shadow of it or of something false. To them, blood magic is the plainest proof. It makes nothing. It only takes, and every life a blood mage gives was taken from someone else. They call it the Red Theft. The Goldsteeple sect holds that all magic is a gift of the Light, this one too, though few of its priests would say so to a vampire. See [[Church of Luminance]].
+**Within the Church of Luminance,** the faithful are divided. Most hold that many kinds of magic can serve the good of all beneath the Light, and some would grant even this one a place, though few priests would say so to a vampire. A smaller, harder faction, the one that took up arms against Dracula, holds that light magic alone is the god's gift, and that every other magic is a temptation. To them, blood magic is the plainest proof. It makes nothing. It only takes, and every life a blood mage gives was taken from someone else. They call it the Red Theft. See [[Church of Luminance]].
 
 ## Known Uses in History
 
