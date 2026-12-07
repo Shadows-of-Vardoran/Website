@@ -165,6 +165,24 @@
     max-width: 75ch;
   }
 
+  /* Quotes and sayings take the entry's own color, from --dot-color (red on
+     Blood Magic, cyan on Frost Magic). A tinted bar on the left, a faint wash
+     behind, and italic text in a lighter shade of the same color. */
+  .entry-body :global(blockquote) {
+    margin: 1.25rem 0;
+    padding: 0.35rem 1rem;
+    border-left: 3px solid color-mix(in srgb, var(--dot-color) 75%, transparent);
+    border-radius: 0 0.25rem 0.25rem 0;
+    background: color-mix(in srgb, var(--dot-color) 8%, transparent);
+  }
+
+  .entry-body :global(blockquote p) {
+    margin: 0;
+    padding: 0;
+    font-style: italic;
+    color: color-mix(in srgb, var(--dot-color) 70%, white);
+  }
+
   .fade-background-up {
     background: linear-gradient(to top, var(--color-background-900), transparent 100%);
     border-radius: 20px;
