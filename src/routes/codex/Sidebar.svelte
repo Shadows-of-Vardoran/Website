@@ -94,15 +94,30 @@
                   {/if}
                   {#each g.entries as e (e.slug)}
                     {@const entryActive = isActive && activeEntry?.slug === e.slug}
-                    <button
-                      onclick={() => onentry(c, e)}
-                      class="block w-full text-left px-2.5 py-1 rounded text-sm transition-all cursor-pointer truncate {entryActive
-                        ? 'text-tprimary bg-background-700/60 font-semibold'
-                        : 'text-tprimary-500 hover:text-tprimary-100 hover:bg-background-800/30'}"
-                      style={entryActive ? `box-shadow: inset 2px 0 0 0 ${theme.accentDotVar}` : ''}
-                    >
-                      {e.name}
-                    </button>
+                    {@const showIcon = c.sidebarIcons && e.icon}
+                    {@const entryTheme = showIcon ? getTheme(e.colorKey ?? c.colorKey ?? 'slate') : theme}
+                    <!-- The icon hangs in the list's left padding, outside the
+                         truncating button, so entry names stay aligned with the
+                         subgroup heading above them. -->
+                    <div class="relative group/entry">
+                      {#if showIcon}
+                        <i
+                          class="mdi mdi-{e.icon} absolute -left-3.5 top-1/2 -translate-y-1/2 text-sm leading-none pointer-events-none transition-opacity {entryTheme.accent} {entryActive
+                            ? 'opacity-100'
+                            : 'opacity-70 group-hover/entry:opacity-100'}"
+                          aria-hidden="true"
+                        ></i>
+                      {/if}
+                      <button
+                        onclick={() => onentry(c, e)}
+                        class="block w-full text-left px-2.5 py-1 rounded text-sm transition-all cursor-pointer truncate {entryActive
+                          ? 'text-tprimary bg-background-700/60 font-semibold'
+                          : 'text-tprimary-500 hover:text-tprimary-100 hover:bg-background-800/30'}"
+                        style={entryActive ? `box-shadow: inset 2px 0 0 0 ${entryTheme.accentDotVar}` : ''}
+                      >
+                        {e.name}
+                      </button>
+                    </div>
                   {/each}
                 {/each}
               </div>

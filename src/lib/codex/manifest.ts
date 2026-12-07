@@ -298,6 +298,13 @@ function validateCollection(raw: unknown, where: string): CodexCollection | null
 
   const collection: CodexCollection = { id, name, group, entries };
   if (entryGroups !== undefined) collection.entryGroups = entryGroups;
+  if (c.sidebarIcons !== undefined) {
+    if (typeof c.sidebarIcons !== 'boolean') {
+      malformed(`${where}.sidebarIcons`, 'must be a boolean');
+      return null;
+    }
+    collection.sidebarIcons = c.sidebarIcons;
+  }
   if (icon !== undefined) collection.icon = icon;
   if (colorKey !== undefined) collection.colorKey = colorKey;
   if (description !== undefined) collection.description = description;

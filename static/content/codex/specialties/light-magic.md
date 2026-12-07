@@ -44,4 +44,4 @@ that natural limitation is the school's ceiling.
   [Abilities Commands](/codex?page=commands/abilities) to assign abilities to your spell slots.
 
 For how light magic works in the world, with examples of what it can and cannot
-do, see [Light Magic](/codex?page=schools/light-magic) in Schools of Magic.
+do, see [Light Magic](/codex?page=magic/light-magic) in the Magic section.

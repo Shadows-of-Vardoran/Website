@@ -47,6 +47,9 @@ export interface CodexCollection {
   layout?: CollectionLayout;
   // Display order and names of the entry subgroups.
   entryGroups?: CodexEntryGroup[];
+  // Show each entry's mdi icon, in its theme color, beside its name in the
+  // sidebar.
+  sidebarIcons?: boolean;
   entries: CodexEntry[];
 }
 

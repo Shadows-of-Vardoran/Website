@@ -37,66 +37,54 @@
       "colorKey": "teal",
       "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    What is known about magic, how it behaves, and how it moves through the world and through you.\r\n  </p>\r\n</div>",
       "layout": "grid",
-      "entries": []
-    },
-    {
-      "id": "schools",
-      "name": "Schools of Magic",
-      "group": "world",
-      "icon": "book-open-variant",
-      "colorKey": "violet",
-      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    There are ten known schools of magic. Eight are schools in the traditional sense. Druidic and Elemental magic are frameworks, ways of directing magic through a view of the natural world.\r\n  </p>\r\n</div>",
-      "layout": "grid",
+      "sidebarIcons": true,
       "entryGroups": [
         {
           "id": "schools",
-          "name": "Schools"
-        },
-        {
-          "id": "frameworks",
-          "name": "Frameworks"
+          "name": "Schools of Magic"
         }
       ],
       "entries": [
         {
+          "slug": "blood-magic",
+          "name": "Blood Magic",
+          "order": 1,
+          "tagline": "Moves life force",
+          "colorKey": "red",
+          "icon": "water",
+          "group": "schools",
+          "related": ["magic/unholy-magic", "specialties/blood-magic", "races/vampire"]
+        },
+        {
+          "slug": "unholy-magic",
+          "name": "Unholy Magic",
+          "order": 2,
+          "tagline": "Imposes will onto magic",
+          "colorKey": "green",
+          "icon": "skull",
+          "group": "schools",
+          "aliases": ["Willful Magic", "Necromancy"],
+          "related": ["magic/blood-magic", "specialties/unholy-magic"]
+        },
+        {
           "slug": "light-magic",
           "name": "Light Magic",
-          "order": 1,
+          "order": 3,
           "tagline": "Reveals and restores the truth",
           "colorKey": "yellow",
           "icon": "weather-sunny",
           "group": "schools",
-          "related": ["schools/shadow-magic", "specialties/light-magic", "organizations/church-of-luminance"]
+          "related": ["magic/shadow-magic", "specialties/light-magic", "organizations/church-of-luminance"]
         },
         {
           "slug": "shadow-magic",
           "name": "Shadow Magic",
-          "order": 2,
+          "order": 4,
           "tagline": "Warps things away from their true state",
           "colorKey": "gray",
           "icon": "owl",
           "group": "schools",
-          "related": ["schools/light-magic", "specialties/shadow-magic", "organizations/noctum"]
-        },
-        {
-          "slug": "frost-magic",
-          "name": "Frost Magic",
-          "order": 3,
-          "tagline": "Takes energy away",
-          "colorKey": "cyan",
-          "icon": "snowflake",
-          "group": "schools",
-          "related": ["schools/storm-magic", "specialties/frost-magic", "religions/faith-of-shifting-eons"]
-        },
-        {
-          "slug": "storm-magic",
-          "name": "Storm Magic",
-          "order": 4,
-          "tagline": "Gathers energy together",
-          "colorKey": "yellow",
-          "icon": "lightning-bolt",
-          "group": "schools",
-          "related": ["schools/frost-magic", "specialties/storm-magic", "religions/faith-of-shifting-eons"]
+          "related": ["magic/light-magic", "specialties/shadow-magic", "organizations/noctum"]
         },
         {
           "slug": "illusion-magic",
@@ -107,7 +95,7 @@
           "icon": "eye",
           "group": "schools",
           "aliases": ["Creation Magic"],
-          "related": ["schools/chaos-magic", "specialties/illusion-magic"]
+          "related": ["magic/chaos-magic", "specialties/illusion-magic"]
         },
         {
           "slug": "chaos-magic",
@@ -118,28 +106,27 @@
           "icon": "lightning-bolt",
           "group": "schools",
           "aliases": ["Unmaking"],
-          "related": ["schools/illusion-magic", "specialties/chaos-magic"]
+          "related": ["magic/illusion-magic", "specialties/chaos-magic"]
         },
         {
-          "slug": "blood-magic",
-          "name": "Blood Magic",
+          "slug": "frost-magic",
+          "name": "Frost Magic",
           "order": 7,
-          "tagline": "Moves life force",
-          "colorKey": "red",
-          "icon": "water",
+          "tagline": "Takes energy away",
+          "colorKey": "cyan",
+          "icon": "snowflake",
           "group": "schools",
-          "related": ["schools/unholy-magic", "specialties/blood-magic", "races/vampire"]
+          "related": ["magic/storm-magic", "specialties/frost-magic", "religions/faith-of-shifting-eons"]
         },
         {
-          "slug": "unholy-magic",
-          "name": "Unholy Magic",
+          "slug": "storm-magic",
+          "name": "Storm Magic",
           "order": 8,
-          "tagline": "Imposes will onto magic",
-          "colorKey": "green",
-          "icon": "skull",
+          "tagline": "Gathers energy together",
+          "colorKey": "yellow",
+          "icon": "lightning-bolt",
           "group": "schools",
-          "aliases": ["Willful Magic", "Necromancy"],
-          "related": ["schools/blood-magic", "specialties/unholy-magic"]
+          "related": ["magic/frost-magic", "specialties/storm-magic", "religions/faith-of-shifting-eons"]
         },
         {
           "slug": "druidic-magic",
@@ -148,9 +135,9 @@
           "tagline": "Guides life through growth and decay",
           "colorKey": "green",
           "icon": "sprout",
-          "group": "frameworks",
+          "group": "schools",
           "aliases": ["Druidism"],
-          "related": ["schools/elemental-magic", "specialties/druidic-magic", "races/talam"]
+          "related": ["magic/elemental-magic", "specialties/druidic-magic", "races/talam"]
         },
         {
           "slug": "elemental-magic",
@@ -159,9 +146,9 @@
           "tagline": "Moves fire, water, earth, wind, and lightning",
           "colorKey": "orange",
           "icon": "fire",
-          "group": "frameworks",
+          "group": "schools",
           "aliases": ["Elementalism"],
-          "related": ["schools/druidic-magic", "specialties/elemental-magic"]
+          "related": ["magic/druidic-magic", "specialties/elemental-magic"]
         }
       ]
     },
