@@ -71,12 +71,6 @@ No one fully understands why frost works as it does, and the question is old.
 
 **Among common folk,** it is said that a frost mage steals the life out of whatever they touch. Plenty of ordinary people keep frost mages away from the sick, and some will not let one near a newborn. Frost mages find this tiresome, though they cannot say it is entirely wrong.
 
-## What No One Yet Understands
-
-- **Why the world fills an emptiness at all.** It always does, and it never stops. No one knows what drives it.
-- **Why a sapphire can keep an emptiness.** The world refuses to let any place stay empty, yet a sapphire holds its emptiness for years, perhaps forever. Other gems hold power. Only sapphire holds its absence, and no one knows how.
-- **Why frost can guard against chaos.** Frost can shield a thing from being unmade, and strip away chaos that clings to it. Yet chaos erases ice with ease. No one knows why the protection runs only one way.
-
 ## Known Uses in History
 
 **Honey ice cream.** Hywel Abner channeled frost around a bowl of honey cream, freezing and mixing it at once. The heat pulled out of the cream gathered around the bowl, and at the end Hywel sent it out of an open window so the treat would not thaw. Hywel published the method for anyone to use.
