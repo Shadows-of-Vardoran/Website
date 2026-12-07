@@ -81,15 +81,25 @@ No one fully understands why frost works as it does, and the question is old.
 
 ## Known Uses in History
 
-**Honey ice cream.** Hywel Abner channeled frost around a bowl of honey cream, freezing and mixing it at once. The heat pulled out of the cream gathered around the bowl, and at the end Hywel sent it out of an open window so the treat would not thaw. Hywel published the method for anyone to use.
+### Honey ice cream
 
-**Clearing the way for healers.** A curse buries itself among a patient's own magic, and the noise of it all can hide the damage the curse is doing. Healers working against curses often ask a frost mage to drain the stray magic away from the patient first. With the interference cleared, a blood mage or another healer can sense the damage underneath and set to work on it.
+Hywel Abner channeled frost around a bowl of honey cream, freezing and mixing it at once. The heat pulled out of the cream gathered around the bowl, and at the end Hywel sent it out of an open window so the treat would not thaw. Hywel published the method for anyone to use.
 
-**Cracking an enchantment.** Frost mages have learned to break an enchantment by draining one part of the working at a time, the way a thief works a lock. It works, but it often damages the enchanted item along with the enchantment.
+### Clearing the way for healers
 
-**Holding a crowd.** A frost mage does not have to drain one target at a time. A skilled mage can drain a whole area at once, slowing and stiffening everyone in it. This is a favorite of guards who must hold off a pack of attackers.
+A curse buries itself among a patient's own magic, and the noise of it all can hide the damage the curse is doing. Healers working against curses often ask a frost mage to drain the stray magic away from the patient first. With the interference cleared, a blood mage or another healer can sense the damage underneath and set to work on it.
 
-**Field medicine.** Physicians use gentle frost to bring down a fever or the swelling around a wound before they treat it. Engineers use the same care to numb the stored power in a storm-driven device, so that it can be opened safely.
+### Cracking an enchantment
+
+Frost mages have learned to break an enchantment by draining one part of the working at a time, the way a thief works a lock. It works, but it often damages the enchanted item along with the enchantment.
+
+### Holding a crowd
+
+A frost mage does not have to drain one target at a time. A skilled mage can drain a whole area at once, slowing and stiffening everyone in it. This is a favorite of guards who must hold off a pack of attackers.
+
+### Field medicine
+
+Physicians use gentle frost to bring down a fever or the swelling around a wound before they treat it. Engineers use the same care to numb the stored power in a storm-driven device, so that it can be opened safely.
 
 ## Rules at a Glance
 

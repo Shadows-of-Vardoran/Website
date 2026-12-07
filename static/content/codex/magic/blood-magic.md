@@ -82,15 +82,25 @@ Everyone agrees on what blood magic does. Few agree on why.
 
 ## Known Uses in History
 
-**Regrowing a hand.** Vampires have regrown lost flesh with blood magic for as long as there have been vampires. In Vardoran, Listelle LaBlanc designed a ritual of this kind after Beau lost both hands. The ritual ringed a pool of blood essence with rubies to steer its flow, and in the pool new bone, tendon, and muscle grew. The hands regrew quickly. Listelle's design became the base for later regrowth rituals.
+### Regrowing a hand
 
-**Holding a wound.** Blood magic is a powerful aid in surgery. A blood mage can hold a patient's blood in place across a deep wound, and force it back when the patient moves, while another healer stitches. It is exhausting work for the blood mage, but it keeps the patient from bleeding out.
+Vampires have regrown lost flesh with blood magic for as long as there have been vampires. In Vardoran, Listelle LaBlanc designed a ritual of this kind after Beau lost both hands. The ritual ringed a pool of blood essence with rubies to steer its flow, and in the pool new bone, tendon, and muscle grew. The hands regrew quickly. Listelle's design became the base for later regrowth rituals.
 
-**The Hematic Enchanter filter.** Del and Alina Graves built a device that pairs a blood ritual with a glass filter. The ritual separates the blood from what poisons it, and the filter catches the poison. It removes mutagen, silver poisoning, and venom sap from a patient's blood, and anyone trained to run it can use it. Units now serve the VMA hospital in Farbane and the Seekers' practice in Dunley.
+### Holding a wound
 
-**The Ghostblood cure.** Spectre Dyscrasia, or Ghostblood, let spectres treat a living body as a host. Dr. Pine Noir led a community ritual that bound each patient's blood to a school of magic, so that spectres no longer saw the body as a host. Del's Hematic Enchanter later shrank the ritual into a line of devices. More than thirty patients were cured.
+Blood magic is a powerful aid in surgery. A blood mage can hold a patient's blood in place across a deep wound, and force it back when the patient moves, while another healer stitches. It is exhausting work for the blood mage, but it keeps the patient from bleeding out.
 
-**Holding a life steady.** Vampire healers have kept dying patients alive by feeding them a steady flow of life force through a ritual, drawn from willing donors or from animals. They have held patients stable for hours or days, until another healer could repair what was killing them. The same kind of ritual can help someone with a long illness, by topping up their failing strength again and again over time.
+### The Hematic Enchanter filter
+
+Del and Alina Graves built a device that pairs a blood ritual with a glass filter. The ritual separates the blood from what poisons it, and the filter catches the poison. It removes mutagen, silver poisoning, and venom sap from a patient's blood, and anyone trained to run it can use it. Units now serve the VMA hospital in Farbane and the Seekers' practice in Dunley.
+
+### The Ghostblood cure
+
+Spectre Dyscrasia, or Ghostblood, let spectres treat a living body as a host. Dr. Pine Noir led a community ritual that bound each patient's blood to a school of magic, so that spectres no longer saw the body as a host. Del's Hematic Enchanter later shrank the ritual into a line of devices. More than thirty patients were cured.
+
+### Holding a life steady
+
+Vampire healers have kept dying patients alive by feeding them a steady flow of life force through a ritual, drawn from willing donors or from animals. They have held patients stable for hours or days, until another healer could repair what was killing them. The same kind of ritual can help someone with a long illness, by topping up their failing strength again and again over time.
 
 ## Rules at a Glance
 

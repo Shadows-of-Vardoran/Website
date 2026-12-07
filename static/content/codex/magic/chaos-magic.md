@@ -77,15 +77,25 @@ In combat, chaos magic is used much as its nature suggests. A chaos mage unmakes
 
 ## Known Uses in History
 
-**Clean work.** Skilled chaos mages are prized for precision. One is known to have erased a spill of blood from a floor without touching the furniture around it, and later to have erased only the gate and walls of an enemy camp, leaving the tents inside untouched.
+### Clean work
 
-**Tracing paper.** Artisans have used chaos to make paper almost perfectly clear. They erased its thickness, then its fibers, then its color, one careful step at a time, until only a sheet thin enough to trace through remained.
+Skilled chaos mages are prized for precision. One is known to have erased a spill of blood from a floor without touching the furniture around it, and later to have erased only the gate and walls of an enemy camp, leaving the tents inside untouched.
 
-**The mage who lost the cold.** A chaos mage tried to erase the concept of temperature from a pool of water. Without realizing it, she had anchored the concept in herself. The erasure worked, but on the wrong target. She can no longer sense hot or cold.
+### Tracing paper
 
-**The ward on Dracula's door.** During the breach of the ward on Dracula's castle door, shadow mages pulled the ward's hardened shadow aside and frost mages drained it away. Chaos mages then pierced the weak point that storm mages had found, and the ward tore open.
+Artisans have used chaos to make paper almost perfectly clear. They erased its thickness, then its fibers, then its color, one careful step at a time, until only a sheet thin enough to trace through remained.
 
-**Under the lens.** Scholars studying chaos under a microscope have bored fine holes in bone and erased the tiny structures inside blood. They learned that scorch marks around the erased area are the sign of an imprecise working. A perfect erasure leaves no mark at all.
+### The mage who lost the cold
+
+A chaos mage tried to erase the concept of temperature from a pool of water. Without realizing it, she had anchored the concept in herself. The erasure worked, but on the wrong target. She can no longer sense hot or cold.
+
+### The ward on Dracula's door
+
+During the breach of the ward on Dracula's castle door, shadow mages pulled the ward's hardened shadow aside and frost mages drained it away. Chaos mages then pierced the weak point that storm mages had found, and the ward tore open.
+
+### Under the lens
+
+Scholars studying chaos under a microscope have bored fine holes in bone and erased the tiny structures inside blood. They learned that scorch marks around the erased area are the sign of an imprecise working. A perfect erasure leaves no mark at all.
 
 ## Opposite
 

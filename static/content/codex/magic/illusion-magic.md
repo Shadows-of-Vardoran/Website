@@ -105,15 +105,25 @@ Most illusions look this way. Only a caster with a very detailed understanding, 
 
 ## Known Uses in History
 
-**Seeing magic itself.** Jonathan Valentine devised a ritual that joins illusion and light to make unformed magic visible. Amarilis led it in Mortium, where the ambient magic of the area showed as a blue haze. The participants watched it thin as they used it and slowly come back, and they saw that each spell leaves its own pattern as it takes shape.
+### Seeing magic itself
 
-**The blank letter.** A group of scholars once tried to make an illusion of a letter that they had heard about but never read. The illusion came out as a perfect sheet of paper with nothing written on it. An illusionist cannot make what they do not know, and none of them knew the words.
+Jonathan Valentine devised a ritual that joins illusion and light to make unformed magic visible. Amarilis led it in Mortium, where the ambient magic of the area showed as a blue haze. The participants watched it thin as they used it and slowly come back, and they saw that each spell leaves its own pattern as it takes shape.
 
-**Calm horses.** Stable masters use harmless illusory insects, buzzing around a horse's head, to teach horses not to panic at the sight of magic. The insects cannot bite, and the horses soon learn to ignore them.
+### The blank letter
 
-**A tune remembered.** A musician who had lost a treasured music box asked an illusionist to bring its tune back. The illusionist had heard the box play many times, and the illusion played the tune note for note, because the caster remembered it perfectly.
+A group of scholars once tried to make an illusion of a letter that they had heard about but never read. The illusion came out as a perfect sheet of paper with nothing written on it. An illusionist cannot make what they do not know, and none of them knew the words.
 
-**A hand that could not be passed on.** Early attempts to regrow a lost hand paired an illusionist with a blood mage. The illusionist studied the anatomy of a hand for a month and held its picture in mind while the blood mage worked. The hand did not regrow, because the blood mage had no way to follow a picture held in someone else's mind. Healers now believe the better way is for the illusionist to make a real illusory hand, one that the blood mage can see and touch and work from.
+### Calm horses
+
+Stable masters use harmless illusory insects, buzzing around a horse's head, to teach horses not to panic at the sight of magic. The insects cannot bite, and the horses soon learn to ignore them.
+
+### A tune remembered
+
+A musician who had lost a treasured music box asked an illusionist to bring its tune back. The illusionist had heard the box play many times, and the illusion played the tune note for note, because the caster remembered it perfectly.
+
+### A hand that could not be passed on
+
+Early attempts to regrow a lost hand paired an illusionist with a blood mage. The illusionist studied the anatomy of a hand for a month and held its picture in mind while the blood mage worked. The hand did not regrow, because the blood mage had no way to follow a picture held in someone else's mind. Healers now believe the better way is for the illusionist to make a real illusory hand, one that the blood mage can see and touch and work from.
 
 ## Opposite
 

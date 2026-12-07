@@ -98,15 +98,25 @@ A rarer combat use draws on mental fragments. A mage can pull fragments together
 
 ## Known Uses in History
 
-**A steed of bone.** A necromancer with a slow horse led it into her ritual circle, where the ground was thick with unholy energy, and wrote runes around it. She killed the horse there, and willed its lingering energy to rise again as a proper steed. The flesh fell away, and the bones stood up and carried her.
+### A steed of bone
 
-**A chair that walks.** A healer built a wide chair of bone with jointed legs and animated it with will. It can climb stairs and cross rough ground while it carries a patient who cannot walk. It needs a constant source of power, so its maker designed its joints to fold into an ordinary chair if the animation ever fails.
+A necromancer with a slow horse led it into her ritual circle, where the ground was thick with unholy energy, and wrote runes around it. She killed the horse there, and willed its lingering energy to rise again as a proper steed. The flesh fell away, and the bones stood up and carried her.
 
-**Laying a will to rest.** A mage visited an old grave, repaired the broken headstone, and stirred the ground with unholy magic to reach the dead man's mental fragments. Calling to the fragments did nothing. Only when the mage commanded them with his full will did they come together. The dead man spoke, and then the mage laid him to rest.
+### A chair that walks
 
-**Only the rules they are given.** A student animated a mannequin to stand guard, and it attacked the staff who came near. The same student animated a suit of clothes to fetch things, and it fetched the same thing over and over. Animated objects follow exactly the instructions they are given, and nothing more. A wise necromancer thinks through every instruction before stamping it.
+A healer built a wide chair of bone with jointed legs and animated it with will. It can climb stairs and cross rough ground while it carries a patient who cannot walk. It needs a constant source of power, so its maker designed its joints to fold into an ordinary chair if the animation ever fails.
 
-**The Lady of the Crypt.** A being known as the Lady of the Crypt ruled a crypt full of the dead through her own stamped instructions. Listelle LaBlanc led a band of willful casters against her. They joined their wills to cancel her instructions, and Listelle projected her will across the crypt through charged emeralds. Together they rewrote the intent of a cage built for torture, subdued the Lady, and found the Unholy Obelisk.
+### Laying a will to rest
+
+A mage visited an old grave, repaired the broken headstone, and stirred the ground with unholy magic to reach the dead man's mental fragments. Calling to the fragments did nothing. Only when the mage commanded them with his full will did they come together. The dead man spoke, and then the mage laid him to rest.
+
+### Only the rules they are given
+
+A student animated a mannequin to stand guard, and it attacked the staff who came near. The same student animated a suit of clothes to fetch things, and it fetched the same thing over and over. Animated objects follow exactly the instructions they are given, and nothing more. A wise necromancer thinks through every instruction before stamping it.
+
+### The Lady of the Crypt
+
+A being known as the Lady of the Crypt ruled a crypt full of the dead through her own stamped instructions. Listelle LaBlanc led a band of willful casters against her. They joined their wills to cancel her instructions, and Listelle projected her will across the crypt through charged emeralds. Together they rewrote the intent of a cage built for torture, subdued the Lady, and found the Unholy Obelisk.
 
 ## Opposite
 

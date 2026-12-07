@@ -147,15 +147,25 @@ The monopoly was never part of the magic itself. It was an institution built on 
 
 ## Known Uses in History
 
-**The war against Dracula.** In 1265 AF, light magic appeared in the hands of the Church's faithful. It was the third magic the world had seen, and the first open to mortals. The Church turned it against Dracula, and over three brutal years it swung the war. In 1268 AF the Church's greatest champion faced Dracula at the place now called Dracula's Demise, and Dracula fell.
+### The war against Dracula
 
-**An ancient brick.** A light mage in Vardoran restored a brick more than three hundred years old to the state it was in when it was new. The same mage later repaired a wounded woman's garments with a beam so narrow that it never touched the injured body beneath.
+In 1265 AF, light magic appeared in the hands of the Church's faithful. It was the third magic the world had seen, and the first open to mortals. The Church turned it against Dracula, and over three brutal years it swung the war. In 1268 AF the Church's greatest champion faced Dracula at the place now called Dracula's Demise, and Dracula fell.
 
-**Surgery.** When a patient came in with a punctured lung and shattered bones, Dr. Edward Oak worked alongside light mages. Light restored the lung and set the broken leg bones back in line. Light works best on a body in small, careful steps rather than in one great surge.
+### An ancient brick
 
-**Blood made living again.** Selina Bright tested light magic on samples of vampire blood and Werewolf blood. Both turned back into living human blood, of the same type the person had before they were turned. This is one of the most important discoveries yet in the search to understand these conditions.
+A light mage in Vardoran restored a brick more than three hundred years old to the state it was in when it was new. The same mage later repaired a wounded woman's garments with a beam so narrow that it never touched the injured body beneath.
 
-**The Farbane fires.** When fire burned inside the great trees of Farbane, mages of several schools worked together to save the forest. Elementalists poured water into the roots, druids made the trees drink, frost mages drew the heat away, and light mages kept the burned trees alive. They learned that slow light works best on a tree, because each tree has its own true form.
+### Surgery
+
+When a patient came in with a punctured lung and shattered bones, Dr. Edward Oak worked alongside light mages. Light restored the lung and set the broken leg bones back in line. Light works best on a body in small, careful steps rather than in one great surge.
+
+### Blood made living again
+
+Selina Bright tested light magic on samples of vampire blood and Werewolf blood. Both turned back into living human blood, of the same type the person had before they were turned. This is one of the most important discoveries yet in the search to understand these conditions.
+
+### The Farbane fires
+
+When fire burned inside the great trees of Farbane, mages of several schools worked together to save the forest. Elementalists poured water into the roots, druids made the trees drink, frost mages drew the heat away, and light mages kept the burned trees alive. They learned that slow light works best on a tree, because each tree has its own true form.
 
 ## Opposite
 

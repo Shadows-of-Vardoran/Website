@@ -82,15 +82,25 @@ Druidic magic is not one of the heavier combat schools. A druid in a fight makes
 
 ## Known Uses in History
 
-**Calming a manticore.** A badly wounded manticore on the Dreaded Peak was too dangerous for anyone to approach. A druid reached out with their senses, read the beast's pain and fear, and calmed it enough to climb onto it and pack its wounds while it lay still.
+### Calming a manticore
 
-**Walking with deer.** A Werewolf new to druidic magic struggled to shapeshift until a teacher told them to stop measuring and start feeling. They took the shape of a deer and walked among a real herd, and later learned the forms of a sheep and a cow as well.
+A badly wounded manticore on the Dreaded Peak was too dangerous for anyone to approach. A druid reached out with their senses, read the beast's pain and fear, and calmed it enough to climb onto it and pack its wounds while it lay still.
 
-**What the plant wants.** Druids learn early that they can only help a plant do what it already wants to do. A student who tried to force a plant into a shape it would never take got nothing. When they instead encouraged the leaves and roots it was already reaching for, it grew. The same student, sensing a Werewolf as it changed, felt that the shift was a natural process, one that druidic magic could feel but not alter.
+### Walking with deer
 
-**The Farbane fires.** When fire burned inside the great trees of Farbane, elementalists poured water into the roots, and druids made the trees drink it. Once the fires were out, Wolf led the druids in replanting what had been lost, coaxing new growth from the burned ground.
+A Werewolf new to druidic magic struggled to shapeshift until a teacher told them to stop measuring and start feeling. They took the shape of a deer and walked among a real herd, and later learned the forms of a sheep and a cow as well.
 
-**Poisoned ground.** A druid once tried to coax crops from a field poisoned by a mine's waste. Nothing grew. The poison was not magical, and druidic magic can encourage life but cannot undo what has been done to the soil by other means. The field had to be cleaned first, and only then could it be brought back to life.
+### What the plant wants
+
+Druids learn early that they can only help a plant do what it already wants to do. A student who tried to force a plant into a shape it would never take got nothing. When they instead encouraged the leaves and roots it was already reaching for, it grew. The same student, sensing a Werewolf as it changed, felt that the shift was a natural process, one that druidic magic could feel but not alter.
+
+### The Farbane fires
+
+When fire burned inside the great trees of Farbane, elementalists poured water into the roots, and druids made the trees drink it. Once the fires were out, Wolf led the druids in replanting what had been lost, coaxing new growth from the burned ground.
+
+### Poisoned ground
+
+A druid once tried to coax crops from a field poisoned by a mine's waste. Nothing grew. The poison was not magical, and druidic magic can encourage life but cannot undo what has been done to the soil by other means. The field had to be cleaned first, and only then could it be brought back to life.
 
 ## Practicing Druidic Magic
 

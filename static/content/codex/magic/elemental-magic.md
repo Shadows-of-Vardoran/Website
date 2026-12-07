@@ -89,15 +89,25 @@ In combat, an elementalist uses whatever elements are at hand. Fire, lightning, 
 
 ## Known Uses in History
 
-**Raising stone.** Three elementalists and three ritualists stood in a hexagram over a bed of clay and witchdust to pull obsidian up out of the earth. The lead elementalist, at the center, drew on the deposits below, and twenty-seven outcrops of obsidian broke the surface. A few stone golems that had been living in the rock came up with it, and they were not pleased. The obsidian has been far easier to come by ever since.
+### Raising stone
 
-**Seeing with the wind.** Gale Lycos developed a way to sense the world without sight. A small gust of wind, released in every direction, strikes the things nearby, and Gale feels where it strikes. The result is an outline of every object and person in the area.
+Three elementalists and three ritualists stood in a hexagram over a bed of clay and witchdust to pull obsidian up out of the earth. The lead elementalist, at the center, drew on the deposits below, and twenty-seven outcrops of obsidian broke the surface. A few stone golems that had been living in the rock came up with it, and they were not pleased. The obsidian has been far easier to come by ever since.
 
-**Carrying a flame.** An elementalist who knew that elemental magic cannot make fire built a small oil lighter to carry. With a single spark from it, the elementalist could raise and shape as much fire as was needed. Most fire elementalists carry something like it.
+### Seeing with the wind
 
-**Bones of copper.** When a patient's arm bones were shattered past saving, Dr. Edward Oak used elemental magic to shape replacement bones from copper. It was slow, hard work, as shaping metal always is, but the patient lived.
+Gale Lycos developed a way to sense the world without sight. A small gust of wind, released in every direction, strikes the things nearby, and Gale feels where it strikes. The result is an outline of every object and person in the area.
 
-**The Farbane fires.** When fire burned inside the great trees of Farbane, elementalists poured water deep into the roots, while druids made the trees drink and frost mages drew the heat away. Together they put out every fire.
+### Carrying a flame
+
+An elementalist who knew that elemental magic cannot make fire built a small oil lighter to carry. With a single spark from it, the elementalist could raise and shape as much fire as was needed. Most fire elementalists carry something like it.
+
+### Bones of copper
+
+When a patient's arm bones were shattered past saving, Dr. Edward Oak used elemental magic to shape replacement bones from copper. It was slow, hard work, as shaping metal always is, but the patient lived.
+
+### The Farbane fires
+
+When fire burned inside the great trees of Farbane, elementalists poured water deep into the roots, while druids made the trees drink and frost mages drew the heat away. Together they put out every fire.
 
 ## Practicing Elemental Magic
 

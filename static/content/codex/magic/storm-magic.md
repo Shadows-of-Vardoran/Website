@@ -90,15 +90,25 @@ In combat, a storm mage gathers energy and releases it. Condensed storm energy t
 
 ## Known Uses in History
 
-**Storm is not lightning.** Derin Callain built a metal tower to channel storm energy into a chest of topaz. The tower overloaded, and the way it failed showed that storm magic and natural lightning are not the same thing. Derin also found that gold carries storm energy and silver stops it, and he rebuilt his study with silver safe zones.
+### Storm is not lightning
 
-**The accumulators.** Reya Noir found that at a hotspot, storm magic can take hold of the thick ambient magic of that place and steer it into the matching gem. Reya charged an emerald, a miststone, and an amethyst this way, with no skill in unholy, illusion, or chaos magic. Building on that discovery, Reya designed the magical accumulator, a standing device that gathers the ambient magic at a hotspot and charges gems of that hotspot's school. A network of accumulators now stands open to the public.
+Derin Callain built a metal tower to channel storm energy into a chest of topaz. The tower overloaded, and the way it failed showed that storm magic and natural lightning are not the same thing. Derin also found that gold carries storm energy and silver stops it, and he rebuilt his study with silver safe zones.
 
-**Reading a wound.** Derin Callain probed a wounded man's magical flow with storm and found that magic cannot move through flesh that silver has burned. With the damage found, Honey Noir cut the burned tissue away and closed the wounds with light.
+### The accumulators
 
-**Finding the weak point.** During the breach of the ward on Dracula's castle door, storm mages probed the ward to feel where its energy ran thinnest, and guided the other casters to strike there.
+Reya Noir found that at a hotspot, storm magic can take hold of the thick ambient magic of that place and steer it into the matching gem. Reya charged an emerald, a miststone, and an amethyst this way, with no skill in unholy, illusion, or chaos magic. Building on that discovery, Reya designed the magical accumulator, a standing device that gathers the ambient magic at a hotspot and charges gems of that hotspot's school. A network of accumulators now stands open to the public.
 
-**Jewelry that fits the wearer.** Storm can trace the paths that magic takes through a person's body. Jewelers who work with mages use this to shape a piece so that its metal follows the wearer's own paths.
+### Reading a wound
+
+Derin Callain probed a wounded man's magical flow with storm and found that magic cannot move through flesh that silver has burned. With the damage found, Honey Noir cut the burned tissue away and closed the wounds with light.
+
+### Finding the weak point
+
+During the breach of the ward on Dracula's castle door, storm mages probed the ward to feel where its energy ran thinnest, and guided the other casters to strike there.
+
+### Jewelry that fits the wearer
+
+Storm can trace the paths that magic takes through a person's body. Jewelers who work with mages use this to shape a piece so that its metal follows the wearer's own paths.
 
 ## Opposite
 
