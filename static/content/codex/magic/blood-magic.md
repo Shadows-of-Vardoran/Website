@@ -1,4 +1,4 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-red-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-red-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Only vampires can channel blood magic. Humans, Talam, werewolves, and Mytts cannot. Anyone can still make use of it through rituals and crafted devices.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-red-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-red-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Only vampires can channel blood magic. Humans, Talam, Werewolves, and Mytts cannot. Anyone can still make use of it through rituals and crafted devices.</span></div>
 
 Blood magic moves life. It never makes it. A blood mage draws life out of one living body, carries it, and gives it to another, and every gift is paid for by someone. It is the oldest magic the world has known, and for centuries it belonged to vampires alone.
 

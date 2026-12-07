@@ -29,7 +29,7 @@ This is why druids are so good with animals. Druids cannot talk to animals. Anim
 
 A druid can use magic to take on the shape of another living creature. The change is real and physical. The druid's body truly becomes that animal's body, fueled heavily by magic.
 
-Druidic shapeshifting is not like a werewolf's. A werewolf's change is closer to a mutation, and it is brutal. A druid's change is gentler, and closer to nature.
+Druidic shapeshifting is not like a Werewolf's. A Werewolf's change is closer to a mutation, and it is brutal. A druid's change is gentler, and closer to nature.
 
 ## Why Druids Cannot Use Certain Schools
 
@@ -43,7 +43,7 @@ A druid who wanted to learn one of the four could stop practicing druidic magic 
 
 ## Who Practices Druidic Magic
 
-Most druids are Talam, but they are not the only ones. Humans and werewolves practice druidic magic too. Some vampires do, though it is rare. Mytts cannot practice it at all.
+Most druids are Talam, but they are not the only ones. Humans and Werewolves practice druidic magic too. Some vampires do, though it is rare. Mytts cannot practice it at all.
 
 ## Where It Came From
 
@@ -84,9 +84,9 @@ Druidic magic is not one of the heavier combat schools. A druid in a fight makes
 
 **Calming a manticore.** A badly wounded manticore on the Dreaded Peak was too dangerous for anyone to approach. A druid reached out with their senses, read the beast's pain and fear, and calmed it enough to climb onto it and pack its wounds while it lay still.
 
-**Walking with deer.** A werewolf new to druidic magic struggled to shapeshift until a teacher told them to stop measuring and start feeling. They took the shape of a deer and walked among a real herd, and later learned the forms of a sheep and a cow as well.
+**Walking with deer.** A Werewolf new to druidic magic struggled to shapeshift until a teacher told them to stop measuring and start feeling. They took the shape of a deer and walked among a real herd, and later learned the forms of a sheep and a cow as well.
 
-**What the plant wants.** Druids learn early that they can only help a plant do what it already wants to do. A student who tried to force a plant into a shape it would never take got nothing. When they instead encouraged the leaves and roots it was already reaching for, it grew. The same student, sensing a werewolf as it changed, felt that the shift was a natural process, one that druidic magic could feel but not alter.
+**What the plant wants.** Druids learn early that they can only help a plant do what it already wants to do. A student who tried to force a plant into a shape it would never take got nothing. When they instead encouraged the leaves and roots it was already reaching for, it grew. The same student, sensing a Werewolf as it changed, felt that the shift was a natural process, one that druidic magic could feel but not alter.
 
 **The Farbane fires.** When fire burned inside the great trees of Farbane, elementalists poured water into the roots, and druids made the trees drink it. Once the fires were out, Wolf led the druids in replanting what had been lost, coaxing new growth from the burned ground.
 

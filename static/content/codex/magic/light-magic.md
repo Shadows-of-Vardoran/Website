@@ -65,17 +65,17 @@ This is why light magic healing feels natural to the patient, and why the result
 
 ## Light Magic and the Races
 
-**Humans, Talam, and werewolves.** Light magic works on them normally.
+**Humans, Talam, and Werewolves.** Light magic works on them normally.
 
 **Talam.** A Talam's body is their true state. The change that made them Talam cannot be reversed, and light magic will not try to undo it.
 
-**Werewolves.** Light magic is not uncomfortable for a werewolf.
+**Werewolves.** Light magic is not uncomfortable for a Werewolf.
 
 **Vampires.** Vampirism is a separation from humanity, so a vampire is not in their true state. Light magic heals a vampire's minor injuries, but the vampire finds it uncomfortable. When a large amount of light magic acts on a vampire's whole body, it tries to pull them back toward being human. Their vampirism resists, and the result is very painful. In extreme cases the vampire turns to ash and must reconstitute.
 
 Vampires can practice light magic. They must take care when they turn it on themselves, and use it only in very small, focused amounts.
 
-**Blood samples.** Light magic can turn a sample of vampire blood, or of werewolf blood, back into living human blood. This is one of the most important discoveries yet in the search to understand these conditions.
+**Blood samples.** Light magic can turn a sample of vampire blood, or of Werewolf blood, back into living human blood. This is one of the most important discoveries yet in the search to understand these conditions.
 
 **Mytts.** Light magic is far more effective on Mytts than on anyone else. A Mytt's body is fueled by magic, and it responds strongly to light. A large amount of focused light magic can regrow a Mytt's lost hand, which no other race can hope for.
 
@@ -99,7 +99,7 @@ Vampires can practice light magic. They must take care when they turn it on them
 - Restore carved runes that have slowly weathered away.
 - Pull food back from the early stages of rot.
 - Turn quartz glass back toward quartz crystal.
-- Turn a sample of vampire or werewolf blood back into living human blood.
+- Turn a sample of vampire or Werewolf blood back into living human blood.
 - Heal a wound by pushing the body back toward its uninjured state.
 - Regrow a small lost piece of a finger.
 - Cure disease and venom sap corruption.
@@ -153,7 +153,7 @@ The monopoly was never part of the magic itself. It was an institution built on 
 
 **Surgery.** When a patient came in with a punctured lung and shattered bones, Dr. Edward Oak worked alongside light mages. Light restored the lung and set the broken leg bones back in line. Light works best on a body in small, careful steps rather than in one great surge.
 
-**Blood made living again.** Selina Bright tested light magic on samples of vampire blood and werewolf blood. Both turned back into living human blood, of the same type the person had before they were turned. This is one of the most important discoveries yet in the search to understand these conditions.
+**Blood made living again.** Selina Bright tested light magic on samples of vampire blood and Werewolf blood. Both turned back into living human blood, of the same type the person had before they were turned. This is one of the most important discoveries yet in the search to understand these conditions.
 
 **The Farbane fires.** When fire burned inside the great trees of Farbane, mages of several schools worked together to save the forest. Elementalists poured water into the roots, druids made the trees drink, frost mages drew the heat away, and light mages kept the burned trees alive. They learned that slow light works best on a tree, because each tree has its own true form.
 
