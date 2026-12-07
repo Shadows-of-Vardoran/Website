@@ -93,12 +93,16 @@
             </button>
             {#if expanded[c.id]}
               <div class="flex flex-col gap-0.5 pl-4 ml-2 my-0.5 border-l border-tprimary-900/30" transition:slide|local={{ duration: 180 }}>
+                <!-- Dropdown items pull back over the list's left padding, so the
+                     highlight runs flush to the bar on the left and covers the
+                     icon. The extra left padding keeps the names aligned with the
+                     subgroup headings. The accent sits on the right edge. -->
                 <button
                   onclick={() => oncollection(c)}
-                  class="block w-full text-left px-2.5 py-1 rounded text-sm transition-all cursor-pointer truncate {overviewActive
+                  class="block -ml-4 w-[calc(100%+1rem)] text-left pl-[1.625rem] pr-2.5 py-1 rounded-r text-sm transition-all cursor-pointer truncate {overviewActive
                     ? 'text-tprimary bg-background-700/60 font-semibold'
                     : 'text-tprimary-500 hover:text-tprimary-100 hover:bg-background-800/30'}"
-                  style={overviewActive ? `box-shadow: inset 2px 0 0 0 ${theme.accentDotVar}` : ''}
+                  style={overviewActive ? `box-shadow: inset -2px 0 0 0 ${theme.accentDotVar}` : ''}
                 >
                   Overview
                 </button>
@@ -110,13 +114,13 @@
                     {@const entryActive = isActive && activeEntry?.slug === e.slug}
                     {@const showIcon = c.sidebarIcons && e.icon}
                     {@const entryTheme = showIcon ? getTheme(e.colorKey ?? c.colorKey ?? 'slate') : theme}
-                    <!-- The icon hangs in the list's left padding, outside the
-                         truncating button, so entry names stay aligned with the
+                    <!-- The icon is drawn over the button's left padding, outside
+                         its truncation, so entry names stay aligned with the
                          subgroup heading above them. -->
-                    <div class="relative group/entry">
+                    <div class="relative group/entry -ml-4">
                       {#if showIcon}
                         <i
-                          class="mdi mdi-{e.icon} absolute -left-2.5 top-1/2 -translate-y-1/2 text-sm leading-none pointer-events-none transition-opacity {entryTheme.accent} {entryActive
+                          class="mdi mdi-{e.icon} absolute left-1.5 top-1/2 -translate-y-1/2 text-sm leading-none pointer-events-none transition-opacity {entryTheme.accent} {entryActive
                             ? 'opacity-100'
                             : 'opacity-70 group-hover/entry:opacity-100'}"
                           aria-hidden="true"
@@ -124,10 +128,10 @@
                       {/if}
                       <button
                         onclick={() => onentry(c, e)}
-                        class="block w-full text-left px-2.5 py-1 rounded text-sm transition-all cursor-pointer truncate {entryActive
+                        class="block w-full text-left pl-[1.625rem] pr-2.5 py-1 rounded-r text-sm transition-all cursor-pointer truncate {entryActive
                           ? 'text-tprimary bg-background-700/60 font-semibold'
                           : 'text-tprimary-500 hover:text-tprimary-100 hover:bg-background-800/30'}"
-                        style={entryActive ? `box-shadow: inset 2px 0 0 0 ${entryTheme.accentDotVar}` : ''}
+                        style={entryActive ? `box-shadow: inset -2px 0 0 0 ${entryTheme.accentDotVar}` : ''}
                       >
                         {e.name}
                       </button>
