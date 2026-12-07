@@ -91,26 +91,18 @@ No one fully understands why frost works as it does, and the question is old.
 
 ## Rules at a Glance
 
-*This section is out of character. It tells you what you can RP on your own, and when to open a ticket.*
+*This section is out of character.*
 
-**RP it freely.** No ticket.
-- Chill a drink, frost a window, or freeze a puddle or a bucket of water.
-- Keep food fresh, or keep a body from decaying.
-- Use frost in combat, including ice shields, ice spears, and slowing an enemy who is fighting you.
-- Block or weaken spells aimed at you or your allies in combat.
-- Bring down a fever or swelling, as part of treatment.
+**If this page says frost can do it, you can RP it.** You do not need a ticket. Everything described above, from chilling a drink to shielding your allies from a spell, is yours to use. Play it with confidence.
 
-**RP with care.** Follow the limits, and get consent when another player's character is affected.
-- Freeze another character, cause frostbite, or slow their heart.
-- Drain the magic from another character, a ward, an enchantment, or a charged gem. Remember that draining magic is unpredictable.
-- Drain a Mytt. This is very painful for them. Draining them completely kills them, and they then reconstitute.
-- Freeze an area with other characters in it.
-- Stand as a safeguard at a ritual, ready to drain away power that slips loose. Agree on this with whoever leads the ritual.
+**Respect other players.** When your frost affects another player's character, get their consent first, as with any magic. This includes freezing them, slowing their heart, draining their magic, or catching them in a frozen area. Draining a Mytt is very painful for them, and draining them completely kills them, after which they reconstitute.
 
-**Open a ticket.**
-- Effects on a large scale, such as freezing a lake, a building, or the weather.
-- Anything meant to be permanent, or a ritual with lasting results.
-- Anything that touches the restricted categories on the [RP Limitations](/codex?page=systems/rp-limitations) page.
+**Open a ticket when you want to do any of these.**
+- Push past what this page describes, or try an edge case that the page does not cover.
+- Run an experiment and get guidance on how it turns out.
+- Do something with a big impact, such as freezing a lake, a building, or the weather.
+- Make something permanent, or run a ritual with lasting results.
+- Touch anything in the restricted categories on the [RP Limitations](/codex?page=systems/rp-limitations) page.
 
 **Hard limits.**
 - Frost cannot create cold. It can only take warmth away.
