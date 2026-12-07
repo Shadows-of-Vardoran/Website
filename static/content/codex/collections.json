@@ -119,6 +119,16 @@
           "group": "schools",
           "aliases": ["Unmaking"],
           "related": ["schools/illusion-magic", "specialties/chaos-magic"]
+        },
+        {
+          "slug": "blood-magic",
+          "name": "Blood Magic",
+          "order": 7,
+          "tagline": "Moves life force",
+          "colorKey": "red",
+          "icon": "water",
+          "group": "schools",
+          "related": ["specialties/blood-magic", "races/vampire"]
         }
       ]
     },
