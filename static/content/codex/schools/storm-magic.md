@@ -62,7 +62,7 @@ Both schools fight the world's urge to even itself out. Storm fights it by gathe
 
 Topaz is the gem of storm magic. A topaz can hold concentrated energy in a stable form and release it in a controlled way when the mage draws on it.
 
-Unlike a sapphire, a charged topaz does not slowly even out with its surroundings. The structure of the gem holds the energy in, so a charged topaz keeps its charge for a long time. Storm mages use them as reserves, for effects larger than they could channel in the moment. See [[Gems]].
+A charged topaz does not slowly leak its energy away into its surroundings. The structure of the gem holds the energy in, so a charged topaz keeps its charge for a very long time. Storm mages use them as reserves, for effects larger than they could channel in the moment. See [[Gems]].
 
 ## Storm Magic in Combat
 

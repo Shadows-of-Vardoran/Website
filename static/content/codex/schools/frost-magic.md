@@ -45,7 +45,7 @@ This is harder than taking warmth. Warmth always behaves the same way. Magic doe
 
 Sapphire is the gem of frost. A sapphire prepared by a frost mage holds no power. It holds an emptiness, the way a sealed jar can hold nothing at all. A mage who draws on a prepared sapphire draws on that stored hollow, and can reach colder and further than they could alone.
 
-The world will not let a sapphire stay empty either. Over time it fills again, slowly, with the warmth around it, and must be emptied once more before it is useful. See [[Gems]].
+A sapphire is the one thing the world cannot easily fill. Something in the nature of the stone holds its emptiness in, and a prepared sapphire keeps it for so long that most people believe it lasts forever. A frost mage can prepare a sapphire today and draw on it years from now. See [[Gems]].
 
 ## Builders Who Know How Things Break
 
@@ -74,7 +74,7 @@ No one fully understands why frost works as it does, and the question is old.
 ## What No One Yet Understands
 
 - **Why the world fills an emptiness at all.** It always does, and it never stops. No one knows what drives it.
-- **Why only sapphire can hold an emptiness.** Other gems hold power. Only sapphire holds its absence.
+- **Why a sapphire can keep an emptiness.** The world refuses to let any place stay empty, yet a sapphire holds its emptiness for years, perhaps forever. Other gems hold power. Only sapphire holds its absence, and no one knows how.
 - **Why frost can guard against chaos.** Frost can shield a thing from being unmade, and strip away chaos that clings to it. Yet chaos erases ice with ease. No one knows why the protection runs only one way.
 
 ## Known Uses in History
