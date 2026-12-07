@@ -1,93 +1,87 @@
 <div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-cyan-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-cyan-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Mytts may practice storm magic or frost magic, but not both.</span></div>
 
-Frost magic takes warmth away. <span class="text-warm">A frost mage does not make cold.</span> They draw the warmth out of a thing, and cold is what remains when the warmth is gone. Ice, frost, and the bite of a winter wind are only the shadow that the missing warmth leaves behind.
+Anyone who has pushed their bare hands into snow knows what it feels like when warmth leaves the body, and frost magic is that feeling put to work. A frost mage draws the warmth out of whatever they reach for, a cup of water or a charging bull, and leaves it cold. <span class="text-warm">The cold is only ever what the missing warmth leaves behind.</span> Ice, rime, and the bite of a winter wind all follow from that, much as they follow the end of autumn.
 
 ## What Frost Takes
 
-To a frost mage, warmth is more than heat. It is the quiet life in a thing, the motion in water, the heat in blood, and the restless stir of the world. Frost magic takes all of it, and it takes magic too.
+When frost mages talk about warmth they mean far more than heat. They mean the motion of running water, the heat in blood, and whatever it is that keeps a living thing stirring, and the whole of their craft is to quiet the life in a thing until it slows and stiffens. With enough practice they can quiet magic too.
 
-Frost mages say that drawing warmth feels like breathing in on the coldest morning of the year. An ache settles in the hands and spreads up the arms, and the air around the mage goes still and quiet. Their breath fogs even indoors, and anyone who stands close feels the chill before they see the frost.
+Most frost mages describe the drawing as breathing in on the coldest morning of the year. An ache settles in the hands and climbs slowly up the arms, and it lingers after the work is done, so plenty of older frost mages keep their gloves on indoors. People nearby tend to notice before any frost appears. Their breath starts to fog in a warm room. A cup of tea left beside a working mage goes cold long before it should, and the windows nearest them fern over with rime from the inside.
 
-Its opposite is [[Storm Magic|storm magic]]. A storm mage gathers that same restless power together until it bursts. A frost mage draws it away until all is still. The two schools reach for the same thing from opposite ends.
+[[Storm Magic|Storm magic]] is its opposite. A storm mage gathers that same life and power into one place and holds it there until it breaks loose as lightning, while a frost mage spends the whole craft drawing it away.
 
-> "Cold is not given. It is taken."
+## The Thaw
 
-## The World Will Not Stay Empty
+Ask a frost mage what the hardest part of the craft is and most will name the thaw. Warmth drawn out of a place starts creeping back from the air and the stone the moment it is gone, so <span class="text-warm">the cold holds only for as long as the mage keeps pulling at it.</span> An ice wall left behind melts as any ice would, which on a summer afternoon does not take long.
 
-Every frost mage learns the same lesson early. The world will not stay empty. The moment a mage draws the warmth out of a place, the world begins to pour it back, and <span class="text-warm">the cold lasts only as long as the mage keeps pulling.</span>
+Keeping things works the same way. A frost mage can hold meat back from spoiling, or keep the dead from decay until the funeral, for as long as they stay close and keep drawing, and it is long, dull, tiring work. I once watched a frost mage try to keep a cellar cold through a whole feast day, and by evening she had given up and sent for a cart of snow. Undertakers still send for frost mages when a day or two matters, and they pay well for the patience.
 
-When the mage stops, the cold fades. A wall of ice that a frost mage has raised melts as any ice would, at its own pace, once the mage lets it go. Every working of frost is a moment of stillness that the world is already undoing.
-
-> "You do not ask the tide why it comes in," frost mages say. "You learn when."
+> "Mind the thaw," frost mages tell their apprentices, usually more than once a day.
 
 ## The Ice Is Only Ice
 
-<span class="text-accent">Frost ice is ordinary ice.</span> When a frost mage drains the warmth from a place, the water in the air and on the ground freezes on its own. There is no magic in the ice itself. It is simply what water does when the warmth is gone.
+<span class="text-accent">Frost ice is ordinary ice.</span> Once the warmth has gone out of a place, the water in the air and on the ground freezes by itself, as it would on any winter night, and the ice that forms carries no magic of its own.
 
-Elementalists make ice too, but in a different way. An [[Elemental Magic|elementalist]] takes hold of the water itself and presses it into ice. A frost mage takes the warmth away and lets the water freeze.
+Elementalists make ice as well, by taking hold of the water itself and pressing it hard, and people who have only seen the result often confuse the two crafts. See [[Elemental Magic]].
 
 ## Frost and the Living
 
-A body drained of its warmth suffers everything that the deepest winter can do.
+A body drained of its warmth suffers everything that a hard winter can do to it.
 
-- Its movements slow, as it stiffens from within.
+- Its movements slow, as it stiffens from the inside.
 - Its heart slows.
 - Its flesh can be bitten by frost.
 - <span class="text-warm">Enough of it can kill.</span>
 
-Frost also keeps. Food held cold by a frost mage does not spoil, and the dead held cold do not decay. Healers and undertakers both have reason to value a frost mage.
+Someone caught in a frost mage's working usually feels it first in the fingers and the lips, and by the time their teeth chatter the mage has had them for a while.
 
 ## Draining Magic
 
-A frost mage can draw magic out of things as well as warmth. A skilled one can drain a ward, empty a charged gem, starve a spell that is being cast, or even pull the magic out of another mage.
+A frost mage can draw magic out of things as well as warmth. A skilled one can drain a ward, empty a charged gem, starve a spell while it is still being cast, or pull the magic out of another mage.
 
-This is harder than taking warmth. Warmth always behaves the same way. Magic does not. Every working is different, shaped by its school, its purpose, and the hand that made it, and drawing it out of a ward or a curse or a person's [[Meridians|meridians]] never goes quite the same way twice. Most frost mages leave it alone until they have mastered warmth.
+Draining magic is harder work than draining warmth, and it never goes quite the same way twice. Warmth behaves the same in a stone as in a stew, but every working of magic carries the marks of its school, its purpose, and the hand that made it, so draining a ward feels nothing like draining a curse or a person's [[Meridians|meridians]], and the mage has to feel out each one as they go. Most frost mages leave it alone until warmth comes to them without thought.
 
 ### Mytts
 
-A Mytt lives on magic, and draining one is cruel. Mytts describe it as suffocating. A Mytt drained of all their magic will die, though, as Mytts always do, they reconstitute in a new body.
+Draining a Mytt is cruel, because a Mytt lives on magic as other people live on air, and those who have been through it describe something very close to suffocating. A Mytt drained of all their magic dies before reconstituting in a new body, as Mytts always do.
 
 ## A Wall Against Magic
 
-Because frost takes power away, a frost mage can make a hollow that power cannot cross. A spell that reaches a place drained of warmth and power falters and fades, the way a fire dies when it reaches bare stone. <span class="text-accent">No other school stands against the flow of magic so well.</span>
+Because frost draws power away, a frost mage can open a hollow in the air that power cannot cross. A spell that reaches it thins out and falters, like a grass fire that runs onto bare rock, and dies before it reaches the far side. <span class="text-accent">No other school stands against the flow of magic so well.</span>
 
-This makes frost the classic safeguard. Ritualists who attempt a dangerous working often keep a frost mage at the edge of the circle, ready to drain away any power that slips loose. In a fight, frost mages are prized as defenders, standing between their allies and the spells thrown at them.
+Ritualists who attempt something dangerous often keep a frost mage at the edge of the circle, ready to drain off any power that slips loose, and in a fight frost mages tend to end up standing in front of their friends, catching whatever is thrown at them.
 
 ## Sapphires
 
-Sapphire is the gem of frost. A sapphire prepared by a frost mage holds no power. It holds an emptiness, the way a sealed jar can hold nothing at all. A mage who draws on a prepared sapphire draws on that stored hollow, and can reach colder and further than they could alone.
+Sapphire is the gem of frost. A frost mage prepares one by emptying it, and what the stone holds afterward is a <span class="text-accent">vacuum</span>, a pocket of nothing that the world cannot reach into and fill. Drawing on a prepared sapphire lets a mage reach colder and further than they could alone, and hold a working for longer.
 
-A sapphire is the one thing the world cannot easily fill. Something in the nature of the stone holds its emptiness in, and a prepared sapphire keeps it for so long that most people believe it lasts forever. A frost mage can prepare a sapphire today and draw on it years from now. See [[Gems]].
+Anything else emptied of warmth starts filling again at once, but a prepared sapphire keeps its vacuum for so long that most people believe it lasts forever. A mage can prepare one in their youth and still draw on it in old age. See [[Gems]].
 
 ## Builders Who Know How Things Break
 
-Frost mages come to know how things fail. Draining the warmth from stone, metal, wood, and flesh shows where each one is weak, and where it will crack. A frost mage who has frozen and shattered a dozen kinds of stone knows more about stone than most masons learn in a lifetime.
+Frost mages come to know how things fail. Drawing the warmth out of stone, iron, timber, and flesh shows where each one is weak, and a frost mage who has frozen and shattered a dozen kinds of stone knows more about stone than most masons learn in a lifetime. A good many of them go on to become builders and engineers, and what they build tends to last.
 
-This is why so many frost mages become fine builders and engineers.
-
-> "Know where it breaks, and you know how to build it."
+> "Freeze the stone first and listen for where it cracks, then you know where the chisel goes," said Sigrun Hallvardsdottir, a frost mage and mason of the Frer.
 
 ## Frost in a Fight
 
-In a fight, a frost mage drains small pockets of the air until they are bitterly cold, and the water in the air freezes around them. By shaping the pockets, the mage shapes the ice. A flat sheet of cold becomes a shield. A long, narrow one becomes a spear to throw.
-
-A spear of frost ice strikes like any hard, bitter cold thing. Where it lands, it drinks the warmth from whoever it hits.
+In a fight, a frost mage drains small pockets of air until they are bitterly cold, and the water in the air freezes around them. The ice takes the shape of the pocket, which is how a practiced mage can raise a flat shield in front of a friend or pull a long spear out of the air to throw. A frost spear hits like any hard, bitterly cold thing and goes on drinking the warmth out of whoever it strikes.
 
 ## What Is Argued
 
-No one fully understands why frost works as it does, and the question is old.
+Frost mages themselves rarely care why their craft works, and many will say so if asked. The question belongs mostly to everyone else.
 
-### The Natural Philosophers
+### Among Natural Philosophers
 
-The natural philosophers of the Archivum are divided. One side holds that warmth is a subtle fluid that runs through all things, always flowing from the warm to the cold, and that a frost mage simply draws it off. The other side holds that warmth is not a substance at all, but the restless motion of the smallest parts of things, and that a frost mage stills that motion. Both sides can explain the ice. Neither can explain why the world fights so hard to fill an emptiness.
+Most natural philosophers hold that warmth is a subtle fluid that runs through everything and always flows from the warm toward the cold, and that a frost mage draws it off much as a pump draws water. It is a tidy idea that accounts for the ice well enough. A smaller and louder group insists that warmth is the motion of the smallest parts of things, and that a frost mage calms that motion until the parts lie still. What both camps struggle with is the thaw, and why the world rushes back so hard to fill what the mage has emptied.
 
 ### In Hafjallheim
 
-In Hafjallheim, where many follow the Faith of Shifting Eons, frost is seen as the gift of the <span class="text-accent">Frost Father</span>, who blankets the land so that it may rest. To the faithful, a frost mage does not take anything. They bring stillness, and stillness is holy. It is a time for rest and reflection before the Storm Speaker calls the world to act again.
+In Hafjallheim, where many follow the Faith of Shifting Eons, frost is the gift of the <span class="text-accent">Frost Father</span>, who lays winter over the land so that it can rest. The faithful there see a frost mage as carrying a little of his winter, a season for rest and reflection before the <span class="text-accent">Storm Speaker</span> calls the world to act again. The faithful also hold that the dead remember more of who they were when their bodies are kept whole, so a Hafjallheim family will often send for a frost mage to sit with the body until the funeral.
 
 ### Among Common Folk
 
-Among common folk, it is said that a frost mage steals the life out of whatever they touch. Plenty of ordinary people keep frost mages away from the sick, and some will not let one near a newborn. Frost mages find this tiresome, though they cannot say it is entirely wrong.
+Elsewhere, ordinary people tend to say that a frost mage steals the life out of whatever they touch. Plenty of families keep frost mages away from the sick, and some will not let one near a newborn. Frost mages find this tiresome, though most will admit, if pressed, that it is not entirely wrong.
 
 ## Known Uses in History
 
@@ -101,11 +95,11 @@ A curse buries itself among a patient's own magic, and the noise of it all can h
 
 ### Cracking an Enchantment
 
-Frost mages have learned to break an enchantment by draining one part of the working at a time, the way a thief works a lock. It works, but it often damages the enchanted item along with the enchantment.
+Frost mages have learned to break an enchantment by draining one part of the working at a time, much as a locksmith lifts the pins of a lock one after another. The method is slow and hard on the object, which often comes out of it damaged along with the enchantment.
 
 ### Holding a Crowd
 
-A frost mage does not have to drain one target at a time. A skilled mage can drain a whole area at once, slowing and stiffening everyone in it. This is a favorite of guards who must hold off a pack of attackers.
+A skilled frost mage can drain a whole area at once, slowing and stiffening everyone inside it. Guards who have to hold a gate or a bridge against a crowd value this more than anything else a frost mage can do.
 
 ### Field Medicine
 
@@ -133,6 +127,7 @@ Open a ticket when you want to do any of these.
 
 - Frost cannot create cold. It can only take warmth away.
 - The cold fades when you stop channeling. Ice then melts at a normal rate.
+- Keeping food or a body from decay lasts only while you stay and keep channeling.
 - Frost ice is ordinary ice.
 - Frost cannot stop a thing from falling.
 - Draining magic is less predictable than draining warmth. It never goes quite the same way twice.
