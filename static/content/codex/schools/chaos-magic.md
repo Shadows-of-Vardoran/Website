@@ -52,7 +52,7 @@ When chaos magic unmakes something, the thing seems to burn away in purple-black
 
 **Illusion magic** is the opposite of chaos. Illusion brings things into being. Chaos erases them.
 
-**Frost magic** can shield an object from chaos, and strip away chaos that clings to a surface. The protection does not run both ways. Chaos erases ice with ease.
+**Defending against chaos.** Like any magic, chaos can be guarded against, and there is more than one way to do it. A barrier that keeps renewing itself can outlast the erasure. A frost mage can drain the magic out of a chaos working before it lands.
 
 **Light magic** can restore something that chaos has partly erased, as long as most of the thing remains. What chaos has fully erased, light cannot bring back.
 
