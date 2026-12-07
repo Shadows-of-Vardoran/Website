@@ -69,7 +69,7 @@ No one fully understands why frost works as it does, and the question is old.
 
 **In Hafjallheim,** where many follow the Faith of Shifting Eons, frost is seen as the gift of the Frost Father, who blankets the land so that it may rest. To the faithful, a frost mage does not take anything. They bring stillness, and stillness is holy. It is a time for rest and reflection before the Storm Speaker calls the world to act again.
 
-**In some villages,** people say that a frost mage steals the life out of whatever they touch. Mothers keep them away from the sick, and some will not let a frost mage near a newborn. Frost mages find this tiresome, though they cannot say it is entirely wrong.
+**Among common folk,** it is said that a frost mage steals the life out of whatever they touch. Plenty of ordinary people keep frost mages away from the sick, and some will not let one near a newborn. Frost mages find this tiresome, though they cannot say it is entirely wrong.
 
 ## What No One Yet Understands
 
