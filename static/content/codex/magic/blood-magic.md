@@ -34,7 +34,7 @@ Anyone can still make use of it. A ritual or a crafted device can hold blood mag
 
 ## Plants
 
-Plants are alive, and they have life force of their own, but blood magic cannot take hold of it. The life force of a plant is of a different kind from the life force of a creature, and blood magic reaches only creatures. A blood mage working with a [[Druidic Magic|druid]] might one day breed a plant whose life force blood magic could reach. No one has done it yet.
+Plants are alive, and they have life force of their own, but blood magic cannot take hold of it. The life force of a plant is of a different kind from the life force of a creature, and blood magic reaches only creatures.
 
 ## Shaping the Body
 
