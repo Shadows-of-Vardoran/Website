@@ -128,7 +128,18 @@
           "colorKey": "red",
           "icon": "water",
           "group": "schools",
-          "related": ["specialties/blood-magic", "races/vampire"]
+          "related": ["schools/unholy-magic", "specialties/blood-magic", "races/vampire"]
+        },
+        {
+          "slug": "unholy-magic",
+          "name": "Unholy Magic",
+          "order": 8,
+          "tagline": "Imposes will onto magic",
+          "colorKey": "green",
+          "icon": "skull",
+          "group": "schools",
+          "aliases": ["Willful Magic", "Necromancy"],
+          "related": ["schools/blood-magic", "specialties/unholy-magic"]
         }
       ]
     },
