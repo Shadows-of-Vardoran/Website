@@ -58,7 +58,6 @@ Unholy magic works on magic, on objects, and on the dead. It never works on the 
 
 - It cannot act on a living mind.
 - It cannot act on a creature's life force.
-- It cannot act on a soul.
 
 ## Animation Is Not Resurrection
 
@@ -86,7 +85,7 @@ True resurrection would mean making a dead person whole again, and no one knows 
 
 ## What Unholy Magic Cannot Do
 
-- Act on a living mind, a creature's life force, or a soul.
+- Act on a living mind or a creature's life force.
 - Bring the dead back to life.
 - Make an animated thing truly alive or aware.
 - Question the same mental fragments forever. They are used up.
