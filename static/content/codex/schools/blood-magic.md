@@ -86,6 +86,8 @@ Blood magic always takes the form of blood. In combat it appears as streams of b
 
 **The Ghostblood cure.** Spectre Dyscrasia, or Ghostblood, let spectres treat a living body as a host. Dr. Pine Noir led a community ritual that bound each patient's blood to a school of magic, so that spectres no longer saw the body as a host. Del's Hematic Enchanter later shrank the ritual into a line of machines. More than thirty patients were cured.
 
+**Holding a life steady.** Blood magic can put a patient on something like life support. Vampire healers have kept dying patients alive by feeding them a steady flow of life force through a ritual, drawn from willing donors or from animals, holding them stable for hours or days until another healer could repair what was killing them. The same kind of ritual can help someone with a long illness, by topping up their failing strength again and again over time.
+
 ## Opposite
 
 Blood and unholy magic are not opposites. They have a natural closeness, and they complement each other. See [[Unholy Magic]] and [[Opposites]].

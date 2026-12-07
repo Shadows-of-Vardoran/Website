@@ -140,6 +140,17 @@
           "group": "schools",
           "aliases": ["Willful Magic", "Necromancy"],
           "related": ["schools/blood-magic", "specialties/unholy-magic"]
+        },
+        {
+          "slug": "druidic-magic",
+          "name": "Druidic Magic",
+          "order": 9,
+          "tagline": "Guides life through growth and decay",
+          "colorKey": "green",
+          "icon": "sprout",
+          "group": "frameworks",
+          "aliases": ["Druidism"],
+          "related": ["specialties/druidic-magic", "races/talam"]
         }
       ]
     },
