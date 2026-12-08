@@ -158,13 +158,6 @@
 </section>
 
 <style>
-  /* Caps the line length of running text for readability. Only text elements
-     get the cap, so tables, card grids, and other blocks keep the full width.
-     The ch unit follows each element's own font size. */
-  .entry-body :global(:is(p, li, blockquote)) {
-    max-width: 75ch;
-  }
-
   /* Quotes and sayings take the entry's own color, from --dot-color (red on
      Blood Magic, cyan on Frost Magic). A tinted bar on the left, a faint wash
      behind, and italic text in a lighter shade of the same color. */
