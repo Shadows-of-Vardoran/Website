@@ -4,21 +4,21 @@ Everyone knows the feeling of making up their mind, that small hard setting of t
 
 ## Many Names
 
-The name comes from the Church of Luminance, which calls its own light magic holy and wanted this school set against it. The name stuck. The Church had the authority to name such things when the schools were young, and a craft that keeps company with the dead was easy to call profane. Most practitioners consider their craft about as holy as a hammer and prefer to call it <span class="text-accent">willful magic</span> or <span class="text-accent">necromancy</span>.
+The Church of Luminance calls its own light magic holy and gave this school the opposite name. The name stuck. The Church had the authority to name such things when the schools were young, and a craft that keeps company with the dead was easy to call profane. Most practitioners consider their craft about as holy as a hammer and prefer to call it <span class="text-accent">willful magic</span> or <span class="text-accent">necromancy</span>.
 
 In tavern stories a necromancer can stop a living heart with a look. The real craft is humbler and stranger. It works on objects, on the bodies and bones of the dead, and on the scraps of mind they leave behind.
 
 ## Imposing Will
 
-Necromancers describe the work in three steps. They soak raw magic with their will, give it a command, and stamp it onto something, and from then on the thing moves and acts as the command tells it. Only Vampires and Humans can learn to do this.
+Necromancers describe the work in three steps. They soak raw magic with their will, give it a command, and stamp it onto something. From then on the thing moves and acts as the command tells it. Only Vampires and Humans can learn to do this.
 
-They say it feels like pressing a seal into cooling wax, a steady push behind the eyes until the shape takes. Anyone watching sees the mage's jaw set and their knuckles whiten, and a candle burning nearby will lean its flame toward the thing being stamped. Dogs hate it. Whatever has been stamped gives a small shudder as the command settles in, like a horse twitching off a fly, and then it starts to move.
+They say it feels like pressing a seal into cooling wax, a steady push behind the eyes until the shape takes. Anyone watching sees the mage's jaw set and their knuckles whiten, and the flame of a nearby candle leans toward the thing being stamped. Dogs hate it. Whatever has been stamped gives a small shudder as the command settles in, like a horse twitching off a fly, and then it starts to move.
 
 ## Animating the Inanimate
 
-Any object can be animated, though every necromancer will tell you that bone comes easiest. Bone once held a life and takes a will readily, and the skeleton has been the necromancer's servant for as long as there have been necromancers. A raised skeleton clicks dryly at every joint. Between commands it stands more perfectly still than any living thing can manage.
+Any object can be animated, though every necromancer will tell you that bone comes easiest. Bone once held a life and takes a will readily, and the skeleton has been the necromancer's servant for as long as there have been necromancers. A raised skeleton clicks dryly at every joint. Between commands it stands stiller than any living thing can manage.
 
-<span class="text-warm">An animated thing has no life, thought, or feeling of its own.</span> It follows its command with exactly as much freedom as the mage built into it, and the will it carries is the mage's own, set hard like a jaw. Living creatures are another matter entirely. <span class="text-warm">Unholy magic cannot act on a creature's life force.</span> Nothing that still lives can be stamped.
+<span class="text-warm">An animated thing has no life, thought, or feeling of its own.</span> It follows its command with exactly as much freedom as the mage built into it, and the will it carries is the mage's own. Living creatures are another matter entirely. <span class="text-warm">Unholy magic cannot act on a creature's life force.</span> Nothing that still lives can be stamped.
 
 Where an elementalist moves stone by force, an unholy mage gives stone or bone a purpose of its own to follow.
 
@@ -28,7 +28,7 @@ Where an elementalist moves stone by force, an unholy mage gives stone or bone a
 
 Artificers learned long ago to build devices from three parts. <span class="text-accent">Scourgestone holds the command, unholy magic carries it out, and a charged emerald gives it power.</span> A device built this way works through a whole series of commands step by step, with no mage guiding it from moment to moment.
 
-Emerald is the gem of unholy magic and will hold no other kind. Scourgestone is just as particular about what it carries. Jewelers set most magical jewelry in it, because a scourgestone setting works as a mold that another working can be poured into, and a result comes far more easily that way than in the open. See [[Gems]].
+Emerald is the gem of unholy magic and will hold no other kind. Scourgestone is just as particular about what it carries. Jewelers set most magical jewelry in it because a scourgestone setting works as a mold that another working can be poured into, and a result comes far more easily that way than in the open. See [[Gems]].
 
 ## Shaping Other Magic
 
@@ -36,7 +36,7 @@ Raw magic can be raised as readily as bone. An illusionist who gathers illusion 
 
 ## Mental Fragments
 
-When a person dies their mind comes apart, and a few fragments of it stay with the body, like threads left clinging after a clump of wool is torn away. They are echoes of the mind, with no life of their own.
+When a person dies their mind comes apart, and a few fragments of it stay with the body, like threads left clinging after a clump of wool is torn away. They are lifeless echoes of the mind.
 
 <span class="text-warm">Unholy magic cannot act on a living mind.</span> It can reach these echoes, and an unholy mage can force them back together into a brief apparition that may speak, remember, and answer as much as the dead person would have. Those who have done it say a gathered fragment feels cold and stubborn in the grip of their will, like a wet rope pulling the other way.
 
@@ -48,7 +48,7 @@ The dead keep the willpower they had in life, and thus pulling their fragments t
 
 ### Fragments Run Out
 
-Holding an apparition together uses up whatever will the fragments have left, and a long questioning burns through all of it. I was once present at a questioning that ended partway through a word, when the dead woman's last fragment gave out. <span class="text-warm">Once the fragments are spent, that person cannot be reached again.</span>
+Holding an apparition together uses up whatever will the fragments have left, and a long questioning burns through all of it. I once sat in on a questioning that ended partway through a word, when the dead woman's last fragment gave out. <span class="text-warm">Once the fragments are spent, that person cannot be reached again.</span>
 
 > "Ask the important questions first," necromancers tell their students.
 
@@ -62,7 +62,7 @@ A thick unholy hotspot makes a necromancer's work easier. The ground there alrea
 
 > "Where the dead lie thick, the ground does half the work," as an old saying among necromancers has it.
 
-The living leak a little will as well, far too little to matter one person at a time. In theory a great many people, pushing their will hard in one place year after year, could slowly turn that place into an unholy hotspot. It would be rare, and no one has found a way to do it on purpose.
+Living people leak a little will, far too little to matter one at a time. In theory a great many people, pushing their will hard in one place year after year, could slowly turn that place into an unholy hotspot. It would be rare, and no one has found a way to do it on purpose.
 
 ## Unholy Magic in a Fight
 
@@ -70,11 +70,11 @@ Unholy mages prefer to let something else do the fighting. Skeletons and corpses
 
 ## What Is Argued
 
-Nearly every argument about unholy magic comes down to one question, what will actually is, and people have been asking it in lecture halls and taverns alike for as long as anyone has raised a corpse.
+Nearly every argument about unholy magic comes down to what will actually is. People have been asking that in lecture halls and taverns alike for as long as anyone has raised a corpse.
 
 ### Among Necromancers and Scholars
 
-Most necromancers talk about will as a real stuff, something they pour into the magic as heat is poured into iron, and something they can feel draining out of them over a long working. They point to graveyards, where the will of the dead seems to pool in the ground like water. Scholars who have never raised anything themselves prefer a plainer explanation. To them will is only a command, and magic obeys whichever voice is firmest, as the fragments yield to whoever pushes hardest. How much will a place must gather before its dead begin to rise is a question nobody on either side can answer.
+Most necromancers talk about will as something real, something they pour into the magic like heat into iron and something they can feel draining out of them over a long working. They point to graveyards, where the will of the dead seems to pool in the ground like water. Scholars who have never raised anything themselves prefer a plainer explanation. To them will is only a command, and magic obeys whichever voice is firmest, just as fragments give way to whoever pushes hardest. How much will a place must gather before its dead begin to rise is a question nobody on either side can answer.
 
 ### Within the Church of Luminance
 
@@ -82,7 +82,7 @@ Luminance teaches that no one may hold dominion over another, and the Church's f
 
 ### Among the Talam
 
-The Aetherian Tenets teach that existence is a series of cycles, and that life and death go hand in hand. To most Talam, necromancy is the plainest example of fighting those cycles, because it makes a body that should go back to the earth stand and walk again. Some Talam call it the <span class="text-accent">Held Breath</span>, a death that is not allowed to finish. Talafeasga often guard graveyards and crypts and count fighting off a necromancer among their duties. See [[Aetherian Tenets]].
+The Aetherian Tenets teach that existence is a series of cycles and that life and death go hand in hand. To most Talam, necromancy is the plainest example of fighting those cycles, because it makes a body that should go back to the earth stand and walk again. Some Talam call it the <span class="text-accent">Held Breath</span>, a death that is not allowed to finish. Talafeasga often guard graveyards and crypts and count fighting off a necromancer among their duties. See [[Aetherian Tenets]].
 
 ## Known Uses in History
 
