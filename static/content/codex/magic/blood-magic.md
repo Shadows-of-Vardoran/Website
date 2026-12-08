@@ -10,7 +10,7 @@ Put two fingers to your wrist and you can feel what blood magic works with, the 
 
 <span class="text-warm">Blood magic can neither make life force nor destroy it.</span> A blood mage can only move it, from a source into themselves, from themselves into someone else, or from one person straight into another, and the account always balances in the end.
 
-A Vampire who heals someone has to find that life somewhere. They can spend their own or draw it from another living source while they work, and in the middle of a fight most of them spend their own without a second thought, since there is rarely anyone convenient to draw from.
+A Vampire who heals someone has to find that life somewhere. They can spend their own or draw it from another living source while they work, and in the middle of a fight most of them spend their own without a second thought, with rarely anyone convenient to draw from.
 
 Both sides feel the exchange. Drawn life force arrives in the Vampire as a second pulse, warm and quick, beating under their own. The one it comes from goes pale and light-headed, as after a long bleed. Anyone standing close will smell it, sharp and metallic, like a butcher's shop on a hot afternoon, and sometimes blood beads at the edge of an old cut and lifts away in thin red threads toward the mage.
 
@@ -24,7 +24,7 @@ Every working of blood magic needs three things.
 2. <span class="text-warm">A Vampire to channel it.</span> Only Vampires can channel blood magic through their own bodies. A mortal who tries it finds the life force tearing through a body that cannot hold it.
 3. <span class="text-warm">A physical connection.</span> The source, the mage, and the target must be joined by something physical, and that link is almost always blood.
 
-> "The dead have nothing to give."
+> "The dead have nothing to give," as Vampire teachers put it.
 
 ## Who Can Use It
 
@@ -32,17 +32,17 @@ Anyone can make use of blood magic, including people who could never channel it.
 
 ## Plants
 
-Plants are alive and have life force of their own, but it is of a different kind from the life force of creatures, and blood magic cannot get a grip on it. Blood mages who have tried describe it as reaching for something that slides away under the fingers.
+Blood mages who have reached for the life in a plant describe something that slides away under the fingers. Plants are alive and have life force of their own, but it is of a different kind from the life force of creatures, and blood magic cannot get a grip on it.
 
 ## Shaping the Body
 
 A skilled blood mage has deep command over the body. With enough effort they can heal a wound, regrow a lost limb, or change the shape of bone and flesh, and they can move muscle from one body into another or give a creature a hide it was never born with.
 
-Whether the subject lives through it is another matter. The more complex the change, the more skill it takes and the greater the risk, and bodies are stubborn things. One will take a change easily that kills the next, and even old masters cannot always tell beforehand which it will be. The rarest of them can grow a limb that was never there at all, which is far beyond the reach of most blood mages.
+Whether the subject lives through it is another matter. The more complex the change, the more skill it takes and the greater the risk, and bodies are stubborn things. One will take a change easily that kills the next, and even old masters cannot always tell beforehand which it will be. Only the rarest of them can grow a limb that was never there at all.
 
 Vampiric shapeshifting has its roots here, as do the more lasting changes made through ritual, and of everything any school can do, this is what unsettles ordinary people most.
 
-> "Anyone can open a body. Only a master closes it again alive."
+> "Anyone can open a body. Only a master closes it again alive," surgeons and blood mages agree.
 
 ### Mytts
 
@@ -50,7 +50,7 @@ Blood magic works on a Mytt's body as well. Drastic changes cause a Mytt severe 
 
 ## Keeping Someone Alive
 
-Fed life force from outside, a failing body can be kept going past the point where it would otherwise give out, which buys a healer time to try something else. <span class="text-accent">It is one of the few kinds of healing that only a Vampire can give.</span>
+Fed life force from outside, a failing body can be kept going past the point where it would otherwise give out, and in that borrowed time a healer can try something else. <span class="text-accent">It is one of the few kinds of healing that only a Vampire can give.</span>
 
 ## Silver
 
@@ -58,7 +58,7 @@ Fed life force from outside, a failing body can be kept going past the point whe
 
 ## Rubies and Crystals
 
-Ruby is the gem of blood. Blood magic stored in a ruby takes the blood into the stone with it, and a charged ruby bleeds when it breaks.
+Break a charged ruby and it bleeds. Ruby is the gem of blood, and blood magic stored in one takes the blood into the stone along with it.
 
 A blood mage can also squeeze the water out of blood until it thickens into something denser, and blood and magic together can harden into blood crystal. The blood that went into a crystal is used up in the making, so the finished crystal keeps nothing of whoever it came from. See [[Gems]].
 
@@ -76,11 +76,11 @@ The oldest explanation, and still the most common, is that life is a subtle vita
 
 ### In Qalidran
 
-In Qalidran, blood magic is the holy magic. The Great Temple teaches that Vampires carry a spark of the Progenitor's divinity in their blood, and that their command over blood is his gift. A Vampire who heals with blood is sharing that gift, which is why the faithful call the craft the <span class="text-accent">Scarlet Gift</span>. Tell a Qalidric Vampire that light magic is the holy one and they will likely assume you mean blood. I have met Vampires there who were honestly puzzled that anyone could see it otherwise. See [[The Great Temple of Qalidran]].
+In Qalidran, blood magic is the holy magic. The Great Temple teaches that Vampires carry a spark of the Progenitor's divinity in their blood, and that their command over blood is his gift. The faithful call the craft the <span class="text-accent">Scarlet Gift</span> and speak of a Vampire who heals with blood as sharing it. Tell a Qalidric Vampire that light magic is the holy one and they will likely assume you mean blood. I have met Vampires there who were honestly puzzled that anyone could see it otherwise. See [[The Great Temple of Qalidran]].
 
 ### Within the Church of Luminance
 
-The Church of Luminance has no single view. Most of its faithful hold that many kinds of magic can serve the good of all beneath the Light, and some would grant even this one a place, though few priests would say so to a Vampire. A smaller, harder faction, the one that took up arms against Dracula, holds that light magic alone is the god's gift and every other magic a temptation. Blood magic is their plainest proof, a craft that can only take, since every life a blood mage gives was first taken from someone else. They call it the <span class="text-accent">Red Theft</span>. See [[Church of Luminance]].
+The <span class="text-accent">Red Theft</span> is what the Church's harder faction calls blood magic. These are the faithful who fought Dracula, and they count every magic but light a temptation. Blood magic is their plainest proof, a craft that only ever takes, with every life a blood mage gives first taken from someone else. Most of the Church is less certain. Its faithful welcome many kinds of magic into the god's service, and some would make room even for this one, though few priests would say so to a Vampire. See [[Church of Luminance]].
 
 ## Known Uses in History
 
@@ -90,7 +90,7 @@ Vampires have regrown lost flesh with blood magic for as long as there have been
 
 ### Holding a Wound
 
-A blood mage can hold a patient's blood in place across a deep wound, forcing it back each time the patient moves, while another healer stitches. Surgeons manage deep wounds well enough on their own, but a blood mage at the table makes the work steadier and the patient safer, for as long as the mage can keep it up, which is rarely long.
+A blood mage can hold a patient's blood in place across a deep wound, forcing it back each time the patient moves, while another healer stitches. Surgeons manage deep wounds well enough on their own, but a blood mage at the table makes the work steadier and the patient safer for as long as the mage can keep it up.
 
 ### The Hematic Enchanter Filter
 
