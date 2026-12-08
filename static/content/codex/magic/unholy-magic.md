@@ -1,28 +1,28 @@
 <div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-green-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-green-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Only Vampires and Humans can practice unholy magic. Talam, Werewolves, and Mytts cannot. Anyone can still make use of it through rituals and crafted devices.</span></div>
 
-Unholy magic imposes will onto magic. An unholy mage does not work with the nature of magic, the way a storm or frost mage does. They fill it with their own intent, and the magic carries out what they want. It is the school of the stubborn, and of the dead, who can be more stubborn still.
+Everyone knows the feeling of making up their mind, that small hard setting of the jaw when a decision is made and no amount of argument will shift it. Unholy magic runs on that feeling. Where a frost or storm mage works along the grain of magic, an unholy mage presses their own intent into it, and the magic goes and does what they want. It has always been the school of stubborn people and of the dead, who can be more stubborn still.
 
 ## Many Names
 
-The school goes by several names. The Church of Luminance named it unholy magic, to set it against their own holy magic, which is the Church's name for light magic. The name stuck because the Church had the authority to decide such things when the schools were first named, and because the school's ties to the dead made it easy to call profane. There is nothing unholy about the magic itself.
+The Church of Luminance named it unholy magic, to set it against their own holy magic, which is the Church's name for light magic. The name stuck because the Church had the authority to decide such things when the schools were first named, and because the school's ties to the dead made it easy to call profane. The magic itself is about as holy or unholy as a hammer.
 
-Many practitioners prefer other names. <span class="text-accent">Willful magic</span> is common, because the school runs on will. <span class="text-accent">Necromancy</span> is common too, because of the school's work with the dead.
+Practitioners mostly prefer other names, such as <span class="text-accent">willful magic</span>, since the school runs on will, or <span class="text-accent">necromancy</span>, for its work with the dead.
 
 ## Imposing Will
 
-An unholy mage takes raw magic and soaks it with their will. They give it a command, and they stamp it onto something. The stamped thing then moves and acts as the command tells it.
+An unholy mage takes raw magic and soaks it with their will, gives it a command, and stamps it onto something, which then moves and acts as the command tells it.
 
-Those who practice it say imposing will feels like pressing a seal into cooling wax. There is a steady push behind the eyes, then a moment when the shape takes and the thing begins to move.
+Those who practice it say it feels like pressing a seal into cooling wax, with a steady push behind the eyes until the shape takes. Whatever has been stamped gives a small shudder as the command settles in, like a horse twitching off a fly, and then it starts to move.
 
-Only Vampires and Humans can learn to work unholy magic. Mastering it takes as much dedication as any other school.
+Only Vampires and Humans have ever learned the school, which takes as much dedication to master as any other.
 
 ## Animating the Inanimate
 
-The best known use of unholy magic is animation. A mage stamps their will onto an object, and the object moves to carry out the command. <span class="text-warm">An animated thing is not alive.</span> It does not think or feel. It does only what the will stamped onto it tells it to do, with as much freedom as the mage built into the command.
+The best known use of unholy magic is animation. A mage stamps their will onto an object and the object moves to carry out the command, with as much freedom as the mage built into it. <span class="text-warm">An animated thing has no life, thought, or feeling of its own.</span> It runs on the command and on nothing else.
 
-Any object can be animated, but corpses and bones are by far the easiest. Bone once held a life, and it takes an imposed will readily. This is why animated skeletons are the classic work of a necromancer. A mage tells a corpse to stand and fight, and the magic stands it up and moves it to fight.
+Any object can be animated, though corpses and bones are by far the easiest, because bone once held a life and takes an imposed will readily. Hence the skeleton, the classic work of a necromancer. A raised skeleton moves with a dry clicking at every joint, and between commands it stands perfectly still in a way no living thing does, which most people find worse than the moving.
 
-Unholy magic is not elemental magic. An elemental mage moves stone by force. An unholy mage gives stone, or bone, a purpose of its own to follow.
+Elemental magic can shift stone too, by force. An unholy mage does something stranger and gives the stone, or the bone, a purpose of its own to follow.
 
 > "It does what you told it, never what you meant."
 
@@ -30,101 +30,93 @@ Unholy magic is not elemental magic. An elemental mage moves stone by force. An 
 
 <span class="text-accent">Scourgestone holds the command, unholy magic carries it out, and a charged emerald gives it power.</span> An artificer can set a whole series of commands into the stone, and a device built this way works through them step by step, with no mage guiding it from moment to moment.
 
-Scourgestone carries only unholy magic, and that makes it the base for magical jewelry. Unholy magic shapes and directs other magic, so a piece set in scourgestone acts as a mold that a working can be poured into. A result is far easier to reach this way than by shaping the working in the open.
+Because scourgestone carries only unholy magic, it is the usual base for magical jewelry. Because unholy magic shapes and directs other magic, a piece set in scourgestone works as a mold that a working can be poured into, and a result is far easier to reach this way than by shaping the working in the open.
 
 ## Shaping Other Magic
 
-Unholy magic can animate magic itself, not only objects. An illusionist can gather raw illusion magic while keeping their mind blank, and an unholy mage can then animate it into the shape they intend. In the same way, unholy magic can give the workings of other schools direction and form.
+Magic itself can be animated as readily as an object. An illusionist can gather raw illusion magic while keeping their mind blank, and an unholy mage can then animate it into the shape they intend. Workings of the other schools can be given direction and form in much the same way.
 
 ## Mental Fragments
 
-When a person dies, their mind does not survive whole. A few fragments of it stay with the body, like threads left clinging after a clump is torn apart. These fragments are not a living mind. They are echoes of what the mind once was.
+When a person dies their mind comes apart, and a few fragments of it stay with the body, like threads left clinging after a clump of wool is torn away. What lingers is an echo of the mind, with no life of its own.
 
-Unholy magic cannot act on a living mind, but it can reach these fragments. An unholy mage can force them back together into a brief apparition. The apparition can speak, remember, and answer much as the dead person would have, because the fragments still carry the old paths of their thoughts.
-
-Those who have done it say a gathered fragment feels cold and stubborn in the grip of their will, like a wet rope pulling the other way.
+Unholy magic cannot act on a living mind, but it can reach these fragments and force them back together into a brief apparition. The apparition can speak, remember, and answer much as the dead person would have, since the fragments still carry the old paths of their thoughts. Those who have done it say a gathered fragment feels cold and stubborn in the grip of their will, like a wet rope pulling the other way.
 
 ### Fragments Fight Back
 
-The fragments keep the willpower of the person they came from. Pulling them together is a contest of will against will. A fragment of a stubborn warrior resists. A fragment of a cunning diplomat tries to turn the questioning to its own advantage.
+The fragments keep the willpower of the person they came from, so pulling them together is a contest of will against will. A stubborn warrior's fragments dig in and resist. A cunning diplomat's try to turn the questioning to their own advantage. No two of the dead come back in quite the same temper.
 
 ### Fragments Run Out
 
-Holding an apparition together uses up the fragments' remaining will. A long questioning consumes them entirely. <span class="text-warm">Once the fragments are spent, that person cannot be reached again.</span>
+Holding an apparition together uses up whatever will the fragments have left, and a long questioning burns through all of it. I once watched a questioning end partway through a word, when the dead woman's last fragment gave out. <span class="text-warm">Once the fragments are spent, that person cannot be reached again.</span>
 
-> "The dead keep their will, and every answer spends it."
+> "Ask the important questions first," necromancers tell their students.
 
 ## Graveyards and Hotspots
 
-Most of the ambient magic in the world belongs to no school. In some places, it takes one on. A place where one school's magic gathers thickly is called a hotspot.
+Most of the ambient magic in the world belongs to no school, though in some places it takes one on. A place where one school's magic gathers thickly is called a hotspot.
 
-Graveyards become unholy hotspots on their own. The mental fragments in the buried bodies leak a trace of their lingering will into the ground around them. That will soaks into the ambient magic, and the magic turns unholy. Battlefields can do the same.
+Graveyards turn into unholy hotspots on their own. The mental fragments in the buried bodies leak a trace of their lingering will into the ground, the will soaks into the ambient magic, and over time the magic turns unholy. Battlefields can go the same way. The air over an old graveyard hotspot has a smell of turned earth and wet stone that stays with a person for some time afterward.
 
-The living leak will too, but only a little. One person's will, even a strong one, is far too faint to matter. In theory, though, a place where many people push their will hard, again and again, over a long time, could slowly build up enough to become an unholy hotspot. This is rare, and no one is quite sure how it could be done on purpose.
+The living leak a little will as well, though one person's will, however strong, is far too faint to matter. In theory a place where many people push their will hard, again and again, over a long time, could slowly build up enough to become an unholy hotspot. It is rare, and no one is quite sure how it could be done on purpose.
 
-When the magic at any hotspot grows thick enough, it can cause magical effects all by itself. At a chaos hotspot, something might simply be erased. At an unholy hotspot, something gets animated, and since the will in a graveyard came from the dead, it is usually the dead that rise. This is why so many graveyards have skeletons walking in them.
+When the magic at any hotspot grows thick enough, it starts causing effects by itself. At a chaos hotspot something might be erased. At an unholy hotspot something gets animated, and since the will in a graveyard came from the dead, it is usually the dead that rise, which accounts for the skeletons walking in so many graveyards.
 
-A thick unholy hotspot also helps a practitioner. The will already in the ground gives the mage something to work with, so they do not have to supply it all themselves.
+A thick unholy hotspot is a help to a practitioner, too, since the will already in the ground gives them something to work with.
 
 > "Where the dead lie thick, the ground does half the work."
 
-## What Unholy Magic Cannot Touch
+## The Limits of Will
 
-Unholy magic works on magic, on objects, and on the dead. It never works on the living substance of a person. <span class="text-warm">It cannot act on a living mind, and it cannot act on a creature's life force.</span>
+Unholy magic works on magic, on objects, and on the dead. <span class="text-warm">It cannot act on a living mind or on a creature's life force.</span>
 
-## Animation Is Not Resurrection
-
-An animated corpse is not the person who died. It is a body carrying out a stamped command, and nothing of the person comes back with it. Even an apparition made from mental fragments is only an echo, and it fades.
-
-True resurrection would mean making a dead person whole again, and no one knows how. <span class="text-warm">It is not possible.</span>
+An animated corpse carries out a stamped command with nothing of the person left in it. Even an apparition made from mental fragments is only an echo, and it fades. <span class="text-warm">True resurrection, making a dead person whole again, is impossible,</span> and every necromancer who has tried has learned so the hard way.
 
 ## Emeralds
 
-Emerald is the gem of unholy magic. An emerald stores unholy magic and nothing else. Charged emeralds power the devices that carry out commands held in scourgestone. See [[Gems]].
+Emerald is the gem of unholy magic. An emerald stores unholy magic and nothing else, and charged emeralds power the devices that carry out commands held in scourgestone. See [[Gems]].
 
 ## Unholy Magic in a Fight
 
-In a fight, unholy mages animate things to fight for them. Most often they raise skeletons or corpses, but any object can be made to attack.
-
-A rarer use draws on mental fragments. A mage can pull fragments together into a phantom or apparition that fights on their behalf for a short time, before it comes apart.
+In a fight, unholy mages animate things to fight for them. Most often they raise skeletons or corpses, but a chair, a statue, or a coat of armor can be made to attack just as well. A rarer use draws on mental fragments, pulled together into a phantom that fights on the mage's behalf for a short while before it comes apart.
 
 ## What Is Argued
 
-Every necromancer knows what the magic does. Few agree on what will is.
+Nearly every argument about unholy magic comes down to one question, what will actually is, and people have been asking it in lecture halls and taverns alike for as long as anyone has raised a corpse.
 
-### The Natural Philosophers
+### Among Necromancers and Scholars
 
-The natural philosophers of the Archivum are divided. One side holds that will is a real stuff, as real as warmth, and that a mage pours it into magic the way heat is poured into iron. The magic keeps it until it is spent. They point to graveyards, where the will of the dead seems to pool in the ground like water. The other side holds that will is no stuff at all, only a command, and that magic simply obeys the firmest voice, the way a hound obeys its master. They point to the fragments, which obey whoever commands them hardest. Neither side can say how much will a place must gather before its dead begin to rise.
+Most necromancers talk about will as a real stuff, something they pour into the magic as heat is poured into iron, and something they can feel draining out of them over a long working. They point to graveyards, where the will of the dead seems to pool in the ground like water. Scholars who have never raised anything themselves lean toward a plainer explanation, that will is only a command and magic obeys whichever voice is firmest, which would explain why fragments yield to whoever pushes hardest. How much will a place must gather before its dead begin to rise is a question nobody on either side can answer.
 
 ### Within the Church of Luminance
 
-The Church gave the school its name, and its faithful still argue over what the name should mean. Most hold that many kinds of magic can serve the good of all beneath the Light. Even so, many are uneasy with this one. Luminance teaches that no one may hold dominion over another, and a necromancer who raises the dead holds dominion over those who can no longer refuse. A smaller, harder faction, the one that took up arms against Dracula, holds that light magic alone is the god's gift, and that every other magic is a temptation. To them, the name is no mere label. A corpse that walks is a lie in the shape of a person. See [[Church of Luminance]].
+The Church gave the school its name, and its faithful still argue over what the name should mean. Most hold that many kinds of magic can serve the good of all beneath the Light, yet many are uneasy with this one. Luminance teaches that no one may hold dominion over another, and a necromancer who raises the dead holds dominion over those who can no longer refuse. A smaller, harder faction, the one that took up arms against Dracula, holds that light magic alone is the god's gift and every other magic a temptation. To them the name was earned, and a corpse that walks is a lie in the shape of a person. See [[Church of Luminance]].
 
 ### Among the Talam
 
-The Aetherian Tenets teach that existence is a series of cycles, and that life and death go hand in hand. To most Talam, necromancy is the plainest example of fighting those cycles. A body that should return to the earth is made to stand and walk again. Some Talam call it the <span class="text-accent">Held Breath</span>, a death that is not allowed to finish. Talafeasga often guard graveyards and crypts for this reason, and they count fighting off a necromancer among their duties. See [[Aetherian Tenets]].
+The Aetherian Tenets teach that existence is a series of cycles, and that life and death go hand in hand. To most Talam, necromancy is the plainest example of fighting those cycles, since a body that should return to the earth is made to stand and walk again. Some Talam call it the <span class="text-accent">Held Breath</span>, a death that is not allowed to finish. Talafeasga often guard graveyards and crypts for this reason and count fighting off a necromancer among their duties. See [[Aetherian Tenets]].
 
 ## Known Uses in History
 
 ### A Steed of Bone
 
-A necromancer with a slow horse led it into her ritual circle, where the ground was thick with unholy magic, and wrote runes around it. She killed the horse there, and willed what lingered in it to rise again as a proper steed. The flesh fell away, and the bones stood up and carried her.
+A necromancer with a slow horse led it into her ritual circle, where the ground was thick with unholy magic, and wrote runes around it. She killed the horse there and willed what lingered in it to rise again as a proper steed. The flesh fell away from bones that stood up and carried her.
 
 ### A Chair That Walks
 
-A healer built a wide chair of bone with jointed legs and animated it with will. It can climb stairs and cross rough ground while it carries a patient who cannot walk. It needs a constant source of power, so its maker designed its joints to fold into an ordinary chair if the animation ever fails.
+A healer built a wide chair of bone with jointed legs and animated it with will. It can climb stairs and cross rough ground while carrying a patient who cannot walk. Because it needs a constant source of power, its maker designed the joints to fold into an ordinary chair if the animation ever fails.
 
 ### Laying a Will to Rest
 
-A mage visited an old grave, repaired the broken headstone, and stirred the ground with unholy magic to reach the dead man's mental fragments. Calling to the fragments did nothing. Only when the mage commanded them with his full will did they come together. The dead man spoke, and then the mage laid him to rest.
+A mage visited an old grave, repaired the broken headstone, and stirred the ground with unholy magic to reach the dead man's mental fragments. Calling to the fragments did nothing, and they came together only when the mage commanded them with his full will. When the dead man had spoken, the mage laid him to rest.
 
 ### Only the Rules They Are Given
 
-A student animated a mannequin to stand guard, and it attacked the staff who came near. The same student animated a suit of clothes to fetch things, and it fetched the same thing over and over. Animated objects follow exactly the commands they are given, and nothing more. A wise necromancer thinks through every command before stamping it.
+A student animated a mannequin to stand guard, and it attacked the staff who came near. The same student animated a suit of clothes to fetch things, and it fetched the same thing over and over until someone stopped it. A wise necromancer thinks through every command before stamping it.
 
 ### The Lady of the Crypt
 
-A being known as the Lady of the Crypt ruled a crypt full of the dead through her own stamped commands. Listelle LaBlanc led a band of willful casters against her. They joined their wills to cancel her commands, and Listelle projected her will across the crypt through charged emeralds. Together they rewrote the intent of a cage built for torture, subdued the Lady, and found the Unholy Obelisk.
+A being known as the Lady of the Crypt ruled a crypt full of the dead through her own stamped commands. Listelle LaBlanc led a band of willful casters against her. Joining their wills, they cancelled her commands while Listelle projected her will across the crypt through charged emeralds. Together they rewrote the intent of a cage built for torture, subdued the Lady, and found the Unholy Obelisk.
 
 ## Rules at a Glance, OOC
 
