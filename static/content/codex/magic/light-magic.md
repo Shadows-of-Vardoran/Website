@@ -50,7 +50,7 @@ Light mages mend far more than pottery. Light magic works on the physical world,
 
 ## Hidden Things
 
-Light restores, and that is all it does, so a thing that is merely out of sight stays where it is. A hidden door stays hidden unless being hidden is somehow a departure from its true state. Invisible ink stays invisible too. Being invisible is what the ink is for.
+Light only restores, and so a thing that is merely out of sight remains hidden. A hidden door stays hidden unless being hidden is somehow a departure from its true state. Invisible ink stays invisible too. Being invisible is what the ink is for.
 
 Writing is a finer case. Old writing that has faded or been blotted out over many years may come back if enough of it remains, while a note that someone wrote and then erased completely is gone for good.
 
@@ -86,7 +86,7 @@ Most patients feel light healing as nothing stranger than relief. Light magic wo
 
 ### Vampires
 
-Vampirism separates a person from humanity and leaves a Vampire living outside their true state. Light magic heals a Vampire's minor injuries, though the Vampire finds it uncomfortable. When a large amount of light acts on a Vampire's whole body, it tries to pull them back toward being Human. Their vampirism resists, which is very painful, and in extreme cases the Vampire turns to ash and must reconstitute.
+Vampirism separates a person from humanity and leaves a Vampire living outside of their true state. Light magic heals a Vampire's minor injuries, though the Vampire finds it uncomfortable. When a large amount of light acts on a Vampire's whole body, it tries to pull them back toward being Human. Their vampirism resists, which is very painful, and in extreme cases the Vampire turns to ash and must reconstitute.
 
 Vampires can practice light magic. They must take care when they turn it on themselves and use it only in very small, focused amounts.
 

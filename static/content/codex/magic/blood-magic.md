@@ -50,7 +50,7 @@ Blood magic works on a Mytt's body as well. Drastic changes cause a Mytt severe 
 
 ## Keeping Someone Alive
 
-Fed life force from outside, a failing body can be kept going past the point where it would otherwise give out, and in that borrowed time a healer can try something else. <span class="text-accent">It is one of the few kinds of healing that only a Vampire can give.</span>
+A body that is fed life force from the outside can be kept going past the point where it would otherwise give out. In that borrowed time, a healer can try something else. <span class="text-accent">It is one of the few kinds of healing that only a Vampire can give.</span>
 
 ## Silver
 

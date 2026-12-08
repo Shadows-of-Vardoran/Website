@@ -1,6 +1,6 @@
 <div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-cyan-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-cyan-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Mytts may practice storm magic or frost magic, but not both.</span></div>
 
-Anyone who has pushed their bare hands into snow knows what it feels like when warmth leaves the body, and frost magic is that feeling put to work. A frost mage draws the warmth out of whatever they reach for, a cup of water or a charging bull, and leaves it cold. <span class="text-warm">The cold is only ever what the missing warmth leaves behind.</span> Ice, rime, and the bite of a winter wind all follow from that, much as they follow the end of autumn.
+Anyone who has buried their bare hands into snow knows what it feels like when warmth leaves the body, and frost magic is that feeling put to work. A frost mage draws the warmth out of whatever they reach for, a cup of water or a charging bull, and leaves it cold. <span class="text-warm">The cold is only ever what the missing warmth leaves behind.</span> Ice, rime, and the bite of a winter wind all follow from that, much as they follow the end of autumn.
 
 ## What Frost Takes
 
@@ -14,7 +14,7 @@ Most frost mages describe the drawing as breathing in on the coldest morning of 
 
 Ask a frost mage what the hardest part of the craft is and most will name the thaw. Warmth drawn out of a place starts creeping back from the air and the stone the moment it is gone, so <span class="text-warm">the cold holds only for as long as the mage keeps pulling at it.</span> An ice wall left behind melts as any ice would, which on a summer afternoon does not take long.
 
-Keeping things works the same way. A frost mage can hold meat back from spoiling, or keep the dead from decay until the funeral, for as long as they stay close and keep drawing, and it is long, dull, tiring work. I once watched a frost mage try to keep a cellar cold through a whole feast day, and by evening she had given up and sent for a cart of snow. Undertakers still send for frost mages when a day or two matters, and they pay well for the patience.
+Keeping things works the same way. A frost mage can keep meat from spoiling or the dead from rotting as long as they stay close and keep drawing. Though it is long, dull, tiring work. I once watched a frost mage try to keep a cellar cold through a whole feast day, and by evening she had given up and sent for a cart of snow. Undertakers still send for frost mages when a day or two matters, and they pay well for the patience.
 
 > "Mind the thaw," frost mages tell their apprentices, usually more than once a day.
 
@@ -39,7 +39,7 @@ Someone caught in a frost mage's working usually feels it first in the fingers a
 
 A frost mage can draw magic out of things as well as warmth. A skilled one can drain a ward, empty a charged gem, starve a spell while it is still being cast, or pull the magic out of another mage.
 
-Draining magic is harder work than draining warmth, and it never goes quite the same way twice. Warmth behaves the same in a stone as in a stew, but every working of magic carries the marks of its school, its purpose, and the hand that made it, so draining a ward feels nothing like draining a curse or a person's [[Meridians|meridians]], and the mage has to feel out each one as they go. Most frost mages leave it alone until warmth comes to them without thought.
+Draining magic is harder work than draining warmth, and it never goes quite the same way twice. Warmth behaves the same in a stone as in a stew, but every working of magic carries the marks of its school, its purpose, and the hand that made it. So draining a ward feels nothing like draining a curse or a person's [[Meridians|meridians]], and the mage must feel out each one as they go. Most frost mages leave it alone until warmth comes to them without thought.
 
 ### Mytts
 

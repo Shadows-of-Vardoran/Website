@@ -4,7 +4,7 @@ Everyone knows the feeling of making up their mind, that small hard setting of t
 
 ## Many Names
 
-The name comes from the Church of Luminance, which calls its own light magic holy and wanted this school set against it. The name stuck. The Church had the authority to name such things when the schools were young, and a craft that keeps company with the dead was easy to call profane. Most practitioners consider their craft about as holy as a hammer and prefer to call it <span class="text-accent">willful magic</span> or, more often, <span class="text-accent">necromancy</span>.
+The name comes from the Church of Luminance, which calls its own light magic holy and wanted this school set against it. The name stuck. The Church had the authority to name such things when the schools were young, and a craft that keeps company with the dead was easy to call profane. Most practitioners consider their craft about as holy as a hammer and prefer to call it <span class="text-accent">willful magic</span> or <span class="text-accent">necromancy</span>.
 
 In tavern stories a necromancer can stop a living heart with a look. The real craft is humbler and stranger. It works on objects, on the bodies and bones of the dead, and on the scraps of mind they leave behind.
 
@@ -38,13 +38,13 @@ Raw magic can be raised as readily as bone. An illusionist who gathers illusion 
 
 When a person dies their mind comes apart, and a few fragments of it stay with the body, like threads left clinging after a clump of wool is torn away. They are echoes of the mind, with no life of their own.
 
-<span class="text-warm">Unholy magic cannot act on a living mind.</span> What it can reach are these echoes, and an unholy mage can force them back together into a brief apparition that speaks, remembers, and answers much as the dead person would have. Those who have done it say a gathered fragment feels cold and stubborn in the grip of their will, like a wet rope pulling the other way.
+<span class="text-warm">Unholy magic cannot act on a living mind.</span> It can reach these echoes, and an unholy mage can force them back together into a brief apparition that may speak, remember, and answer as much as the dead person would have. Those who have done it say a gathered fragment feels cold and stubborn in the grip of their will, like a wet rope pulling the other way.
 
 However lifelike it seems, the apparition fades and leaves the person as dead as before. <span class="text-warm">True resurrection is impossible. Nothing can make a dead person whole again.</span>
 
 ### Fragments Fight Back
 
-The dead keep the willpower they had in life, and pulling their fragments together is a contest of will against will, the mage's jaw set against theirs. A stubborn warrior digs in and resists. A cunning diplomat tries to turn the questioning to their own advantage. A few come together so easily that it unsettles the mage more than a fight would.
+The dead keep the willpower they had in life, and thus pulling their fragments together is a battle of will against will, the mage against the dead. A stubborn warrior digs in and resists. A cunning diplomat tries to turn the questioning to their own advantage. A few come together so easily that it unsettles the mage more than a fight would.
 
 ### Fragments Run Out
 
@@ -54,7 +54,7 @@ Holding an apparition together uses up whatever will the fragments have left, an
 
 ## Graveyards and Hotspots
 
-Gravediggers learn to recognize certain old graveyards. The ground there feels heavy underfoot, and a smell of turned earth and wet stone clings to the clothes for hours afterward. For years the dead in such places have leaked what is left of their will into the ground, where it soaks in like rain until the ambient magic there takes on the color of the school. Necromancers call such a place an unholy hotspot, and old battlefields go the same way.
+Gravediggers learn to recognize certain old graveyards. The ground there feels heavy underfoot, and a smell of turned earth and wet stone clings to the clothes for hours afterward. For years the dead in such places have leaked what is left of their will into the environment where it has soaked in like oil until the ambient magic becomes saturated in it. Necromancers call such a place an unholy hotspot, and old battlefields go the same way.
 
 When a hotspot grows thick enough, the magic in it starts to act by itself. At a chaos hotspot something might be erased. At an unholy hotspot something gets animated, and in a graveyard the nearest things to hand are the dead. Most graveyards with skeletons walking in them got their skeletons this way.
 
