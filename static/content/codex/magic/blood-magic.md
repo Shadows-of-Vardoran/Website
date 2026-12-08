@@ -90,7 +90,7 @@ Vampires have regrown lost flesh with blood magic for as long as there have been
 
 ### Holding a Wound
 
-A blood mage can hold a patient's blood in place across a deep wound, forcing it back each time the patient moves, while another healer stitches. Few surgeons in Vardoran will take on a deep wound without one, even though the work wears the blood mage out quickly.
+A blood mage can hold a patient's blood in place across a deep wound, forcing it back each time the patient moves, while another healer stitches. Surgeons manage deep wounds well enough on their own, but a blood mage at the table makes the work steadier and the patient safer, for as long as the mage can keep it up, which is rarely long.
 
 ### The Hematic Enchanter Filter
 
