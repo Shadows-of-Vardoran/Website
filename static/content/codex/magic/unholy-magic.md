@@ -18,7 +18,9 @@ They say it feels like pressing a seal into cooling wax, a steady push behind th
 
 Any object can be animated, though every necromancer will tell you that bone comes easiest. Bone once held a life and takes a will readily, and the skeleton has been the necromancer's servant for as long as there have been necromancers. A raised skeleton clicks dryly at every joint. Between commands it stands stiller than any living thing can manage.
 
-<span class="text-warm">An animated thing has no life, thought, or feeling of its own.</span> It follows its command with exactly as much freedom as the mage built into it, and the will it carries is the mage's own. Living creatures are another matter entirely. <span class="text-warm">Unholy magic cannot act on a creature's life force.</span> Nothing that still lives can be stamped.
+<span class="text-warm">An animated thing has no life, thought, or feeling of its own.</span> It follows its command with exactly as much freedom as the mage built into it, and the will it carries is the mage's own. Living creatures are another matter entirely. <span class="text-warm">Unholy magic cannot act on a creature's life force.</span> Nothing that still lives can be stamped, and that includes Vampires, whose bodies run on life force like anyone else's.
+
+A command already stamped onto something can be fought over. Another unholy mage can try to break it or take the thing over, and it comes down to will against will, the newcomer against the mage who stamped it.
 
 An elementalist can shove stone around by force. An unholy mage gives stone or bone a purpose to follow instead.
 
@@ -36,7 +38,7 @@ Raw magic can be animated as readily as bone. An illusionist who gathers illusio
 
 ## Mental Fragments
 
-When a person dies their mind comes apart, and a few fragments of it stay with the body, like threads left clinging after a clump of wool is torn away. They are lifeless echoes of the mind.
+When a person dies their mind comes apart, and a few fragments of it stay with the body, like threads left clinging after a clump of wool is torn away. They are lifeless echoes of the mind. Animals leave them too, though an animal's are simpler, and fragments stay with a body however old it is, until someone spends them.
 
 <span class="text-warm">Unholy magic cannot act on a living mind.</span> It can reach these echoes, and an unholy mage can force them back together into a brief apparition that may speak, remember, and answer as much as the dead person would have. Those who have done it say a gathered fragment feels cold and stubborn in the grip of their will, like a wet rope pulling the other way.
 
@@ -44,7 +46,7 @@ However lifelike it seems, the apparition fades and leaves the person as dead as
 
 ### Fragments Fight Back
 
-The dead keep the willpower they had in life, and thus pulling their fragments together is a battle of will against will, the mage against the dead. A stubborn warrior digs in and resists. A cunning diplomat tries to turn the questioning to their own advantage. A few come together so easily that it unsettles the mage more than a fight would.
+The dead keep the willpower they had in life, and thus pulling their fragments together is a battle of will against will, the mage against the dead. A stubborn warrior digs in and resists. A cunning diplomat tries to turn the questioning to their own advantage, and an apparition can lie, dodge, or refuse to answer just as the person could have in life. A few come together so easily that it unsettles the mage more than a fight would.
 
 ### Fragments Run Out
 
@@ -127,7 +129,7 @@ Open a ticket when you want to do any of these.
 ### Hard Limits
 
 - Unholy magic cannot act on a living mind.
-- Unholy magic cannot act on a creature's life force.
+- Unholy magic cannot act on a creature's life force. Vampires count as living and cannot be stamped.
 - Unholy magic cannot bring the dead back to life. Animation is not resurrection.
 - An animated thing is never alive or aware. It follows only the commands it was given.
 - Mental fragments are used up. Once they are spent, that person cannot be reached again.

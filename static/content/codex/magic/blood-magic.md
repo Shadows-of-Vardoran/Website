@@ -20,7 +20,7 @@ Both sides feel the exchange. Drawn life force arrives in the Vampire as a secon
 
 Every working of blood magic needs three things.
 
-1. <span class="text-warm">A living source.</span> The life force must come from a living creature, a person or an animal, and from nothing else. The source need only be alive, willing or not.
+1. <span class="text-warm">A living source.</span> The life force must come from a living creature, a person or an animal, and from nothing else. Another Vampire will do as well as anyone. The source need only be alive, willing or not.
 2. <span class="text-warm">A Vampire to channel it.</span> Only Vampires can channel blood magic through their own bodies. Anyone else who tries it, Human, Talam, or Werewolf, finds the life force tearing through a body that cannot hold it.
 3. <span class="text-warm">A physical connection.</span> The source, the mage, and the target must be joined by something physical, and that link is almost always blood.
 
@@ -110,7 +110,7 @@ Vampire healers have kept dying patients alive by feeding them a steady flow of 
 
 ### Respect Other Players
 
-Get consent before you use blood magic on another player's character, as with any magic. This includes draining them, healing them, and reshaping their body. Drastic changes to a Mytt's body cause severe pain and can kill them, after which they reconstitute.
+Get consent before you use blood magic on another player's character, as with any magic. This includes draining them, up to and including draining them to death, healing them, and reshaping their body. Animals and unnamed NPCs can be drained freely. Drastic changes to a Mytt's body cause severe pain and can kill them, after which they reconstitute.
 
 ### When to Open a Ticket
 

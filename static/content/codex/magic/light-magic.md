@@ -62,7 +62,7 @@ Those who have been healed by light say it feels less like being mended than lik
 
 ### Lost Parts
 
-Light magic can regrow a small piece of a finger that has been cut off. It probably cannot manage a whole finger, let alone a hand or an arm.
+Light magic can regrow a small missing piece of a finger, such as a fingertip. A finger that is gone altogether stays gone, and so does a hand or an arm. A finger that was cut off and recovered is different. Held in place and lined up correctly, it can be joined back on, because most of the hand's true state is still there.
 
 ### Dead Tissue
 
@@ -74,7 +74,7 @@ Light magic heals disease and clears venom sap corruption. Poison is more compli
 
 ### The Brain and the Mind
 
-The brain is the means by which the mind controls the body. Light magic can heal an injured brain and restore what the brain physically does, but any harm to the mind itself stays. The mind lies beyond the reach of light.
+The brain is the means by which the mind controls the body. Light magic can heal an injured brain and restore what the brain physically does, but any harm to the mind itself stays. A blow to the head that cost someone their memories leaves them lost, however well the brain is healed. The mind lies beyond the reach of light.
 
 ### Death
 
@@ -191,7 +191,7 @@ Open a ticket when you want to do any of these.
 - Light magic cannot restore a thing destroyed past what it was, such as a tablet ground to dust.
 - Light magic cannot make an old person young.
 - Light magic cannot turn a crafted thing back into its raw materials. Quartz glass is the only exception.
-- Light magic cannot regrow a whole hand or arm, except for a Mytt.
+- Light magic can regrow only a small missing piece, such as a fingertip. It can rejoin a severed finger that was recovered, but cannot regrow a finger, hand, or arm that is gone, except for a Mytt's hand.
 - Light magic cannot remove a poison from the body.
 - Light magic cannot restore dead tissue or undo death.
 - Light magic cannot read, change, or restore a mind, a memory, or an idea.

@@ -12,6 +12,8 @@ Most frost mages describe the drawing as breathing in on the coldest morning of 
 
 ## The Thaw
 
+Drawn warmth does not vanish. It spreads away into the surroundings the way warmth always does, and a frost mage can funnel it away from one spot. Several frost mages working together can even steer the flow, pushing warmth out of a room in one direction, though once it has left it spreads out and evens itself with the air like any other warmth.
+
 Ask a frost mage what the hardest part of the craft is and most will name the thaw. Warmth drawn out of a place starts creeping back from the air and the stone the moment it is gone, so <span class="text-warm">the cold holds only for as long as the mage keeps pulling at it.</span> An ice wall left behind melts as any ice would, which on a summer afternoon does not take long.
 
 Keeping things works the same way. A frost mage can keep meat from spoiling or the dead from rotting as long as they stay close and keep drawing. Though it is long, dull, tiring work. I once watched a frost mage try to keep a cellar cold through a whole feast day, and by evening she had given up and sent for a cart of snow. Undertakers still send for frost mages when a day or two matters, and they pay well for the patience.
@@ -55,7 +57,7 @@ Ritualists who attempt something dangerous often keep a frost mage at the edge o
 
 Sapphire is the gem of frost. A frost mage prepares one by emptying it, and what the stone holds afterward is a <span class="text-accent">vacuum</span>, a pocket of nothing that the world cannot reach into and fill. Drawing on a prepared sapphire lets a mage go colder and reach further than they could alone, and hold a working for longer.
 
-Anything else emptied of warmth starts filling again at once, but a prepared sapphire keeps its vacuum for so long that most people believe it lasts forever. A mage can prepare one in their youth and still draw on it in old age. See [[Gems]].
+Anything else emptied of warmth starts filling again at once, but a prepared sapphire never leaks, and an unused one keeps its vacuum for so long that most people believe it lasts forever. A mage can prepare one in their youth and still draw on it in old age. Drawing on it does fill it a little each time, and a well-used sapphire must eventually be emptied again. See [[Gems]].
 
 ## Builders Who Know How Things Break
 
