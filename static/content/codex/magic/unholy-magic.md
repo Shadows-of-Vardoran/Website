@@ -20,7 +20,7 @@ Any object can be animated, though every necromancer will tell you that bone com
 
 <span class="text-warm">An animated thing has no life, thought, or feeling of its own.</span> It follows its command with exactly as much freedom as the mage built into it, and the will it carries is the mage's own. Living creatures are another matter entirely. <span class="text-warm">Unholy magic cannot act on a creature's life force.</span> Nothing that still lives can be stamped.
 
-Where an elementalist moves stone by force, an unholy mage gives stone or bone a purpose of its own to follow.
+An elementalist can shove stone around by force. An unholy mage gives stone or bone a purpose to follow instead.
 
 > "It does what you told it, never what you meant," apprentices learn, usually from a broom.
 
@@ -28,11 +28,11 @@ Where an elementalist moves stone by force, an unholy mage gives stone or bone a
 
 Artificers learned long ago to build devices from three parts. <span class="text-accent">Scourgestone holds the command, unholy magic carries it out, and a charged emerald gives it power.</span> A device built this way works through a whole series of commands step by step, with no mage guiding it from moment to moment.
 
-Emerald is the gem of unholy magic and will hold no other kind. Scourgestone is just as particular about what it carries. Jewelers set most magical jewelry in it because a scourgestone setting works as a mold that another working can be poured into, and a result comes far more easily that way than in the open. See [[Gems]].
+Emerald is the gem of unholy magic and will hold no other kind. Scourgestone is just as particular about what it carries. Jewelers still set most magical jewelry in it. The unholy magic running through a scourgestone setting shapes whatever other working is poured into the piece, much like a mold shapes wax, and the result comes far more easily than when a working is shaped freehand. See [[Gems]].
 
 ## Shaping Other Magic
 
-Raw magic can be raised as readily as bone. An illusionist who gathers illusion magic with an empty mind can hand it over unshaped to a necromancer, who stamps it into whatever form the two of them have agreed on. The workings of other schools take direction and form from unholy magic in much the same way.
+Raw magic can be animated as readily as bone. An illusionist who gathers illusion magic with an empty mind can hand it over unshaped to a necromancer, who stamps it into whatever form the two of them have agreed on. The workings of other schools take direction and form from unholy magic in much the same way.
 
 ## Mental Fragments
 
@@ -82,13 +82,13 @@ Luminance teaches that no one may hold dominion over another, and the Church's f
 
 ### Among the Talam
 
-The Aetherian Tenets teach that existence is a series of cycles and that life and death go hand in hand. To most Talam, necromancy is the plainest example of fighting those cycles, because it makes a body that should go back to the earth stand and walk again. Some Talam call it the <span class="text-accent">Held Breath</span>, a death that is not allowed to finish. Talafeasga often guard graveyards and crypts and count fighting off a necromancer among their duties. See [[Aetherian Tenets]].
+The Aetherian Tenets teach that existence is a series of cycles and that life and death go hand in hand. To most Talam, necromancy is the plainest example of fighting those cycles, because it makes a body that should go back to the earth stand and walk again. Some Talam call it the <span class="text-accent">Held Breath</span>, a death that is not allowed to finish. The Talafeasga, the Talam of the Moon, have little love for the undead. They often guard graveyards and crypts and count fighting off a necromancer among their duties. See [[Aetherian Tenets]] and [[Talam]].
 
 ## Known Uses in History
 
 ### A Steed of Bone
 
-A necromancer with a slow horse led it into her ritual circle, where the ground was thick with unholy magic, and wrote runes around it. She killed the horse there and willed what lingered in it to rise again as a proper steed. The flesh fell away from bones that stood up and carried her.
+A necromancer with a slow horse led it into her ritual circle, where the ground was thick with unholy magic, and wrote runes around it. She killed the horse there and willed its body to rise again as a far better steed than it had been alive. The flesh fell away from bones that stood up and carried her.
 
 ### A Chair That Walks
 
@@ -120,7 +120,7 @@ Open a ticket when you want to do any of these.
 
 - Push past what this page describes, or try an edge case that the page does not cover.
 - Run an experiment and get guidance on how it turns out.
-- Do something with a big impact, such as raising a large host of the dead at once or turning a place into an unholy hotspot on purpose.
+- Do something with a big impact, such as raising a large host of the dead at once or trying to turn a place into an unholy hotspot on purpose.
 - Make something permanent, or run a ritual with lasting results.
 - Touch anything in the restricted categories on the [RP Limitations](/codex?page=systems/rp-limitations) page.
 
