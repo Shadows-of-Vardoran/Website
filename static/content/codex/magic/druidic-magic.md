@@ -1,26 +1,24 @@
 <div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-green-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-green-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Druidic magic cannot be practiced together with light, shadow, illusion, or chaos magic. Mytts cannot practice druidic magic.</span></div>
 
-Anyone who has pressed a bean into damp soil and come back a week later to find it split open and reaching for the light has watched the thing druids work with. A druid coaxes living things a little further along the paths they were already on, toward growth or toward decay, and does it while you watch. Where an elementalist moves the things that were never alive, a druid works on the things that are.
+Anyone who has pressed a bean into damp soil and come back a week later to find it split open and reaching for the light has seen what druids work with, a living thing reaching along its own path. A druid coaxes living things a little further along the paths they were already on, toward growth or toward decay. It is the living half of the natural world that druids work on, the half an elementalist cannot touch.
 
 ## Older Than the Magic
 
-People were tending groves, reading the weather in the behavior of animals, and holding rites for a good harvest for generations before any of it worked. Herbalists swore by their charms and grove keepers by their songs, and the plants grew no faster for either. When magic came into the world it gave those old habits teeth. Seeds began to split at a touch, and the families who had always lived closest to the land understood the new magic better than any newcomer.
-
-Druids work with untyped magic, the kind that belongs to no school, and some of them call it natural magic. Elementalists draw on the same well. Because that magic belongs to no school, there is no druidic gem to store it in.
+People were tending groves, reading the weather in the behavior of animals, and holding rites for a good harvest for generations before any of it worked. Herbalists swore by their charms and grove keepers by their songs, and the plants grew no faster for either. When magic came into the world it gave those old habits teeth. Seeds began to split at a touch. The families who had always lived closest to the land found they understood the new magic better than any newcomer.
 
 ## Growth and Decay
 
-Ask a druid to show you their craft and they will usually reach for a seed. Under their hand it splits, a pale shoot pushes up and unfurls, and leaves open while you watch. <span class="text-accent">A druid can make growth visible in moments.</span> A sapling takes minutes, a full tree days or a ritual.
+Ask a druid to show you their craft and they will usually reach for a seed. Under their hand it splits, a pale shoot pushes up and unfurls, and its first leaves open in front of you. <span class="text-accent">A druid can make growth visible in moments.</span> A sapling takes minutes. A full tree takes days, or a ritual to hurry it.
 
 The same hand can hurry decay along or hold it back. A druid can make fallen leaves crumble to soil in an afternoon, keep cut flowers fresh for a week, or bring rot into living flesh. They can draw out the thorns a bramble already has or the poison already in a nightshade's leaves, though they cannot give a plant a thorn or a poison it never had.
 
-<span class="text-warm">Druidic magic needs something living to work with.</span> A plant, a root, or a seed is enough. On bare stone or in a castle hall where nothing grows there is nothing to work with, and that is why most druids carry a pouch of seeds.
+<span class="text-warm">Druidic magic needs something living to work with.</span> A plant, a root, or a seed is enough. A druid on bare stone, or in a castle hall where nothing grows, has nothing to work with, and that is why most druids carry a pouch of seeds.
 
 > "Help it go where it was going," druids tell their students.
 
 ## Moving Plants
 
-A skilled druid can make a tree or a plant move like a living thing and steer it. They do it by growing one side of a branch and withering the other, over and over, so quickly and so finely that the branch seems to reach on its own. A vine can be made to pull, a root to lift and grip, and a sapling to sway out of the way of a path. It is all growth and decay underneath, and the moment the druid lets go the plant is only a plant again.
+A skilled druid can make a tree or a plant move like an animal and steer it. They do it by growing one side of a branch and withering the other, over and over, quickly and finely enough that the branch seems to reach on its own. A vine can be made to pull, a root to lift and grip, and a sapling to sway out of the way of a path. When the druid lets go the plant stops where it is, usually a little scarred along the side that withered.
 
 ## Healing
 
@@ -30,27 +28,29 @@ A skilled druid can make a tree or a plant move like a living thing and steer it
 
 ## Sensing the Living
 
-A druid can stretch their senses into the living things around them and feel how they are doing. A thirsty field, a sick tree, and a frightened horse all feel different, and a druid reads them as easily as a farmer reads the sky. They read weather the same way, from the way birds fly low and flowers close before rain.
+A druid can stretch their senses into the living things around them and feel how they are doing. A thirsty field, a sick tree, and a frightened horse all feel different, and a druid reads them as easily as a farmer reads the sky. Through the living things around them they also feel weather coming long before anyone else, in the unease of the birds and the closing of the flowers.
 
-Druids cannot talk to animals, which do not think in words. What a druid feels are the signs an animal gives off, its fear and pain and hunger. A druid knows how to answer them with their own body and voice, calming a frightened horse or warning off a dog before it bites. People give off the same signs. A druid can feel a person's fear or anger the way they feel a horse's, though they can never hear a person's thoughts.
+Druids cannot talk to animals, which do not think in words. What a druid feels are the signs an animal gives off, its fear and pain and hunger. The magic tells them what the animal needs, and the rest is the druid's own skill with body and voice, calming a frightened horse or warning off a dog before it bites. People give off the same signs. A druid can feel a person's fear or anger the way they feel a horse's, though they can never hear a person's thoughts.
 
 ## Shapeshifting
 
-<span class="text-accent">A druid can take the shape of a natural animal.</span> The change is real and physical, and the druid's body truly becomes the animal's, held there by a great deal of magic. Magical beasts and people are beyond it. Druids describe the change as gentle, like settling into warm water. A Werewolf's change, by comparison, is closer to a mutation and far more brutal.
+<span class="text-accent">A druid can take the shape of a natural animal.</span> The change is real and physical. The druid's body truly becomes an animal's body, held in that shape by a great deal of magic. Magical beasts and people are beyond it. Druids describe the change as gentle, like settling into warm water. A Werewolf's change, by comparison, is closer to a mutation and far more brutal.
 
 ## In a Fight
 
-A druid can turn any patch of green into a trap. Roots burst up to trip and hold, then slowly crush whatever they hold. Brambles thicken into a wall and thorns lengthen. A druid can take the shape of a bear or a wolf, rot an enemy's wound from the inside, or keep their allies on their feet with healing. Experienced druids pick their ground with care, or scatter a handful of seeds before the fighting starts.
+A druid can turn any patch of green into a trap. Roots burst up to trip and grip, then slowly crush whatever they catch. Brambles thicken into a wall and thorns lengthen. A druid can take the shape of a bear or a wolf, rot an enemy's wound from the inside, or keep their allies on their feet with healing. Experienced druids pick their ground with care, or scatter a handful of seeds before the fighting starts.
 
 ## Druids and the Other Schools
 
-How a person uses magic wears paths into their [[Meridians|meridians]], much as years of work wear grooves into a craftsman's hands. Druidic magic wears paths that sit easily beside elemental, blood, unholy, storm, and frost magic, and a druid can learn any of those that their race is able to learn. <span class="text-warm">Light, shadow, illusion, and chaos wear paths of a different kind,</span> and no one can hold both kinds at once. A druid who wants one of those four must put druidic magic down for several months while their meridians slowly change.
+How a person uses magic wears paths into their [[Meridians|meridians]], much as years of work wear grooves into a craftsman's hands. Druidic magic wears paths that sit easily beside elemental, blood, unholy, storm, and frost magic, and a druid can learn any of those that their race is able to learn. Elementalists also draw on the same untyped magic as druids, the kind that belongs to no particular school, which is why there is no druidic gem. <span class="text-warm">Light, shadow, illusion, and chaos wear paths of a different kind,</span> and no one can hold both kinds at once. A druid who wants one of those four must put druidic magic down for several months while their meridians slowly change.
 
-Druids can still work alongside mages of those schools. A druid and a shadow mage working together have shaped growing things in strange new ways that neither could manage alone. Blood magic cannot take hold of the life force of plants, though in theory a druid and a blood mage working together over many generations might breed a plant that blood magic could reach.
+### Working With Other Mages
+
+A druid can still work beside mages of any school. One druid and a shadow mage together grew a thorned cage of roots threaded with shadow, every barb turned outward, which neither of them could have grown alone. Blood magic cannot take hold of the life force of plants, though in theory a druid and a blood mage might one day breed a plant that blood magic could reach.
 
 ## Who Practices It
 
-Most druids are Talam, though plenty of Humans and Werewolves take to it. A few Vampires practice it, though they are rare, and some druids suspect a body that has stepped outside the ordinary cycle of growth finds the craft harder to learn. Mytts cannot practice druidic magic at all.
+Most druids are Talam, though plenty of Humans and Werewolves take to it. A few Vampires practice it, though they are rare, and some druids suspect a body that has stepped outside the ordinary cycle of growth finds the craft harder to learn.
 
 ## What Is Argued
 
@@ -58,19 +58,19 @@ Druids talk about what a plant wants as if it were obvious, and people outside t
 
 ### Among the Talam
 
-Most druids are Talam, and to them the Aetherian Tenets and the craft fit together like a hand in a glove. People and nature are one, the Tenets teach, and people may take from the land so long as they help restore what they took. Talam druids see their magic as the cycle's own tool for that restoring, and they are wary of any druid who only ever hurries growth and never lets anything rot. See [[Aetherian Tenets]].
+To the Talam, the Aetherian Tenets and the craft belong together. People and nature are one, the Tenets teach, and people may take from the land so long as they help restore what they took. Talam druids see their magic as the cycle's own way of giving back what people take, and they are wary of any druid who only ever hurries growth and never lets anything rot. See [[Aetherian Tenets]].
 
 > "What falls feeds what grows," as the Talam say.
 
 ### Against the Grain
 
-A few druids, mostly outside the Talam, doubt that a plant wants anything at all. They say a growing thing has a shape it is already moving toward, the way water has a downhill, and that "wanting" is only a druid's word for feeling that slope. Most druids find this cold and a little beside the point, since either way the plant only grows the way it was already growing.
+A few druids, mostly outside the Talam, doubt that a plant wants anything at all. They say a growing thing has a shape it is already moving toward, the way water has a downhill, and that "wanting" is only a druid's word for feeling that slope. Most druids find this cold. The argument matters more than it seems, though, because a druid who believes the plant wants something tends to listen to it, and one who does not tends to push.
 
 ## Known Uses in History
 
 ### Calming a Manticore
 
-A badly wounded manticore on the Dreaded Peak was too dangerous for anyone to approach. A druid reached out with their senses, felt the beast's pain and fear, and moved so slowly and so carefully that it let them climb onto it and pack its wounds while it lay still.
+A badly wounded manticore on the Dreaded Peak was too dangerous for anyone to approach. A druid reached out with their senses, felt the beast's pain and fear, and moved slowly and carefully enough that it let them climb up onto its back and pack the wounds there while it lay still.
 
 ### Walking With Deer
 
@@ -82,7 +82,7 @@ A student who tried to force a plant into a shape it would never take got nothin
 
 ### Replanting Farbane
 
-Once the Farbane fires were out, Wolf led the druids in replanting what had burned. Within a season the ground that had burned was green again under their hands.
+Once the Farbane fires were out, Wolf led the druids in replanting the scorched forest floor. Within a season it was green again under their hands.
 
 ### Poisoned Ground
 
@@ -90,7 +90,7 @@ A druid once tried to coax crops from a field poisoned by a mine's waste, and th
 
 ## Rules at a Glance, OOC
 
-<span class="text-warm">If this page says druidic magic can do it, you can RP it.</span> You do not need a ticket. Everything described above, from growing a sprout in your palm to taking the shape of a deer, is yours to use. Play it with confidence.
+<span class="text-warm">If this page says druidic magic can do it, you can RP it.</span> You do not need a ticket. Everything described above, from growing a sprout in your palm to taking the shape of a deer, is yours to use. Growing a single tree or healing a wound is ordinary druid work. Growing a forest, or changing a place or a creature for good, needs a ticket. Play it with confidence.
 
 ### Respect Other Players
 
@@ -122,6 +122,7 @@ Open a ticket when you want to do any of these.
 ### With Other Schools
 
 - <span class="text-accent">Elemental</span> magic runs on the same untyped magic, and you can practice both. See [[Elemental Magic]].
+- <span class="text-accent">Blood, unholy, storm, and frost</span> magic can also be practiced alongside druidic magic, if your race can learn them.
 
 ## Practicing Druidic Magic
 
