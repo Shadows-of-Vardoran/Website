@@ -1,28 +1,28 @@
 <div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-orange-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-orange-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Elemental magic cannot be practiced together with light, shadow, illusion, or chaos magic. Mytts cannot practice elemental magic.</span></div>
 
-Anyone who has knelt to blow on a few embers and watched the flame catch knows the first trick of elemental magic. An elementalist takes hold of fire, water, earth, wind, and lightning that are already there and makes them grow, move, and change shape. They come to it through a way of seeing the world more than through study. They think in flame and current and stone, and that way of thinking is what gives the magic its shape.
+Anyone who has knelt to blow on a few embers and watched the flame catch knows the first trick of elemental magic. An elementalist takes hold of fire, water, earth, wind, and lightning that are already there and makes them grow, move, and change shape. It can be learned, and it comes easiest to people who already notice the world in those terms, which way the wind is blowing, how dry the kindling is, and where the water runs after rain.
 
 ## Old Traditions Woken Up
 
 Elemental practice is older than the magic that makes it work. For generations people kept rituals and symbols for calling on the elements, though nothing ever answered. Then magic came into the world and the old traditions woke up, so that a candle flame would lean toward the hand that called it and rain would come when asked. Families who had kept those traditions for centuries found themselves far ahead of anyone starting fresh.
 
-## Magic With No School
+## The Magic Underneath
 
-Most schools run on magic of their own kind, and most have a gem that stores it, like the sapphire of frost or the ruby of blood. Elemental magic runs on untyped magic, the kind that belongs to no school at all, and so does druidic magic. <span class="text-accent">Because elemental magic has no type of its own, it has no gem.</span>
+Most schools run on magic of their own kind, and most have a gem that stores it, like the sapphire of frost or the ruby of blood. Elemental and druidic magic both run on untyped magic instead, the kind that belongs to no school at all. So there is no elemental gem for an elementalist to store their magic in.
 
 ## The Elements
 
-Elementalists describe each element as a different weight in the hand. Water sloshes and runs, fire pulls upward like something trying to get away, and stone sits heavy and unwilling.
+Elementalists describe each element as a different weight in the hand. Water sloshes and runs, fire pulls upward like something trying to get away, and stone sits heavy and unwilling. An elementalist can work all five.
 
-- <span class="text-accent">Fire.</span> An elementalist can make a flame grow, shape it, send it where they want, or put it out.
-- <span class="text-accent">Water.</span> Anything from the damp in the air to a whole stream.
-- <span class="text-accent">Earth.</span> Soil, sand, stone, and metal, raw or smelted. Metal counts as earth.
-- <span class="text-accent">Wind.</span> Anything from a light breeze to a strong gust.
-- <span class="text-accent">Lightning.</span> Ordinary lightning that is already there, from a storm overhead to a spark of static.
+- <span class="text-accent">Fire.</span> Make a flame grow, shape it, send it anywhere, or put it out.
+- <span class="text-accent">Water.</span> Move anything from the damp in the air to a whole stream.
+- <span class="text-accent">Earth.</span> Move soil, sand, and stone, and metal too, which counts as earth whether raw or smelted.
+- <span class="text-accent">Wind.</span> Raise anything from a light breeze to a strong gust.
+- <span class="text-accent">Lightning.</span> Direct lightning that is already there, from a storm overhead to a spark of static.
 
-Wood and plants fall outside all five. Living plants belong to druidic magic, and dead wood is no element at all, though fire will happily burn it.
+Wood and plants fall outside all five. Living plants belong to druidic magic, and dead wood is no element at all, though fire will happily burn it. Any stone an elementalist raises stays plain stone, because the magic moves things and never brings them to life.
 
-People standing near an elementalist at work can usually tell which element is in play. Hair lifts and crackles around a lightning worker. Loose dust skitters across the floor toward someone working earth. Around a wind worker the air smells of rain.
+People standing near an elementalist at work can usually tell which element is in play. Candle flames stretch tall around a fire worker. Drops bead on every cold surface near someone working water, and loose dust skitters across the floor toward an earth worker. Around a lightning worker hair lifts and crackles, while the air near a wind worker smells of rain.
 
 ### Combining Elements
 
@@ -30,15 +30,15 @@ The elements can be worked together the way nature mixes them. Working water int
 
 ## Nothing From Nothing
 
-<span class="text-warm">Elemental magic cannot create an element out of nothing.</span> Fire needs fuel. Water needs a source. Earth must be present. An elementalist in a desert can coax a few drops out of the dry air over a long while, never enough to drink or to fight with, and one standing under a clear sky has no lightning to work with at all.
+<span class="text-warm">Elemental magic cannot create an element out of nothing.</span> Fire needs fuel and water needs a source, earth must already be underfoot, and wind and lightning must already be stirring. An elementalist in a desert can coax a few drops out of the dry air over a long while, never enough to drink or to fight with. Under a clear sky there is no lightning to work with at all.
 
-So elementalists start things off by ordinary means and let the magic build on it. Most fire elementalists carry something to strike a flame, and one built a lighter from a pistol hammer and a little fish oil. A lightning worker might rub up a spark of static and then feed it until it snaps.
+So elementalists make a small start by ordinary means and let the magic build on that. Most fire elementalists carry something to strike a flame, and one built a lighter from a pistol hammer and a little fish oil. A lightning worker might rub up a spark of static and then feed it until it snaps.
 
 > "Carry your own fire," elementalists tell their apprentices.
 
 ## Some Elements Are Harder Than Others
 
-How hard an element is to shape depends on how firmly it holds its own form. Water flows and is the easiest of all. Lightning is fierce but just as willing to change its shape. Sand is countless loose grains and moves easily, while solid stone is harder, though an elementalist can break it into smaller pieces to handle it better.
+How hard an element is to shape depends on how firmly it holds its own form. Water flows and is the easiest of all. Lightning is fierce but just as willing to change its shape. Sand is countless loose grains and moves easily. Solid stone is harder, though an elementalist can break it into smaller pieces first.
 
 Metal is the hardest. Raw ore in the ground is very hard to shape and smelted metal is harder still. An elementalist can move a piece of metal around readily enough, but changing its shape is a lot like bending it by hand. It is straining and slow, but it can be done.
 
@@ -52,21 +52,21 @@ An elementalist makes ice by slowing water and pressing it together, and steam b
 
 ## Reach
 
-<span class="text-warm">Most elementalists can work about as far as a good bowshot.</span> A very experienced elementalist running a dedicated ritual can influence the weather over a great distance, and so can several elementalists working together.
+<span class="text-warm">Most elementalists can work about as far as a good bowshot.</span> Only a dedicated ritual reaches further. With one, a very experienced elementalist or a group working together can move the weather over a great distance.
 
 ## Elemental Magic in a Fight
 
-Elementalists who expect a fight bring their own elements along, a lamp or a waterskin or a pouch of sand, and otherwise make do with whatever is at hand. Fire, lightning, wind, and ice are the usual weapons. A torch flares into a wall of flame, a gust knocks a man off his feet, and the puddles on a street freeze into spikes. Water is nearly always turned to ice before it is thrown, because a spear of ice hurts and a splash of water mostly annoys.
+Elementalists who expect a fight bring their own elements along, a lamp or a waterskin or a pouch of sand, and otherwise make do with whatever is at hand. Fire, lightning, wind, and ice are the usual weapons, and stone is too slow to lift for most of a fight. A torch flares into a wall of flame, a gust knocks a man off his feet, and the puddles on a street freeze into spikes. Water is nearly always turned to ice before it is thrown, because a spear of ice hurts and a splash of water mostly annoys.
 
 ## Schools That Sit Together
 
-Using magic in a certain way leaves a pattern in a person's [[Meridians|meridians]], the paths that magic follows through the body, much like exercise shapes a set of muscles. The patterns elemental magic builds sit comfortably alongside blood, unholy, storm, and frost magic, so an elementalist can learn any of those their race allows. <span class="text-warm">Light, shadow, illusion, and chaos need very different patterns, and nobody's meridians can hold both kinds at once.</span>
+Using magic in a certain way leaves a pattern in a person's [[Meridians|meridians]], the paths that magic follows through the body, much like exercise shapes a set of muscles. The patterns elemental magic builds sit comfortably alongside blood, unholy, storm, and frost magic, so an elementalist can learn any of those their race is able to learn. Each school's page names any race that cannot. <span class="text-warm">Light, shadow, illusion, and chaos need very different patterns, and nobody's meridians can hold both kinds at once.</span>
 
-An elementalist who wants one of those four schools must set elemental magic aside for several months while their meridians slowly retrain. They can never practice both at once.
+An elementalist who wants one of those four schools must set elemental magic aside for several months while their meridians slowly retrain.
 
 ## What Is Argued
 
-Elementalists tend to say the elements were always listening.
+Why the old traditions woke up when they did is argued over wherever elementalists gather.
 
 ### The Old Families
 
@@ -74,29 +74,29 @@ Those from the oldest elemental families hold that their ancestors were never wr
 
 ### Among Scholars
 
-Scholars who study untyped magic think the answer lies in the mind. Such magic takes whatever shape a mind gives it, they argue, and a person who has spent a lifetime thinking in fire will shape it into fire. Nobody has explained why the shape always matches one of the same five elements.
+Scholars who study untyped magic think the answer lies in the mind. Such magic takes whatever shape a mind gives it, they argue, and a person who has spent a lifetime thinking in fire will shape it into fire. The point they are stuck on is why the shape always turns out to be one of the same five elements.
 
 ### In Nova Franka
 
-In Saint-Lumos, where it rains most days, druids and elementalists are a common sight. The faithful of Saint Lumos count elemental magic among the honest trades. Like a lumberjack's axe, it works only with what the world has already grown, and it makes nothing out of thin air.
+In the city of Saint-Lumos, where it rains most days, druids and elementalists are a common sight. The city's faithful honor Saint Lumos, a saint of the axe, and they count elemental magic among the honest trades because, like a lumberjack's axe, it works only with what the world has already grown.
 
 ## Known Uses in History
 
 ### Raising Stone
 
-Three elementalists and three [ritualists](/codex?page=specialties/ritualism) stood on the six points of a hexagram over a bed of clay mixed with [[Witchdust|witchdust]], meant to pull obsidian up out of the earth. The lead elementalist stood at the center and drew on the deposits below, and twenty-seven outcrops of obsidian broke the surface. A few stone golems that had been living in the rock came up with it, and they were not pleased. Obsidian has been far easier to come by ever since.
+Three elementalists and three [ritualists](/codex?page=specialties/ritualism) stood on the six points of a hexagram drawn over a bed of clay mixed with [[Witchdust|witchdust]]. Their aim was to pull obsidian up out of the earth. The lead elementalist worked from the center and drew on the deposits below, and twenty-seven outcrops of obsidian broke the surface. A few stone golems that had been living in the rock came up with it, and they were not pleased. Obsidian has been far easier to come by ever since.
 
 ### Seeing With the Wind
 
-Gale Lycos developed a way to sense the world without sight. A small gust of wind, released in every direction, strikes the things nearby, and Gale feels where it strikes. The result is an outline of every object and person in the area.
+Gale Lycos developed a way to sense the world without sight. A small gust of wind, released in every direction, strikes the things nearby, and from where it strikes Gale builds a picture of every object and person in the area, like running a hand over a room in the dark.
 
 ### Bones of Copper
 
-When a patient's arm bones were shattered past saving, Dr. Edward Oak used elemental magic to shape replacement bones from copper. It was slow, hard work, as shaping metal always is, but the patient lived.
+When a patient's arm bones were shattered past saving, Dr. Edward Oak used elemental magic to shape replacement bones from copper. It was slow, hard work, but the patient lived.
 
 ### Water for the Farbane Trees
 
-During the Farbane fires, elementalists drove water deep into the roots of the burning trees while druids helped the trees drink it in. Frost and light mages worked beside them until every fire was out.
+During the Farbane fires, elementalists drove water deep into the roots of the burning trees while druids helped the trees drink it in. Frost and light mages worked beside them, and when every fire was out the great trees still stood, blackened but alive.
 
 ### A Steady Flame
 
@@ -104,7 +104,7 @@ Alchemists who know some elemental magic keep their burners at an exact heat by 
 
 ## Rules at a Glance, OOC
 
-<span class="text-warm">If this page says elemental magic can do it, you can RP it.</span> You do not need a ticket. Everything described above, from steering a candle flame to raising a sandstorm, is yours to use. This includes inventing your own combined effects, as long as every element in them is really there. Play it with confidence.
+<span class="text-warm">If this page says elemental magic can do it, you can RP it.</span> You do not need a ticket. Everything described above, from steering a candle flame to raising a sandstorm, is yours to use. This includes inventing your own combined effects, as long as every element in them is really there. An experiment, in the ticket list below, means trying to discover something about the elements that this page does not tell you. Play it with confidence.
 
 ### Respect Other Players
 
@@ -125,7 +125,7 @@ Open a ticket when you want to do any of these.
 - Elemental magic cannot create an element out of nothing. Every element must already be present.
 - In a dry place you can gather only a few drops of water from the air, never enough to drink or fight with.
 - Your normal reach is about a bowshot. Only a dedicated ritual reaches further.
-- Elemental magic cannot act on wood or plants.
+- Elemental magic cannot move or shape wood or plants. Fire can still burn them.
 - Elemental magic cannot make golems or any other living thing.
 - Reshaping metal is always slow and straining.
 - You cannot practice elemental magic together with light, shadow, illusion, or chaos magic. Switching to one of them takes several months of retraining.
