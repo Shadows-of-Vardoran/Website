@@ -42,7 +42,7 @@ Copper slows chaos down and saps its strength as it passes. Many chaos mages lin
 
 ## Bodies
 
-A chaos mage can erase anything from a living body, from a single scar to a hand, and they can erase a whole creature if they mean to. Flesh erased from a Vampire grows back through their blood magic, as any lost flesh does.
+A chaos mage can erase anything from a living body, from a single scar to a hand, and they can erase a whole creature if they mean to. Flesh erased from a Vampire grows back through their blood magic, as any lost flesh does. A Vampire erased entirely is another matter. Some have come back the way Vampires always do, and some have been gone for good, and no one can say beforehand which it will be.
 
 Light magic can sometimes mend what chaos has left, filling in a gap where most of the thing still remains the same way it mends a chipped vase, but it cannot bring back what chaos took entirely.
 
@@ -69,6 +69,10 @@ The Aetherian Tenets teach that everything passes through the cycle of life and 
 ### Among Artisans
 
 To artisans, a chaos mage with a steady hand is worth their weight in silver. They can lift a stain from silk, thin a sheet of paper until light passes through it, or bore a hole too fine for any drill, and in a workshop chaos is the cleanest tool there is.
+
+### Getting a Concept Back
+
+Nobody knows how to give a lost concept back to a person, and very few have even tried. The one idea scholars toss around is to build the concept again with illusion magic and somehow make that illusion permanent, though no illusion has ever lasted, and most treat the idea as an idle thought for long evenings.
 
 ### Among Common Folk
 
@@ -106,7 +110,7 @@ When an erasure takes more than you meant, the owner decides what was lost. On y
 
 ### Respect Other Players
 
-Get consent before you use chaos magic on another player's character, as with any magic. This includes erasing any part of their body, erasing their gear, and erasing them entirely.
+Get consent before you use chaos magic on another player's character, as with any magic. This includes erasing any part of their body, erasing their gear, and erasing them entirely. If a Vampire character is erased entirely, their player decides whether they reconstitute or are gone for good.
 
 ### When to Open a Ticket
 
