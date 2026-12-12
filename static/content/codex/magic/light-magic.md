@@ -30,7 +30,7 @@ Living things change all the time. A body is never quite the same from one momen
 
 That is why light magic cannot make an old person young. Age belongs to the body as much as its height does. I once asked a light healer to do something about my knees, and she told me, kindly, that my knees were exactly as they ought to be.
 
-Food can be pulled back from rot, though only so far. A cut of meat or a picked apple was never going to live again, and its true state is simply fresh food, so food that has just started to turn can be saved. Food that has rotted into a puddle of goop is past help. An old scar has usually become part of the body over the years and stays, but a recent or unusual scar may still respond.
+Food can be pulled back from rot, though only so far. A cut of meat or a picked apple was never going to live again, and its true state is just fresh food, so food that has just started to turn can be saved. Food that has rotted into a puddle of goop is past help. An old scar has usually become part of the body over the years and stays, but a recent or unusual scar may still respond.
 
 Rust is harder to judge. Light magic may be able to clear rust from iron, but the line between damage and ordinary change is often unclear, and the mage has to see clearly which side of it the rust falls on.
 
