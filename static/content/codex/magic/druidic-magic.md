@@ -42,7 +42,7 @@ A druid can turn any patch of green into a trap. Roots burst up to trip and grip
 
 ## Druids and the Other Schools
 
-How a person uses magic wears paths into their [[Meridians|meridians]], much as years of work wear grooves into a craftsman's hands. Druidic magic wears paths that sit easily beside elemental, blood, unholy, storm, and frost magic, and a druid can learn any of those that their race is able to learn. Elementalists also draw on the same untyped magic as druids, the kind that belongs to no particular school, which is why there is no druidic gem. <span class="text-warm">Light, shadow, illusion, and chaos wear paths of a different kind,</span> and no one can hold both kinds at once. A druid who wants one of those four must put druidic magic down for several months while their meridians slowly change.
+How a person uses magic wears paths into their [[Meridians|meridians]], much as years of work wear grooves into a craftsman's hands. Druidic magic wears paths that sit easily beside elemental, blood, unholy, storm, and frost magic, and a druid can learn any of those that their race is able to learn. Elementalists also draw on the same untyped magic as druids, the kind that belongs to no particular school, which is why there is no druidic gem. <span class="text-warm">Light, shadow, illusion, and chaos wear paths of a different kind,</span> and no one can hold both kinds at once. A druid who wants one of those four must put druidic magic down for several months while their meridians slowly change, and coming back to it later takes just as long.
 
 ### Working With Other Mages
 
