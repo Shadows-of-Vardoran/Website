@@ -160,7 +160,17 @@
       "colorKey": "cyan",
       "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    Gems, strange substances, and the devices that people build from them.\r\n  </p>\r\n</div>",
       "layout": "grid",
-      "entries": []
+      "entries": [
+        {
+          "slug": "witchdust",
+          "name": "Witchdust",
+          "order": 1,
+          "tagline": "Magic, crystallized and asleep",
+          "colorKey": "violet",
+          "aliases": ["Witch Dust", "Witch Crystal", "Witch Gem", "Witch Jewel"],
+          "related": ["specialties/ritualism", "magic/chaos-magic"]
+        }
+      ]
     },
     {
       "id": "creatures",
