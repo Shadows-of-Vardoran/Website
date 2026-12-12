@@ -1,4 +1,4 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-yellow-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-yellow-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Light magic is incompatible with Elemental and Druidic magic. Mytts may practice light or shadow magic, but not both. Werewolves cannot practice light magic.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-yellow-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-yellow-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Light magic cannot be practiced together with elemental or druidic magic. Mytts may practice light or shadow magic, but not both. Werewolves cannot practice light magic.</span></div>
 
 Anyone who has had a shoulder put back into its socket knows the moment that light magic is built around, the sudden rightness when something returns to where it belongs. It restores things to their true state. People often say it reveals the truth, and in a sense it does, because once a thing is pulled back to what it really is, anyone can see what that is.
 
@@ -6,7 +6,7 @@ Anyone who has had a shoulder put back into its socket knows the moment that lig
 
 Every light working rests on one idea, the true state of a thing. <span class="text-accent">The true state is what a thing actually is when nothing has damaged, warped, or corrupted it.</span>
 
-Apprentices are usually taught with a vase. Once a vase breaks, its pieces are out of their true state, which is to be a whole vase. A light mage can pull them back together, and as they work the magic pushes every piece toward what it really is. The edges creep toward each other under a pale, warm glow, and the last crack closes with a faint ringing, like a wet finger run around the rim of a glass.
+Apprentices are usually taught with a vase. Once a vase breaks, its pieces are out of their true state, which is to be a whole vase. A light mage can pull them back together, while the magic pushes every piece toward what it really is. The edges creep toward each other under a pale, warm glow, and the last crack closes with a faint ringing, like a wet finger run around the rim of a glass.
 
 ## Filling the Gap
 
@@ -30,9 +30,9 @@ Living things change all the time. A body is never quite the same from one momen
 
 That is why light magic cannot make an old person young. Age belongs to the body as much as its height does. I once asked a light healer to do something about my knees, and she told me, kindly, that my knees were exactly as they ought to be.
 
-Food can be pulled back from rot, though only so far. Food that has just started to turn can be saved, while food that has rotted into a puddle of goop is past help. An old scar has usually become part of the body over the years and stays, but a recent or unusual scar may still respond.
+Food can be pulled back from rot, though only so far. A cut of meat or a picked apple was never going to live again, and its true state is simply fresh food, so food that has just started to turn can be saved. Food that has rotted into a puddle of goop is past help. An old scar has usually become part of the body over the years and stays, but a recent or unusual scar may still respond.
 
-Rust is harder to judge. Light magic may be able to clear rust from iron, but where the line falls between damage and ordinary change is often unclear, and much depends on how the mage sees the thing.
+Rust is harder to judge. Light magic may be able to clear rust from iron, but the line between damage and ordinary change is often unclear, and the mage has to see clearly which side of it the rust falls on.
 
 > "Age is not a wound," light mages say.
 
@@ -66,7 +66,7 @@ Light magic can regrow a small piece of a finger that has been cut off. It proba
 
 ### Dead Tissue
 
-Light magic cannot restore anything that has died, including parts of a living body, so a wound with dead tissue in it must have that tissue cut away before light can heal it.
+A living body's true state is living flesh, and light cannot make dead flesh live again. A wound with dead tissue in it must have that tissue cut away before light can heal what remains.
 
 ### Disease, Poison, and Corruption
 
@@ -100,9 +100,9 @@ Light magic can turn a sample of Vampire blood, or of Werewolf blood, back into 
 
 ## Clarity Is the Limit
 
-<span class="text-warm">Light magic answers to what is actually true, whatever the mage believes.</span> A healer who misreads an injury may fail to heal it, or heal it wrongly. The more complex a thing is, the harder it is to see clearly, and the harder it is to restore.
+<span class="text-warm">Light magic answers to what is actually true, whatever the mage believes.</span> A healer who misreads an injury may spend their effort on the wrong thing and fail to heal it. The more complex a thing is, the harder it is to see clearly, and the harder it is to restore.
 
-Self-deception weakens a light mage more than anything else. A mage who lies to themselves, who cannot bear to see things as they are, or who clings to a story they prefer will feel their hold on the school slipping. Masters are firm that the magic passes no judgment on anyone. Light works poorly through a mind that hides from the truth, like a lamp behind a dirty pane.
+Self-deception weakens a light mage more than anything else. A mage who lies to themselves, who cannot bear to see things as they are, or who clings to a story they prefer will feel their hold on the school slipping. Light works poorly through a mind that hides from the truth, like a lamp behind a dirty pane, though masters are firm that the magic passes no judgment on anyone.
 
 Every person carries blind spots about the world and about themselves, so every light mage reaches a limit somewhere.
 
@@ -118,7 +118,7 @@ Most light mages keep a piece of quartz somewhere about them. Quartz is the gem 
 
 ## Light in a Fight
 
-Light magic shows itself as light whenever it can be seen. <span class="text-accent">It is real light,</span> bright enough to blind someone or fill a dark room, though it is a different thing from sunlight and does not burn Vampires as the sun does.
+Light magic shows itself as light whenever it can be seen. <span class="text-accent">It is real light,</span> bright enough to blind someone or fill a dark room, though it is a different thing from sunlight and does not burn Vampires as the sun does. A bolt of light hurts a Vampire about as much as it would hurt anyone. It takes a great deal of light over the whole body before it starts pulling a Vampire toward being Human.
 
 A mage can condense this light enough to strike with it. In practice mages use it for small round barriers, for beams and bolts, and to bathe others in healing light. Other shapes are possible, but a shape lasts only while the mage keeps channeling, and few have found one worth the trouble.
 
@@ -126,7 +126,7 @@ Striking with light goes against its nature. The magic exists to return things t
 
 ## Who Teaches It
 
-Light magic first appeared among the faithful of the [[Church of Luminance]], who call it holy magic, and for years afterward the Church held a near monopoly on teaching and practicing it. That hold is slipping. As magic has spread across the world, more people have found their way to the school without the Church. The monopoly always belonged to the institution, which was built on control of access, and access has changed.
+Light magic first appeared among the faithful of the [[Church of Luminance]], who call it holy magic, and for years afterward the Church held a near monopoly on teaching and practicing it. As magic has spread across the world that hold has slipped. The monks of the Hallowed Mountains teach light in their own way, and independent healers pass it on to apprentices of their own, though plenty of priests still frown on light learned outside the Church.
 
 ## What Is Argued
 
@@ -138,7 +138,7 @@ Some hold that every thing has a perfect form, a vase behind every vase, and tha
 
 ### Within the Church of Luminance
 
-When light first came into the hands of the faithful, the Church took it as proof that Luminance had answered, and they have argued over what the gift means ever since. Most of the faithful say the god was great long before any magic, and they honor holy magic above every other gift while leaving room for the rest. The Church's harder faction, the ones who fought Dracula, call light the only true gift and every other school a temptation. To them, the dimming of light in a mage who lies to themselves is a plain sign that it belongs to the honest and the faithful. In Novosvet, a Mytt who works light is called a <span class="text-accent">false light</span>, one who tries to lead the faithful astray. See [[Church of Luminance]].
+When light first came into the hands of the faithful, the Church took it as proof that Luminance had answered, and they have argued over what the gift means ever since. Most of the faithful say the god was great long before any magic, and they honor holy magic above every other gift while leaving room for the rest. The Church's harder faction, the militant wing that led the fighting against Dracula, call light the only true gift and every other school a temptation. To them, the dimming of light in a mage who lies to themselves is a plain sign that it belongs to the honest and the faithful. In Novosvet, a Mytt who works light is called a <span class="text-accent">false light</span>, one who tries to lead the faithful astray. See [[Church of Luminance]].
 
 ### In the Hallowed Mountains
 
@@ -164,7 +164,7 @@ Selina Bright tested light magic on samples of Vampire blood and Werewolf blood.
 
 ### The Farbane Fires
 
-When fire burned inside the great trees of Farbane, mages of several schools worked together to save the forest. Elementalists poured water into the roots, druids made the trees drink, frost mages drew the heat away, and light mages kept the burned trees alive. They learned that slow light works best on a tree, because each tree has its own true form.
+When fire burned inside the great trees of Farbane, mages of several schools worked together to save the forest. Elementalists poured water into the roots, druids made the trees drink, frost mages drew the heat away, and light mages kept the scorched trees alive. They learned to work slowly on a tree, because every tree has grown into its own true state and light has to find each one.
 
 ## Rules at a Glance, OOC
 
@@ -195,7 +195,7 @@ Open a ticket when you want to do any of these.
 - Light magic cannot remove a poison from the body.
 - Light magic cannot restore dead tissue or undo death.
 - Light magic cannot read, change, or restore a mind, a memory, or an idea.
-- Light magic cannot detect a spoken lie or make a person honest.
+- Light magic cannot detect a lie or make a person honest.
 - Light magic cannot act on will.
 - Light magic cannot uncover something that is only out of sight.
 - A Vampire who practices light magic may use it on themselves only in very small, focused amounts.
