@@ -82,7 +82,7 @@ A student who tried to force a plant into a shape it would never take got nothin
 
 ### Replanting Farbane
 
-Once the Farbane fires were out, Wolf led the druids in replanting the scorched forest floor. Within a season it was green again under their hands.
+Once the Farbane fires were out, druids replanted the scorched forest floor. Within a season it was green again under their hands.
 
 ### Poisoned Ground
 
