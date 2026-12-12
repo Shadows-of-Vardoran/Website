@@ -4,11 +4,11 @@ Anyone who has buried their bare hands into snow knows what it feels like when w
 
 ## What Frost Takes
 
-When frost mages talk about warmth they mean far more than heat. They mean the motion of running water, the heat in blood, and whatever it is that keeps a living thing stirring, and the whole of their craft is to quiet the life in a thing until it slows and stiffens. Given enough practice, they can quiet magic in the same way.
+When frost mages talk about warmth they mean far more than heat. They mean the motion of running water, the heat in blood, and whatever it is that keeps a living thing stirring, and the whole of their craft is to quiet the life in a thing until it slows and stiffens. Given enough practice, they can quiet magic in the same way. What frost never touches is weight. A stone drained of every bit of warmth still drops like any stone, so frost can slow a falling thing's tumble and never hold it up.
 
 Most frost mages describe the drawing as breathing in on the coldest morning of the year. An ache settles in the hands and climbs slowly up the arms, and it lingers after the work is done, so plenty of older frost mages keep their gloves on indoors. People nearby tend to notice before any frost appears. Their breath starts to fog in a warm room. A cup of tea left beside a working mage goes cold long before it should, and the windows nearest them fern over with rime from the inside.
 
-[[Storm Magic|Storm magic]] is its opposite. A storm mage gathers that same life and power into one place and holds it there until it breaks loose as lightning, while a frost mage spends the whole craft drawing it away.
+[[Storm Magic|Storm magic]] is its opposite. A storm mage gathers that same life and power into one place and holds it there until it breaks loose as lightning, and a frost mage spends their craft drawing it away.
 
 ## The Thaw
 
@@ -20,7 +20,7 @@ Keeping things works the same way. A frost mage can keep meat from spoiling or t
 
 ## The Ice Is Only Ice
 
-<span class="text-accent">Frost ice is ordinary ice.</span> Once the warmth has gone out of a place, the water in the air and on the ground freezes by itself, as it would on any winter night, and the ice that forms carries no magic of its own.
+<span class="text-accent">Frost ice is ordinary ice.</span> Once the warmth has gone out of a place, the water in the air and on the ground freezes by itself, as it would on any winter night, and the ice that forms carries no magic of its own. In very dry air there is little water to freeze, so a frost mage there makes plenty of cold and very little ice.
 
 Elementalists make ice as well, by taking hold of the water itself and pressing it hard, and people who have only seen the result often confuse the two crafts. See [[Elemental Magic]].
 
@@ -31,7 +31,7 @@ A body drained of its warmth suffers everything that a hard winter can do to it.
 - Its movements slow, as it stiffens from the inside.
 - Its heart slows.
 - Its flesh can be bitten by frost.
-- <span class="text-warm">Enough of it can kill.</span>
+- <span class="text-warm">Enough cold can kill.</span>
 
 Someone caught in a frost mage's working usually feels it first in the fingers and the lips, and by the time their teeth chatter the mage has had them for a while.
 
@@ -53,7 +53,7 @@ Ritualists who attempt something dangerous often keep a frost mage at the edge o
 
 ## Sapphires
 
-Sapphire is the gem of frost. A frost mage prepares one by emptying it, and what the stone holds afterward is a <span class="text-accent">vacuum</span>, a pocket of nothing that the world cannot reach into and fill. Drawing on a prepared sapphire lets a mage reach colder and further than they could alone, and hold a working for longer.
+Sapphire is the gem of frost. A frost mage prepares one by emptying it, and what the stone holds afterward is a <span class="text-accent">vacuum</span>, a pocket of nothing that the world cannot reach into and fill. Drawing on a prepared sapphire lets a mage go colder and reach further than they could alone, and hold a working for longer.
 
 Anything else emptied of warmth starts filling again at once, but a prepared sapphire keeps its vacuum for so long that most people believe it lasts forever. A mage can prepare one in their youth and still draw on it in old age. See [[Gems]].
 
@@ -101,7 +101,7 @@ Frost mages have learned to break an enchantment by draining one part of the wor
 
 A skilled frost mage can drain a whole area at once, slowing and stiffening everyone inside it. Guards who have to hold a gate or a bridge against a crowd value this more than anything else a frost mage can do.
 
-### Field Medicine
+### In Sickrooms and Workshops
 
 Physicians use gentle frost to bring down a fever or the swelling around a wound before they treat it. Engineers use the same care to numb the stored power in a storm-driven device, so that it can be opened safely.
 
@@ -111,7 +111,7 @@ Physicians use gentle frost to bring down a fever or the swelling around a wound
 
 ### Respect Other Players
 
-When your frost affects another player's character, get their consent first, as with any magic. This includes freezing them, slowing their heart, draining their magic, or catching them in a frozen area. Draining a Mytt is very painful for them, and draining them completely kills them, after which they reconstitute.
+When your frost affects another player's character, get their consent first, as with any magic. This includes freezing them, slowing their heart, draining their magic, or catching them in a frozen area. Draining a Mytt is very painful, and draining one completely kills them, after which they reconstitute.
 
 ### When to Open a Ticket
 
@@ -119,23 +119,24 @@ Open a ticket when you want to do any of these.
 
 - Push past what this page describes, or try an edge case that the page does not cover.
 - Run an experiment and get guidance on how it turns out.
-- Do something with a big impact, such as freezing a lake, a building, or the weather.
+- Do something with a big impact, such as freezing a lake or a building, or trying to change the weather.
 - Make something permanent, or run a ritual with lasting results.
 - Touch anything in the restricted categories on the [RP Limitations](/codex?page=systems/rp-limitations) page.
 
 ### Hard Limits
 
-- Frost cannot create cold. It can only take warmth away.
+- Frost works only by taking warmth away. It cannot conjure cold out of nothing.
 - The cold fades when you stop channeling. Ice then melts at a normal rate.
 - Keeping food or a body from decay lasts only while you stay and keep channeling.
 - Frost ice is ordinary ice.
-- Frost cannot stop a thing from falling.
+- Frost cannot stop a thing from falling. Weight is beyond it.
 - Draining magic is less predictable than draining warmth. It never goes quite the same way twice.
 - Mytts may practice storm magic or frost magic, but not both.
 
 ### With Other Schools
 
-- <span class="text-accent">Druidic</span> and <span class="text-accent">Elemental</span> practitioners can practice frost alongside their own magic. Frost works closely with energy, as their magic does, so the two sit well together. See [[Druidic Magic]] and [[Elemental Magic]].
+- <span class="text-accent">Druidic</span> and <span class="text-accent">Elemental</span> practitioners can practice frost alongside their own magic. Frost works on the warmth and motion of the world, much as their magic works on the natural world, so the two sit well together. See [[Druidic Magic]] and [[Elemental Magic]].
+- You can practice frost alongside any school, as long as your race can learn it. Mytts are the one exception, since they cannot practice storm as well.
 
 ## Practicing Frost Magic
 
