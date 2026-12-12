@@ -40,7 +40,7 @@ So elementalists make a small start by ordinary means and let the magic build on
 
 How hard an element is to shape depends on how firmly it holds its own form. Water flows and is the easiest of all. Lightning is fierce but just as willing to change its shape. Sand is countless loose grains and moves easily. Solid stone is harder, though an elementalist can break it into smaller pieces first.
 
-Metal is the hardest. Raw ore in the ground is very hard to shape and smelted metal is harder still. An elementalist can move a piece of metal around readily enough, but changing its shape is a lot like bending it by hand. It is straining and slow, but it can be done.
+Metal is the hardest. Raw ore in the ground is very hard to shape and smelted metal is harder still. Metal always feels heavy to an elementalist, heavier than stone of the same size. Small loose pieces can be moved readily enough, and an elementalist can send a few knives flying across a room. A blade in someone's grip is another matter, and no elementalist can wrench a weapon out of a person's hand. Changing the shape of metal is a lot like bending it by hand. It is straining and slow, but it can be done.
 
 ## Ice and Steam
 
@@ -60,7 +60,7 @@ Elementalists who expect a fight bring their own elements along, a lamp or a wat
 
 ## Schools That Sit Together
 
-Using magic in a certain way leaves a pattern in a person's [[Meridians|meridians]], the paths that magic follows through the body, much like exercise shapes a set of muscles. The patterns elemental magic builds sit comfortably alongside blood, unholy, storm, and frost magic, so an elementalist can learn any of those their race is able to learn. Each school's page names any race that cannot. <span class="text-warm">Light, shadow, illusion, and chaos need very different patterns, and nobody's meridians can hold both kinds at once.</span>
+Using magic in a certain way leaves a pattern in a person's [[Meridians|meridians]], the paths that magic follows through the body, much like exercise shapes a set of muscles. The patterns elemental magic builds sit comfortably alongside druidic, blood, unholy, storm, and frost magic, so an elementalist can learn any of those their race is able to learn. Each school's page names any race that cannot. <span class="text-warm">Light, shadow, illusion, and chaos need very different patterns, and nobody's meridians can hold both kinds at once.</span>
 
 An elementalist who wants one of those four schools must set elemental magic aside for several months while their meridians slowly retrain.
 
@@ -82,9 +82,9 @@ In the city of Saint-Lumos, where it rains most days, druids and elementalists a
 
 ## Known Uses in History
 
-### Raising Stone
+### Raising Veins From the Earth
 
-Three elementalists and three [ritualists](/codex?page=specialties/ritualism) stood on the six points of a hexagram drawn over a bed of clay mixed with [[Witchdust|witchdust]]. Their aim was to pull obsidian up out of the earth. The lead elementalist worked from the center and drew on the deposits below, and twenty-seven outcrops of obsidian broke the surface. A few stone golems that had been living in the rock came up with it, and they were not pleased. Obsidian has been far easier to come by ever since.
+Elementalists working with [ritualists](/codex?page=specialties/ritualism) found a way to dredge veins of copper, other metals, crystal, and obsidian up out of the ground, using a ritual laid over clay mixed with [[Witchdust|witchdust]]. The first time it raised obsidian, a few stone golems that had been living in the rock came up with it, and they were not pleased. Ores and crystals have been far easier to come by ever since.
 
 ### Seeing With the Wind
 
@@ -128,12 +128,13 @@ Open a ticket when you want to do any of these.
 - Elemental magic cannot move or shape wood or plants. Fire can still burn them.
 - Elemental magic cannot make golems or any other living thing.
 - Reshaping metal is always slow and straining.
+- You can throw small loose pieces of metal, such as knives, but you cannot pull a weapon out of someone's grip.
 - You cannot practice elemental magic together with light, shadow, illusion, or chaos magic. Switching to one of them takes several months of retraining.
 - Mytts cannot practice elemental magic.
 
 ### With Other Schools
 
-- <span class="text-accent">Druidic</span> magic runs on the same untyped magic, and druids and elementalists often work side by side. See [[Druidic Magic]].
+- <span class="text-accent">Druidic</span> magic runs on the same untyped magic. You can practice both, and druids and elementalists often work side by side. See [[Druidic Magic]].
 
 ## Practicing Elemental Magic
 
