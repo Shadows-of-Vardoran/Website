@@ -1,6 +1,6 @@
 <div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-yellow-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-yellow-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Light magic is incompatible with Elemental and Druidic magic. Mytts may practice light or shadow magic, but not both. Werewolves cannot practice light magic.</span></div>
 
-Anyone who has had a shoulder put back into its socket knows the moment that light magic is built around, the sudden rightness when something returns to where it belongs. Light magic restores things to their true state. People often say it reveals the truth, and in a sense it does. Once a thing has been pulled back to what it really is, what it really is becomes plain to see.
+Anyone who has had a shoulder put back into its socket knows the moment that light magic is built around, the sudden rightness when something returns to where it belongs. It restores things to their true state. People often say it reveals the truth, and in a sense it does, because once a thing is pulled back to what it really is, anyone can see what that is.
 
 ## The True State
 
@@ -10,9 +10,9 @@ Apprentices are usually taught with a vase. Once a vase breaks, its pieces are o
 
 ## Filling the Gap
 
-Light magic can even fill in a small part that is missing. If a vase cracks and a chip falls out and is lost, light magic can still make the vase whole. Most of the vase is still there, and what remains shows what belongs in the gap. Light closes a wound in the same way.
+Light magic can even fill in a small part that is missing. If a vase loses a chip that is never found, light can still make it whole. Most of the vase is still there, and what remains shows what belongs in the gap. Light closes a wound in the same way.
 
-A single shard from that vase is another matter. On its own, the shard is a shard, and its true state is to be that shard, so there is no whole vase in it for the light to find. <span class="text-warm">Light magic can only fill a gap when most of the true state is still there to guide it.</span>
+A single shard from that vase is another matter. A shard on its own has the true state of a shard, with no whole vase in it for the light to find. <span class="text-warm">Light magic can only fill a gap when most of the true state is still there to guide it.</span>
 
 No master can name an exact amount. Most of the thing must be there, a good deal more than half of it. A vase missing a few chips can be restored, and a handful of shards can only be restored into a handful of better shards.
 
@@ -30,7 +30,7 @@ Living things change all the time. A body is never quite the same from one momen
 
 That is why light magic cannot make an old person young. Age belongs to the body as much as its height does. I once asked a light healer to do something about my knees, and she told me, kindly, that my knees were exactly as they ought to be.
 
-Food can be pulled back from rot, though only so far. Food that has just started to turn can be saved, while food that has rotted into a puddle of goop is past help. An old scar usually stays, having become part of the body over the years, but a recent scar, or one that is abnormal in some way, may still respond.
+Food can be pulled back from rot, though only so far. Food that has just started to turn can be saved, while food that has rotted into a puddle of goop is past help. An old scar has usually become part of the body over the years and stays, but a recent or unusual scar may still respond.
 
 Rust is harder to judge. Light magic may be able to clear rust from iron, but where the line falls between damage and ordinary change is often unclear, and much depends on how the mage sees the thing.
 
@@ -44,13 +44,13 @@ There is one known exception. Quartz is the gem of light magic, and glass made f
 
 ## What Light Touches
 
-Light mages mend far more than pottery. Light magic works on the physical world, on objects and bodies and the stuff they are made of, and it also works on magic itself, so a light mage can mend things that cannot be touched, such as a spell or a ward.
+Light mages mend far more than pottery. Their magic works on objects, on bodies, and on whatever those are made of, and it works on magic itself, so a light mage can mend a spell or a ward as readily as a jug.
 
 <span class="text-warm">Light magic does not act on minds, ideas, or concepts.</span> It cannot reach into a person's thoughts or restore an idea, and it cannot act on will, even the will that drives something animated. A lie is no more physical than an idea, so light can neither tell when a person is lying nor make them tell the truth.
 
 ## Hidden Things
 
-Light only restores, and so a thing that is merely out of sight remains hidden. A hidden door stays hidden unless being hidden is somehow a departure from its true state. Invisible ink stays invisible too. Being invisible is what the ink is for.
+Light only restores, and so a thing that is merely out of sight remains hidden. A hidden door stays hidden unless being hidden is somehow a departure from its true state. Invisible ink stays just as invisible. Being invisible is what the ink is for.
 
 Writing is a finer case. Old writing that has faded or been blotted out over many years may come back if enough of it remains, while a note that someone wrote and then erased completely is gone for good.
 
@@ -102,7 +102,7 @@ Light magic can turn a sample of Vampire blood, or of Werewolf blood, back into 
 
 <span class="text-warm">Light magic answers to what is actually true, whatever the mage believes.</span> A healer who misreads an injury may fail to heal it, or heal it wrongly. The more complex a thing is, the harder it is to see clearly, and the harder it is to restore.
 
-Self-deception weakens a light mage more than anything else. A mage who lies to themselves, who cannot bear to see things as they are, or who clings to a story they prefer will feel their hold on the school slipping. Masters are firm that the magic passes no judgment on anyone. Light works poorly through a mind that hides from the truth, much as a lamp shows little through a dirty pane.
+Self-deception weakens a light mage more than anything else. A mage who lies to themselves, who cannot bear to see things as they are, or who clings to a story they prefer will feel their hold on the school slipping. Masters are firm that the magic passes no judgment on anyone. Light works poorly through a mind that hides from the truth, like a lamp behind a dirty pane.
 
 Every person carries blind spots about the world and about themselves, so every light mage reaches a limit somewhere.
 

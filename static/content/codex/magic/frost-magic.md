@@ -1,10 +1,10 @@
 <div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-cyan-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-cyan-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Mytts may practice storm magic or frost magic, but not both.</span></div>
 
-Anyone who has buried their bare hands into snow knows what it feels like when warmth leaves the body, and frost magic is that feeling put to work. A frost mage draws the warmth out of whatever they reach for, a cup of water or a charging bull, and leaves it cold. <span class="text-warm">The cold is only ever what the missing warmth leaves behind.</span> Ice, rime, and the bite of a winter wind all follow from that, much as they follow the end of autumn.
+Anyone who has buried their bare hands into snow knows what it feels like when warmth leaves the body, and frost magic is that feeling put to work. A frost mage draws the warmth out of whatever they reach for, a cup of water or a charging bull, and leaves it cold. <span class="text-warm">The cold is only ever what the missing warmth leaves behind.</span> Ice, rime, and the bite of a winter wind all follow from that, just as they follow the end of autumn.
 
 ## What Frost Takes
 
-When frost mages talk about warmth they mean far more than heat. They mean the motion of running water, the heat in blood, and whatever it is that keeps a living thing stirring, and the whole of their craft is to quiet the life in a thing until it slows and stiffens. With enough practice they can quiet magic too.
+When frost mages talk about warmth they mean far more than heat. They mean the motion of running water, the heat in blood, and whatever it is that keeps a living thing stirring, and the whole of their craft is to quiet the life in a thing until it slows and stiffens. Given enough practice, they can quiet magic in the same way.
 
 Most frost mages describe the drawing as breathing in on the coldest morning of the year. An ache settles in the hands and climbs slowly up the arms, and it lingers after the work is done, so plenty of older frost mages keep their gloves on indoors. People nearby tend to notice before any frost appears. Their breath starts to fog in a warm room. A cup of tea left beside a working mage goes cold long before it should, and the windows nearest them fern over with rime from the inside.
 
@@ -73,7 +73,7 @@ Frost mages themselves rarely care why their craft works, and many will say so i
 
 ### Among Natural Philosophers
 
-Most natural philosophers hold that warmth is a subtle fluid that runs through everything and always flows from the warm toward the cold, and that a frost mage draws it off much as a pump draws water. It is a tidy idea that accounts for the ice well enough. A smaller and louder group insists that warmth is the motion of the smallest parts of things, and that a frost mage calms that motion until the parts lie still. What both camps struggle with is the thaw, and why the world rushes back so hard to fill what the mage has emptied.
+Most natural philosophers hold that warmth is a subtle fluid that runs through everything and always flows from the warm toward the cold, and that a frost mage draws it off like a pump drawing water. It is a tidy idea that accounts for the ice well enough. A smaller and louder group insists that warmth is the motion of the smallest parts of things, and that a frost mage calms that motion until the parts lie still. What both camps struggle with is the thaw, and why the world rushes back so hard to fill what the mage has emptied.
 
 ### In Hafjallheim
 
@@ -81,7 +81,7 @@ In Hafjallheim, where many follow the Faith of Shifting Eons, frost is the gift 
 
 ### Among Common Folk
 
-Elsewhere, ordinary people tend to say that a frost mage steals the life out of whatever they touch. Plenty of families keep frost mages away from the sick, and some will not let one near a newborn. Frost mages find this tiresome, though most will admit, if pressed, that it is not entirely wrong.
+Elsewhere, ordinary people tend to say that a frost mage steals the life out of whatever they touch. Plenty of families keep frost mages away from the sick, and some will not let one near a newborn. Frost mages find this tiresome, though if pressed most will admit it is not entirely wrong.
 
 ## Known Uses in History
 
@@ -95,7 +95,7 @@ A curse buries itself among a patient's own magic, and the noise of it all can h
 
 ### Cracking an Enchantment
 
-Frost mages have learned to break an enchantment by draining one part of the working at a time, much as a locksmith lifts the pins of a lock one after another. The method is slow and hard on the object, which often comes out of it damaged along with the enchantment.
+Frost mages have learned to break an enchantment by draining one part of the working at a time, like a locksmith lifting the pins of a lock one after another. The method is slow and hard on the object, which often comes out of it damaged along with the enchantment.
 
 ### Holding a Crowd
 
