@@ -1,4 +1,4 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-red-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-red-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Only vampires can use blood magic.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-red-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-red-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Only Vampires can channel blood magic. Anyone can use a ritual or device that channels it for them.</span></div>
 
 Blood magic is rooted in life force, the vital energy that animates living
 things. It treats that energy as a transferable resource to be drawn,

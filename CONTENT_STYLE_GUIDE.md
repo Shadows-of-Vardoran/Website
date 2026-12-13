@@ -1,12 +1,28 @@
 # Content Style Guide
 
-This document defines the formatting conventions for nation content and other lore pages rendered through the `marked` markdown parser. All new content should follow these rules before being committed.
+This guide covers public Codex prose and the formatting of nation pages rendered through `marked`. The nation layout applies to nations only.
+
+## Writing for the Magic collection
+
+Write as a traveling chronicler who has listened to practitioners and seen some of their work. Give the reader enough to play a scene. Leave room for disagreement about why the magic works. Respect the voice of other authors when you edit their contributions.
+
+Start where the subject gets interesting. A scholar conjures a letter without knowing the words. A frost mage gives up on a cellar and orders snow. Each incident explains a limit. Use a direct explanation when it serves the reader better.
+
+Use a recorded discovery where it answers a question. Preserve names, credit, and outcomes from the public account. Do not invent a witness, quotation, or new ability to improve a story. Check what the public knows before using private notes.
+
+Give each heading a job. A reader looking for the effects of silver should find them without having to guess what a metaphor means. Let a useful example stand on its own. There is no required number of stories, theories, sayings, or sensory details.
+
+Ordinary observations suit the chronicler. Let the facts carry a passage when they can. A joke, a second opinion, or a neat ending can distract from what just happened. The examples in this guide illustrate decisions, not patterns to repeat.
+
+Keep the restriction banner, the Roleplay Rules, OOC section, and the specialty link easy to find. Address the player directly in the rules. Distinguish personal channeling from operating a device. Explain what you can do at your rank, when you need consent, and which exceptions need staff. A ticket cannot override a hard limit.
+
+Before publishing, read neighboring pages together. Check repeated openings, conclusions, and analogies. Compare the full text of linked specialties, race rules, and material entries, including exceptions and rank requirements. Then read the rules alone. Make sure two players can tell who chooses the outcome and when to ask staff for help.
 
 ## Punctuation
 
 ### Core rule
 
-Periods and commas are the default. Semicolons and dashes are allowed only when absolutely necessary. Colons are allowed only to introduce lists.
+Use periods and commas in public prose. Start a new sentence when two complete thoughts need a break.
 
 ### Semicolons
 
@@ -34,11 +50,11 @@ Do not use colons for exposition or elaboration. Replace with a period or a comm
 - Wrong: `The prevailing attitude is: just let me farm.`
 - Right: `The prevailing attitude is simple. Just let me farm.`
 - Wrong: `They believe their history to be this: An ancient group...`
-- Right: `They believe their history to this. An ancient group...`
+- Right: `They trace their history to an ancient group.`
 
-Colons are acceptable when introducing a list.
+Introduce a list with a complete sentence.
 
-- Right: `Aetheria is made up of four regions: the Inner Palace, the Terrace, the Gardens, and the Slums.`
+- Right: `Aetheria has four regions.`
 
 ### Dashes
 

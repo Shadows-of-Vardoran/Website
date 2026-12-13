@@ -24,10 +24,11 @@ replicate.
 ## What You Can Do
 
 - Encourage, accelerate, or shape the growth of plants.
-- Communicate with and influence the behavior of animals.
+- Sense an animal's fear, pain, or hunger. You can use your voice and movements
+  to calm it or warn it away. You cannot speak with it or read its thoughts.
 - Read and interpret the natural world, understanding what the behavior of
   plants, animals, and weather is telling you.
-- Shapeshift into vanilla animal forms, excluding bat form, using only vanilla shapeshifting skins. Available starting at rank 3 (Seasoned).
+- At rank 3, Seasoned, you can use the animal forms and skins from the base game, except for bat form.
 - Influence natural processes such as decay, growth cycles, and the behavior of
   living ecosystems.
 

@@ -1,96 +1,84 @@
 <div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-red-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-red-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Only Vampires can channel blood magic. Humans, Talam, Werewolves, and Mytts cannot. Anyone can still make use of it through rituals and crafted devices.</span></div>
 
-Put two fingers to your wrist and you can feel what blood magic works with, the life that rides in the blood and beats along with it. A blood mage takes hold of that life, draws it out of one living body, and carries it into another. Whatever they give away was taken from someone first. It is the oldest magic anyone knows of, and for most of its long history nobody but a Vampire could make use of it at all.
+Put two fingers to your wrist. Beneath them you can feel the pulse that a blood mage follows when they reach for the life in you.
 
-## Blood Carries Life
+For centuries, Vampires practiced the oldest magic in the world without thinking of it as a school at all. Many still find questions about how it works faintly rude.
 
-<span class="text-warm">Blood is not life force.</span> Blood mages are careful about this, because it is the first thing outsiders get wrong. The life force rides inside the blood, and a mage reaches it by taking hold of the blood that carries it. So every working of blood magic shows itself as blood. When a blood mage draws life from someone, blood leaves the body, and when they strike, they strike with blood.
+<span class="text-accent">Blood carries life force.</span> A mage who draws life from a body must draw blood with it. Even at a distance you can sometimes see beads rise from the edge of an old cut and stretch into fine red threads.
 
 ## The Account Must Balance
 
-<span class="text-warm">Blood magic can neither make life force nor destroy it.</span> A blood mage can only move it, into themselves or out of themselves or straight from one person into another, and the account always balances.
+<span class="text-warm">A blood mage can move life force but cannot create or destroy it.</span> What one body gains, another gives up.
 
-A Vampire who heals someone has to find that life somewhere. They can spend their own or draw it from another living source while they work, and in the middle of a fight most of them spend their own without a second thought, because reaching into someone else takes a moment a fight seldom allows.
+A Vampire closing a wound can spend their own strength or draw from another living creature. In a fight most spend their own. Reaching for another source takes a moment they seldom have.
 
-Both sides feel the exchange. Drawn life force arrives in the Vampire as a second pulse, warm and quick, beating under their own. The one it comes from goes pale and light-headed, as after a long bleed. Anyone standing close will smell it, sharp and metallic, like a butcher's shop on a hot afternoon, and sometimes blood beads at the edge of an old cut and lifts away in thin red threads toward the mage.
+Borrowed life arrives as a second pulse, warm and quick, beating under the Vampire's own. The donor goes pale and lightheaded. Anyone close enough will smell the blood, sharp and metallic, like a butcher's shop on a hot afternoon.
 
 > "Someone always pays," blood mages say.
 
-## What Every Working Needs
+## The Donor and the Mage
 
-Every working of blood magic needs three things.
+A person or an animal can supply life force. Another Vampire will do as well as anyone. The magic makes no distinction between a willing donor and an unwilling one. A corpse has nothing to give.
 
-1. <span class="text-warm">A living source.</span> The life force must come from a living creature, a person or an animal, and from nothing else. Another Vampire will do as well as anyone. The source need only be alive, willing or not.
-2. <span class="text-warm">A Vampire to channel it.</span> Only Vampires can channel blood magic through their own bodies. Anyone else who tries it, Human, Talam, or Werewolf, finds the life force tearing through a body that cannot hold it.
-3. <span class="text-warm">A physical connection.</span> The source, the mage, and the target must be joined by something physical, and that link is almost always blood.
+Plants are alive too. Blood mages who have reached for the life in a stem describe a sensation of something slipping away between their fingers. Plant life is of a different kind and beyond their grasp.
 
-> "The dead have nothing to give," as Vampire teachers put it.
+The donor, the mage, and the patient need a physical connection. Almost always, blood itself forms the link. <span class="text-accent">Only a Vampire can carry the exchange through their own body.</span> In anyone else the passing force tears through flesh that cannot contain it.
 
-## Who Can Use It
+### How a Human Doctor Can Use Blood Magic
 
-Anyone can make use of blood magic, including people who could never channel it. A ritual or a crafted device can hold the magic and carry it through itself, so the life force never passes through a person's body at all. A Human doctor can close a wound with a blood working this way, as long as the working does the carrying. Every school can be used this way, given the right tools.
-
-## Plants
-
-Blood mages who have reached for the life in a plant describe something that slides away under the fingers. Plants are alive and have life force of their own, but it is of a different kind from the life force of creatures, and blood magic cannot get a grip on it.
+A ritual or a crafted device can carry the magic in the doctor's stead. The doctor can close a wound without ever channeling blood magic. The same principle lets people use devices powered by other schools they cannot learn.
 
 ## Shaping the Body
 
-A skilled blood mage has deep command over the body. With enough effort they can heal a wound, regrow a lost limb, or change the shape of bone and flesh, and they can move muscle from one body into another or give a creature a hide it was never born with.
+A skilled practitioner can regrow a lost limb, reshape bone, or move muscle from one body to another. Some have given a creature a hide it was never born with.
 
-Keeping the subject alive through it is the hard part. The more complex the change, the more skill it takes and the greater the risk, and a change that one body takes easily can kill the next. Even old masters cannot always tell beforehand which it will be. Only the rarest of them can grow a limb that was never there at all.
+The more complicated the change, the harder it is to keep the patient alive. Even a master can lose a patient to an operation that another survived without trouble. Few would attempt to grow a limb where there never was one.
 
-Vampiric shapeshifting has its roots here, as do the more lasting changes made through ritual. Of everything any school can do, this is what unsettles ordinary people most.
-
-> "Anyone can open a body. Only a master closes it again alive," surgeons and blood mages agree.
+Vampiric shapeshifting has its roots here, as do the more lasting bodily changes made through ritual.
 
 ### Mytts
 
-Blood magic works on a Mytt's body just as it does on anyone's. Drastic changes cause a Mytt severe pain and can kill them, just as they could kill a Human, after which the Mytt reconstitutes in a new body.
+A Mytt's flesh responds much as a Human's does. Drastic changes cause severe pain and can kill the Mytt. If that happens, the Mytt reconstitutes in a new body.
 
 ## Keeping Someone Alive
 
-A body that is fed life force from the outside can be kept going past the point where it would otherwise give out. In that borrowed time, a healer can try something else. <span class="text-accent">No other school can keep a failing body going this way.</span>
+When the body begins to fail, a Vampire can feed it life force until another healer has time to act. <span class="text-accent">Only blood magic can sustain a patient this way.</span> A ritual supplied by willing donors or animals can buy hours, sometimes days. Repeated treatments can support someone through a long illness.
+
+Sometimes a surgeon needs only a few minutes to stitch a deep wound. A blood mage can hold the blood in place, drawing it back from the edges of the cut each time the patient shifts.
 
 ## Silver
 
-<span class="text-warm">Silver is the great weakness of blood magic.</span> It blocks the flow of life force, so blood magic cannot heal a silver wound on anyone. A Vampire who takes one has to have it treated the slow way, and that is a large part of why Vampires fear silver as they do. See [[Vampire]].
+<span class="text-warm">Silver blocks the flow of life force.</span> No blood mage can heal a silver wound, whatever the patient's race. A [[Vampire]] accustomed to closing a wound in moments must wait for treatment like anyone else.
 
 ## Rubies and Crystals
 
-Break a charged ruby and it bleeds. Ruby is the gem of blood, and blood magic stored in one takes the blood into the stone along with it.
+Break a charged ruby and it bleeds. The stone takes in blood with the magic it stores.
 
-A blood mage can also squeeze the water out of blood until it thickens into something denser, and blood and magic together can harden into blood crystal. The blood that went into a crystal is used up in the making, so the finished crystal keeps nothing of whoever it came from. See [[Gems]].
+A mage can also draw water out of blood until the remainder thickens. Blood and magic harden together into crystal. The process consumes the blood completely. The finished crystal retains no trace of the donor. See [[Gems]].
 
 ## Blood in a Fight
 
-Blood magic in a fight comes as streams of blood, shards of hardened blood, and blood pulled out of an enemy's body into the mage's own.
+A blood mage can strike with a stream of blood, harden it into shards, or draw blood straight from an enemy into their own body.
 
-## What Is Argued
+## Where Life Resides
 
-Vampires worked blood magic for centuries before anyone thought to ask how it works, and many of them still find the question faintly rude.
+Physicians have long described life as a subtle spirit carried in blood, much as water carries warmth. Some anatomists now argue that life resides throughout the body and blood is merely the road it travels. That might explain how a mage working through blood can reshape bone.
 
-### Among Physicians and Anatomists
+Neither account has anything useful to say about silver, which the anatomists at least have the grace to admit.
 
-The oldest and still the most common explanation is that life is a subtle vital spirit carried in the blood, much like warmth in water, and that a blood mage moves the spirit by moving the blood. Anatomists trained in the newer schools have begun to push against it. They hold that life lives in every part of the body and that blood is only the road it travels, which would explain how a mage can reshape bone and muscle while working on nothing but the blood. Neither idea has anything useful to say about silver, which the anatomists at least have the grace to admit.
+## The Scarlet Gift and the Red Theft
 
-### In Qalidran
+Mention holy magic to a Vampire in Qalidran and they will assume you mean blood. I have met Vampires there who were honestly puzzled that anyone could see it otherwise.
 
-In Qalidran, blood magic is the holy magic. The Great Temple teaches that Vampires carry a spark of the Progenitor's divinity in their blood, and that their command over blood is his gift. The faithful call the craft the <span class="text-accent">Scarlet Gift</span> and speak of a Vampire who heals with blood as sharing the gift. Mention holy magic to a Qalidric Vampire and they will assume you mean blood. I have met Vampires there who were honestly puzzled that anyone could see it otherwise. See [[The Great Temple of Qalidran]].
+The priests of [[The Great Temple of Qalidran]] teach that each Vampire carries a spark of the Progenitor's divinity in their blood. A Vampire who heals shares the <span class="text-accent">Scarlet Gift</span>.
 
-### Within the Church of Luminance
+The militant wing of the [[Church of Luminance]] calls the same act the <span class="text-accent">Red Theft</span>. The life given to a patient must first be taken from someone else. Some priests would make room even for blood magic in the service of their god, though few would say so before their own congregation.
 
-The Church's harder faction calls blood magic the <span class="text-accent">Red Theft</span>. These are the faithful who fought Dracula, and they count every magic but light a temptation. Blood magic is their plainest proof, a craft that only ever takes, with every life a blood mage gives first taken from someone else. Most of the Church is less certain. Its faithful welcome many kinds of magic into the god's service, and some would make room even for this one, though few priests would say so in front of their own congregation. See [[Church of Luminance]].
-
-## Known Uses in History
+## The Practice of Medicine in Vardoran
 
 ### Regrowing Hands
 
-Vampires have regrown lost flesh with blood magic for as long as there have been Vampires. In Vardoran, Listelle LaBlanc designed a ritual of this kind after Beau lost both hands. The ritual ringed a pool of blood essence with rubies to steer its flow, and new bone, tendon, and muscle grew in the pool. The hands came back quickly, and Listelle's design has been the starting point for most regrowth rituals since.
-
-### Holding a Wound
-
-A blood mage can hold a patient's blood in place across a deep wound, forcing it back each time the patient moves, while another healer stitches. Surgeons manage deep wounds well enough on their own, but having a blood mage at the table makes the work steadier and the patient safer for as long as the mage can keep it up.
+When Beau lost both hands, Listelle LaBlanc devised a ritual that grew them back in a pool of blood essence. A ring of rubies guided the flow as bone, tendon, and muscle formed in the pool. The hands grew quickly. Most regrowth rituals since have begun with Listelle's design.
 
 ### The Hematic Enchanter Filter
 
@@ -98,30 +86,34 @@ Del and Alina Graves built a device that pairs a blood ritual with a glass filte
 
 ### The Ghostblood Cure
 
-Spectre Dyscrasia, or Ghostblood, let spectres treat a living body as a host. Dr. Pine Noir led a community ritual that bound each patient's blood to a school of magic, so that spectres no longer saw the body as a host. Del's Hematic Enchanter later shrank the ritual into a line of devices. More than thirty patients were cured.
+Spectre Dyscrasia, better known as Ghostblood, allowed spectres to inhabit a living body. Dr. Pine Noir led a community ritual that bound each patient's blood to a school of magic. Spectres no longer recognized the patient as a host.
 
-### Holding a Life Steady
+Del later adapted the ritual for a line of Hematic Enchanters. More than thirty patients were cured.
 
-Vampire healers have kept dying patients alive by feeding them a steady flow of life force through a ritual, drawn from willing donors or from animals, for hours or even days, until another healer could repair whatever was killing them. The same kind of ritual can help someone with a long illness by topping up their failing strength again and again over time.
+## Roleplay Rules, OOC
 
-## Rules at a Glance, OOC
+Vampires can use basic blood magic in combat without the specialty. For more advanced work in roleplay, use your Blood Magic specialty rank to judge what your character can manage.
 
-<span class="text-warm">If this page says blood magic can do it, you can RP it.</span> You do not need a ticket. Everything described above, from striking with blood to regrowing a lost hand, is yours to use. Healing a wound or regrowing lost flesh is ordinary blood work and needs no ticket, even though the result lasts. How far your character can push it, from closing a cut to reshaping a body, follows your level in the Blood Magic specialty. Play it with confidence.
+<span class="text-warm">You can heal wounds and regrow lost flesh without a ticket.</span> This includes a lost hand. Growing a limb the patient never had requires a ticket.
 
-### Respect Other Players
+### Consent
 
-Get consent before you use blood magic on another player's character, as with any magic. This includes draining them, up to and including draining them to death, healing them, and reshaping their body. Animals and unnamed NPCs can be drained freely. Drastic changes to a Mytt's body cause severe pain and can kill them, after which they reconstitute.
+Get the other player's consent before you heal, reshape, or drain their character. If draining would kill the character, agree on that outcome first. You can drain animals and unnamed NPCs freely.
+
+Drastic changes to a Mytt cause severe pain and can lead to death and reconstitution.
 
 ### When to Open a Ticket
 
-Open a ticket when you want to do any of these.
+Open a ticket before you do any of the following.
 
-- Push past what this page describes, or try an edge case that the page does not cover.
-- Run an experiment and get guidance on how it turns out.
+- Attempt an effect beyond the known uses of blood magic.
+- Run an experiment that needs a ruling from staff.
 - Grow a limb that was never there.
-- Do something with a big impact, such as draining a crowd at once or keeping a whole ward of patients alive.
-- Make something permanent, or run a ritual with lasting results.
-- Touch anything in the restricted categories on the [RP Limitations](/codex?page=systems/rp-limitations) page.
+- Drain a crowd, sustain a whole ward of patients, or work on a similar scale.
+- Create a permanent magical effect.
+- Perform a ritual with lasting results. Ordinary healing and regrowth of lost flesh are exempt.
+
+For restricted projects, speak to staff first. A ticket cannot override the bans in [RP Limitations](/codex?page=systems/rp-limitations).
 
 ### Hard Limits
 
@@ -132,12 +124,12 @@ Open a ticket when you want to do any of these.
 - Only Vampires can channel blood magic through their own bodies. Everyone else can use it only through rituals and crafted devices.
 - Every working needs a physical connection, almost always blood.
 - Blood magic always takes the form of blood.
-- Silver blocks blood magic. A Vampire cannot heal a silver wound with blood magic.
+- You cannot heal a silver wound with blood magic, regardless of the patient's race.
 - The more complex a change to a body, the greater the risk that the subject dies.
 
 ### With Other Schools
 
-- <span class="text-accent">Unholy</span> is the pair of blood, and together they are the Mortality Pair. The two never cancel each other. They have a natural closeness and complement each other. See [[Unholy Magic]] and [[Paired Schools]].
+- Blood and [[Unholy Magic]] form the Mortality Pair. One acts on life force and the other on will. They never cancel each other. See [[Paired Schools]].
 
 ## Practicing Blood Magic
 

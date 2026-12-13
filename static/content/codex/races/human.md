@@ -1,4 +1,4 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-sky-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-sky-500 block mb-1">No Blood Magic</span><span class="text-base text-tprimary-50">Humans cannot use blood magic under any circumstances. It is beyond their reach entirely.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-sky-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-sky-500 block mb-1">Blood Magic</span><span class="text-base text-tprimary-50">Humans cannot channel blood magic. You can use a ritual or device that channels it for you.</span></div>
 
 ## Overview
 
@@ -7,7 +7,7 @@
   <div class="flex-1 text-[1.2rem]">
     <p>You are mortal, and in a world suddenly overflowing with things that are not, that means something.</p>
     <p>Humans were here before any of this. Before vampires, before magic, before the world stopped making sense. For most of history your kind were the only thing in it, and much of what has since joined them was once human too, warped by magic into something else entirely. You are what remains. Not untouched by the chaos, but unbroken by it. Still yourself, in a world that has been pulling people apart and rebuilding them as something new.</p>
-    <p>You are fragile by the standards of what now shares the world with you. You age. You bleed. What you have, you learned. What you will have, you will earn. You carry no birthright magic, no innate power decided for you before you had a say. Your connection to magic is the most adaptable of any race, capable of growing and shifting in directions simply not available to beings whose nature was fixed at their creation. Blood magic remains beyond your reach. Everything else is a question of time and will.</p>
+    <p>You are fragile by the standards of what now shares the world with you. You age. You bleed. What you have, you learned. What you will have, you will earn. You carry no birthright magic, no innate power decided for you before you had a say. Your connection to magic is the most adaptable of any race, capable of growing and shifting in directions simply not available to beings whose nature was fixed at their creation. Only a Vampire can channel blood magic. Everything else is a question of time and will.</p>
     <p>You are mortal. That is not a consolation. It is the thing that has always driven your kind to reach further than anything else in the world, and it is the thing that sets you apart from every creature that had to become something else to survive.</p>
     <p>Vardoran is where the answers are buried. You intend to find them.</p>
   </div>
@@ -15,7 +15,7 @@
 
 ## Mechanics
 
-Humans are mortal and carry no innate magic. Blood magic is entirely beyond their reach. They select a blood type at creation and raise its quality by eating fish. Limited to 2 magic schools at a time, but can change which schools they channel through sufficient RP.
+Humans are mortal and carry no innate magic. They cannot channel blood magic. They select a blood type at creation and raise its quality by eating fish. Limited to 2 magic schools at a time, but can change which schools they channel through sufficient RP.
 
 <div class="grid grid-cols-2 max-md:grid-cols-1 gap-4 mt-7">
   <div class="p-4 rounded bg-background-800/60 border border-tprimary-900/30">
@@ -23,7 +23,7 @@ Humans are mortal and carry no innate magic. Blood magic is entirely beyond thei
 - No blood drain. Cannot drink blood from mobs, bottles, or other players.
 - Blood potions have no effect. Blood type is selected at creation and does not change.
 - Limited to Scholar, Warrior, Brute, Rogue, or Worker primary blood types. Cannot use Creature, Mutant, Corrupted, or Draculin blood.
-- Blood magic is not available. Cannot use Dominate or Bloodmend.
+- You cannot learn the Blood Magic specialty. Cannot use Dominate or Bloodmend.
 - Cannot shapeshift unless the druidic magic specialty is taken. With it, shapeshifting is limited to vanilla animal forms, excluding bat form, using only vanilla shapeshifting skins, from rank 3 (Seasoned) onward.
 - Limited to 2 magical schools channeled at a time.
 - Expected natural skin, hair, and eye color. Brown eyes use the orange eye color option.

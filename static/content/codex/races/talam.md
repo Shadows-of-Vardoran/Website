@@ -1,4 +1,4 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-green-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-green-500 block mb-1">Restricted Magic Schools</span><span class="text-base text-tprimary-50">Talam cannot use blood or unholy magic. Using any school other than storm or frost requires a specialty in that school.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-green-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-green-500 block mb-1">Restricted Magic Schools</span><span class="text-base text-tprimary-50">Talam cannot channel blood or unholy magic. You need a specialty to channel any school other than storm or frost.</span></div>
 
 ## Overview
 
@@ -28,7 +28,7 @@
 - No blood drain. Cannot drink blood from mobs, bottles, or other players.
 - Blood potions have no effect. Blood type is selected at creation and can only be changed by ritual.
 - Cannot have Corrupted, Draculin, or Mutant primary blood.
-- Blood and Unholy magic is not available. Cannot use Dominate or Bloodmend.
+- You cannot learn the Blood Magic or Unholy Magic specialties. Cannot use Dominate or Bloodmend.
 - Cannot use spell schools besides Storm and Frost without specialties.
 - Weakness to Light magic and severe weakness to Fire.
   </div>

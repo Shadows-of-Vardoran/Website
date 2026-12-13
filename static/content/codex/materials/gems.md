@@ -17,7 +17,7 @@ Druidic and elemental magic have no gem. Both draw on untyped magic, the kind th
 
 ## One Stone, One School
 
-<span class="text-warm">A gem holds only the magic of its own school.</span> Ask a light mage to pour their magic into a ruby and they will laugh at you, and every apprentice who has tried to fill the wrong stone remembers the afternoon they wasted on it. A mage's own body gives the magic their school's character as it passes through them, so a mage can only ever charge their own school's gem.
+<span class="text-warm">A gem holds only the magic of its own school.</span> A light mage can spend all afternoon trying to charge a ruby with light. At dusk the ruby will still be empty.
 
 Each gem also carries its own school's magic well, much as gold carries magic of every kind. Illusionists set out lines of miststone to pass illusion magic from one place to another, and other schools set their gems inside rituals as stepping stones for their own magic. See [[Meridians]].
 
@@ -25,7 +25,9 @@ Each gem also carries its own school's magic well, much as gold carries magic of
 
 A mage charges a gem by channeling magic into it, slowly, as a rain barrel fills in a light drizzle. A larger or finer stone holds more, which is why jewelers grade stones as flawless, regular, or crude. The work goes far faster at a hotspot, where the magic of one school already lies thick.
 
-Storm and unholy mages can do something no other school can. <span class="text-accent">Where another school's magic already lies thick, a storm or unholy mage can steer it into that school's own gem</span> with no skill in the other school at all. The magic arrives already of its school, so the stone takes it. A magical accumulator does the same work with no mage at hand. It is an unholy device that stands at a hotspot and charges gems of that hotspot's school for as long as it runs.
+At a blood hotspot, a storm or unholy mage can fill that same ruby without knowing any blood magic. The blood magic is already there. The mage guides it into the stone.
+
+<span class="text-accent">Storm and unholy mages can do this wherever enough of the right magic has gathered.</span> A magical accumulator uses unholy magic to keep charging the matching gems at a hotspot even after the mage leaves.
 
 Magic that breaks loose from a failed working is also already of its school, and it will sink into an empty gem of the same school if one is near. Careful ritualists rely on this. See Empty Gems as a Safeguard below.
 

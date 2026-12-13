@@ -1,76 +1,78 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-gray-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-gray-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Shadow magic cannot be practiced together with elemental or druidic magic. Mytts may practice light magic or shadow magic, but not both.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-gray-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-gray-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Shadow magic cannot be practiced together with elemental or druidic magic. Werewolves cannot practice shadow magic. Mytts may practice light magic or shadow magic, but not both.</span></div>
 
-Anyone who has fought with a drawer that swelled in a wet summer knows how a thing can stay itself and still come out wrong. Shadow magic does that on purpose and in any direction. It warps a thing away from what it truly is. Where [[Light Magic|light magic]] pulls a thing back toward its true state, shadow pulls the same rope the other way.
+Wolf kept notes on what happened each time a piece of wood was exposed to the same shadow spell. One piece turned yellow and took on a sweet smell. Others melted into sludge or dissolved into a poisonous mist.
 
-People call it the magic of hiding, because a warped thing can be hard to recognize. The thing has really changed, though, and it sits in plain sight as something else.
+That is the difficulty with shadow magic. <span class="text-accent">A mage can choose the direction of a change, but never quite where it ends.</span>
 
 ## Warping
 
-A shadow mage reaches into a thing and pushes it away from what it was. Wood can come out twisted, brittle, sweet smelling, or poisonous. A blade can come out pitted, a ward unravelled, a door less and less like a door. <span class="text-accent">The change is physical and stays after the mage stops.</span>
+Where [[Light Magic|light]] restores an object to its true state, shadow warps it. A mage can pit a blade or twist the grain of a plank. A door can change so much that someone looking straight at it sees nothing they recognize. This is how shadow earned its reputation as the magic of hiding.
 
-<span class="text-warm">Every warping carries some randomness.</span> An experienced mage can steer the direction a warping takes but can never quite dictate where it ends up, and getting the same result twice takes years of practice. Shadow mages say the work feels like pushing on something that pushes back in a different place each time. What the mage intends still matters, and a clear intent steers a warping, though never all the way. It takes concentration as well. A careful warping needs a few long, steady breaths of attention, which is why it is so rarely done in the middle of a brawl.
+<span class="text-warm">The change is physical and remains after the spell ends.</span> Getting a similar result twice can take years of practice. Even then, a careful attempt takes several steady breaths. Wolf eventually took to teaching the craft as one might teach painting.
 
 Shadow reaches about as far as most spells, a good deal short of a bowshot. The closer the mage stands, the stronger and more precise the warping. At a distance it comes out weaker and wilder.
 
-> "Keep a silver coin in your other hand," old shadow mages tell their students.
+## Flesh, Wood, and Enchantments
 
-## What It Reaches
+Shadow can alter almost any physical material, living or dead. It can also unravel a ward, distort an illusion, or spoil a spell before the caster finishes it. Even a command impressed on a construct or held in scourgestone can change under shadow. See [[Unholy Magic]].
 
-A shadow mage can warp nearly anything that has a body to it, from a plank or a coin to flesh, living or dead. Magic can be warped too, so a shadow mage can warp a spell while it is being cast, an illusion while it holds, or a ward, which usually falls apart. It can even warp the will an unholy mage has stamped onto a construct, and the commands held in scourgestone. See [[Unholy Magic]].
+<span class="text-warm">A person's own will is beyond the mage's reach.</span> So are their memories, thoughts, and perceptions. Shadow can blind someone by injuring the eye. It cannot decide what they believe they see.
 
-<span class="text-warm">Shadow magic cannot touch a person's mind, memory, perception, or will.</span> It can warp the eye itself, which blinds a person the way any wound to the eye would, but it can never change what someone thinks or wants.
+### Gold and Silver
 
-Shadow flows through gold very easily, and the gold tends to warp along the way. <span class="text-warm">Silver cannot be warped at all,</span> and silver between a shadow mage and their target stops the warping, so most armies work silver into their armor.
+Silver stops a warping and cannot itself be warped. This is why so much armor has silver worked into it. Gold conducts shadow readily.
 
-## Useful Warping
+Alina Graves sent shadow through a set of gold chains. What remained was a hard, jagged rock with a foul smell. The silver bars beside the chains were untouched. Many shadow mages keep silver nearby for just this reason.
 
-Warping a material into something useful is the most common work a shadow mage does. A plank can be made lighter, a resin tougher, a dye stranger, and the results are prized by crafters who know what to ask for. The randomness is what makes it hard. One wrong turn and the plank is rotten through. A seed is the hardest of all, and one warped even slightly in the wrong direction is dead.
+## In the Workshop
+
+A carpenter might hire a shadow mage to lighten a plank or toughen a resin. Dyers sometimes want a color nobody else can mix. The risk to the material varies. A plank may come away with a patch of rot, while the slightest change in the wrong direction can kill a seed.
+
+Wolf's notes have their admirers among mages who disagree with nearly everything Wolf taught. They believe enough records will one day yield reliable recipes. To the other camp, a ledger can tell you only what happened last time.
 
 ## Warped Past Return
 
-Light magic can undo a warping by pulling the thing back toward its true state. A warping pushed far enough, though, makes the warped state the thing's new true state. After that there is nothing left for light to pull it back toward, and the change is permanent. Nobody can say exactly where that line falls. It takes a deep warping, and usually a mage who keeps pushing the same change over a long time.
+A light mage can usually undo the damage. Repeated changes in the same direction can go deep enough to give the material a new true state. <span class="text-warm">Once that happens, light can no longer restore the original.</span> Nobody can say exactly when the change takes hold.
 
 ## Shadow and the Body
 
-Shadow magic can wound a body and warp it in harmful ways, from a burn that will not close cleanly to a limb gone hard and grey as a root. It cannot heal anything.
+A burn that refuses to close, a limb hard and gray as a root. Shadow can inflict wounds no surgeon has seen before. It cannot heal them.
 
-Shadow mages warp their own bodies more often than outsiders would like. Small changes are common, a streak of hair gone white, skin gone faintly grey, eyes that catch the light oddly. Larger ones are dangerous. A warping that goes the wrong way can leave the changed part unable to live.
+Shadow mages are fond of experimenting on themselves. Most settle for a streak of white hair, a gray cast to the skin, or eyes that catch the light oddly. A more ambitious change can kill the tissue it affects.
 
-The safest way to warp anything, a body above all, is beside a light mage. When a warping goes the wrong way, light pulls it back and the shadow mage tries again, and step by step the two of them fine-tune the result. This only works while the warping is still short of becoming the thing's new true state.
+For delicate work it pays to have a light mage within reach. If the result disappoints, the light mage restores the original and the two try again. Each attempt carries the risk of going too far.
 
 Vampires are already warped away from their true state. Shadow magic only warps them further and never strengthens or heals them, though a Vampire shadow mage can make the same small changes to their own looks as anyone else.
 
 ## Manifested Darkness
 
-When shadow magic takes a visible form, it takes the form of darkness. <span class="text-accent">It is pitch black and solid enough to grip and to strike with,</span> and it lasts only while the mage keeps channeling it.
+A shadow mage can also give darkness a solid form. It is pitch black, strong enough to grip, and <span class="text-warm">lasts only while the mage channels it</span>.
 
-A shadow mage can raise it as a screen that nothing can see through, or wrap it around a person to hold them. Whoever is wrapped in it is blind inside it, unless the mage leaves tiny holes in it on purpose. A mage can also throw it like a black cloth over an object or over themselves. The thing underneath stays exactly as it was. In daylight a shape of perfect black draws every eye in the street, but at night it serves as well as the darkest clothes, which is how many shadow mages get about after dark.
+A screen of darkness blocks sight completely. A prisoner wrapped in it sees nothing unless the mage leaves openings for the eyes. The same darkness can cover an object or hang from the mage's shoulders like a cloak. In daylight a patch of perfect black draws every eye in the street. At night it serves as well as dark clothes.
 
 ## In a Fight
 
-Most shadow mages fight with manifested darkness, striking with it like a club, binding an enemy's arms, or throwing up a screen to break someone's line of sight. Warping an enemy's flesh, sword, or armor mid-fight is possible, but it takes a precision few can manage with steel flying at them, and silver worked into the armor stops it outright. Most shadow mages trust the darkness while the fight lasts.
+Darkness makes a serviceable club, a binding for an enemy's arms, or a screen to break a line of sight. Few mages can manage the concentration needed to warp flesh or armor in a brawl. A silver lining can spoil the attempt altogether.
 
 ## Obsidian and Stygian Shards
 
-Shadow mages who expect heavy work carry charged obsidian. Obsidian is the gem of the school and holds no other kind of magic, and a mage can draw on it for workings bigger than they could manage on their own. See [[Gems]].
+Charged obsidian holds only shadow magic. A mage can draw on several stones for a spell beyond their own strength. See [[Gems]].
 
-Stygian shards are shadow magic itself in crystal form. They form during the rituals that [[Noctum]] performs. Since a shard already is shadow magic, nothing more can be stored in it.
+The Stygian shards left by the rituals of [[Noctum]] are solid shadow magic. They have no room to store anything else.
 
-A patient shadow mage can also draw shadow magic out of charged obsidian, or out of a place where it gathers thickly, and add it to a working already in place. A ward with shadow woven into it can be made stronger this way over time.
+Given time, a mage can strengthen an existing ward by feeding its shadow from charged obsidian or from a place rich in shadow magic.
 
-## Comfort With the Hidden
+## A Taste for Secrets
 
-The strength of a shadow mage depends on how comfortable they are with what is hidden and unclear. A practitioner who needs to see everything exactly as it is will find the school slipping away from them. Shadow mages tend to be people at ease with secrets and with not knowing, at home in the gap between how things seem and how they are.
+The need to know exactly how a spell will turn out makes shadow difficult to practice. Mages who are comfortable with uncertainty have an easier time of it. Even they know some truths about themselves that they cannot put aside, and that knowledge sets a limit on their power.
 
-However comfortable a person grows with secrets, they always keep some knowledge of what they truly are, and that is where every shadow mage's strength levels off.
-
-## What Is Argued
+## Dracula's Magic
 
 Every shadow mage eventually meets someone who calls it Dracula's magic, and the argument usually goes downhill from there.
 
-### Art or Recipe
+### Dracula's Campaign
 
-Shadow mages disagree among themselves about the randomness. One camp keeps careful records of every warping, sure that enough notes will one day turn shadow into a set of recipes. The other camp holds that shadow is an art, closer to mixing colors than to following instructions, and that the records will only ever describe what happened last time.
+Dracula emerged in 1256-AF and spent years gathering power. In 1264-AF he began his campaign of slaughter and conquest with a power beyond blood magic, one that would later be called shadow magic. Shadow was the second magic the world had ever seen, after blood. No army could stop him until the Church of Luminance answered with light.
 
 ### Within the Legion of Noctum
 
@@ -80,19 +82,7 @@ The Legion of Noctum holds that shadow magic still belongs to Dracula, who was t
 
 Ordinary people remember what Dracula did with shadow, and plenty of them hang a silver charm over the door against it. A shadow mage new to a town often keeps quiet about their craft until people know them.
 
-## Known Uses in History
-
-### Dracula's Campaign
-
-Dracula emerged in 1256 AF and spent years gathering power. In 1264 AF he began his campaign of slaughter and conquest with a power beyond blood magic, one that would later be called shadow magic. Shadow was the second magic the world had ever seen, after blood. No army could stop him until the Church of Luminance answered with light.
-
-### Shadow as Art
-
-Wolf warped wood of many kinds and recorded what happened. The same working gave different results each time. The wood dissolved into a toxic mist, turned yellow and sweet smelling, melted into goop, or came out twisted. Wolf came to think of shadow as more like painting than baking, and later taught that view to others.
-
-### Gold and Silver
-
-When Alina Graves sent shadow through a set of gold chains, it moved through them easily. The gold warped into a hard, jagged, foul smelling rock that was no longer gold at all. The silver bars beside the chains were untouched, because silver burned the shadow away before it reached them. Many shadow mages now keep silver close as a safety measure.
+## Shadow in Vardoran
 
 ### A Cage of Thorns
 
@@ -100,36 +90,39 @@ Wolf and a druid set out to grow a cage that could hold a wisp. Their first atte
 
 ### The Ward on Dracula's Door
 
-The ward on the door of Dracula's castle was mostly blood magic with a layer of shadow that hardened when struck. Valenthia Du Angelus planned the breach, and shadow mages led by Amarilis pulled the hardened shadow aside with hundreds of charged obsidian. Frost mages drained it away, chaos mages pierced the weak point, and storm mages guided the work until the ward came open.
+The ward on Dracula's castle door was mostly blood magic. Its outer layer of shadow hardened under a blow. Valenthia Du Angelus planned the breach. Under Amarilis, shadow mages drew on hundreds of charged pieces of obsidian to pull the layer aside. Frost mages drained it and chaos mages pierced the weak point the storm mages had found.
 
-## Rules at a Glance, OOC
+## Roleplay Rules, OOC
 
-<span class="text-warm">If this page says shadow magic can do it, you can RP it.</span> You do not need a ticket. Everything described above, from warping a plank to binding someone in darkness, is yours to use. Warping your own belongings is ordinary work, and the change stays. "Permanent" in the ticket list means pushed so far that light can no longer undo it. An experiment means trying to discover something about shadow that this page does not tell you. Play it with confidence.
+<span class="text-warm">You can warp your belongings without a ticket, even when the change lasts.</span> You can also make small, harmless changes to your skin, hair, or eyes. If you want a change that light cannot undo, open a ticket first.
 
-### Who Decides a Warping
+### Who Chooses the Result
 
-Every warping has some randomness. When you warp your own things, you choose how it turns out. When you warp another player's character or their belongings, that player chooses the result. Large warpings, such as a building, a whole body, or anything meant to last past light's reach, are decided by staff through a ticket.
+Allow for chance whenever you play out a warping. You choose the result for your own belongings. The other player chooses the result for their character or equipment. Staff decide the outcome of major changes, such as warping a building or an entire body.
 
-### Respect Other Players
+### Consent
 
-Get consent before you use shadow magic on another player's character, as with any magic. This includes wounding, disfiguring, or warping their body, blinding them, binding them in darkness, and warping their gear.
+Get consent before you use shadow magic on another player's character or gear. This includes injuries, blindness, and binding someone in darkness. If you intend to leave a lasting change to their body, you also need a ticket.
 
 ### When to Open a Ticket
 
-Open a ticket when you want to do any of these.
+Open a ticket before you do any of the following.
 
-- Push past what this page describes, or try an edge case that the page does not cover.
-- Run an experiment and get guidance on how it turns out.
-- Do something with a big impact, such as warping a building or a whole stretch of land.
-- Push a warping past the point where light can undo it, or run a ritual with lasting results.
-- Warp your own body in any way bigger than small, harmless changes to skin, hair, or eyes.
-- Touch anything in the restricted categories on the [RP Limitations](/codex?page=systems/rp-limitations) page.
+- Test a new property of shadow magic.
+- Run an experiment that needs a ruling from staff.
+- Warp a building, a stretch of land, or another target of similar size.
+- Warp something beyond the point where light can restore it.
+- Make a lasting change to another player's character.
+- Perform a ritual with lasting results.
+- Change your own body beyond minor cosmetic changes to your skin, hair, or eyes.
+
+For restricted projects, speak to staff first. A ticket cannot override the bans in [RP Limitations](/codex?page=systems/rp-limitations).
 
 ### Hard Limits
 
 - Shadow magic cannot make anything invisible. Manifested darkness is a visible black shape. At night it can help you go unseen, the way dark clothes would.
 - Shadow magic cannot create anything new or heal anything.
-- Shadow magic cannot touch a mind, a memory, perception, or will. Physically warping an eye is a wound.
+- You cannot change a person's mind, memory, perception, or will. You can alter a magical command.
 - You can steer a warping but never fully control it.
 - Silver cannot be warped, and silver between you and your target stops a warping.
 - Manifested darkness lasts only while you channel it.
@@ -138,8 +131,8 @@ Open a ticket when you want to do any of these.
 
 ### With Other Schools
 
-- <span class="text-accent">Illusion</span> and shadow together are one of the most powerful pairings for discovery. An illusion mage imagines a thing and a shadow mage warps it into a shape neither could have imagined alone, so the pair are often used to find out what a thing could become. The result stays an illusion and fades. See [[Illusion Magic]].
-- <span class="text-accent">Light</span> is the pair of shadow. The two cancel when put against each other, and the stronger working wins. See [[Light Magic]] and [[Paired Schools]].
+- You can warp an [[Illusion Magic|illusion]] to explore unfamiliar shapes. The result fades with the illusion.
+- [[Light Magic]] opposes shadow. Compare specialty ranks as described in [[Paired Schools]].
 
 ## Practicing Shadow Magic
 

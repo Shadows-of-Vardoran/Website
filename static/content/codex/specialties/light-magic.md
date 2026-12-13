@@ -1,4 +1,4 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-yellow-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-yellow-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Incompatible with Elemental and Druidic magic.<br>Mytts may take either Light or Shadow magic, but not both.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-yellow-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-yellow-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Werewolves cannot learn light magic. You cannot practice it alongside elemental or druidic magic.<br>Mytts may take either Light or Shadow magic, but not both.</span></div>
 
 Light magic is the school of truth. It reveals and restores the true state of
 things, and those two functions are the same thing seen from different angles.

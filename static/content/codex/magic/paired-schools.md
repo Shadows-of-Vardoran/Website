@@ -1,111 +1,123 @@
-Press your palms together and push as hard as you can. If your arms are matched, the hands hold still. If one arm is stronger, the hands slowly give way toward the weaker side. Teachers of magic like to start with that small exercise, because the ten schools come in five pairs that behave a great deal like two hands of one body. <span class="text-accent">Two schools are a pair when both deal with one idea of the world, such as perception or mortality, each in its own way.</span> Like two hands, a pair can share one load, and some pairs can also press against each other until the stronger wins.
+Ask a Mytt which three schools they know and you can predict part of the answer. One will be storm or frost, another light or shadow, and the last illusion or chaos.
 
-## Five Pairs
+Mages had noticed affinities between their schools long before anyone thought to study the Mytts. Here, for the first time, was a pattern that held for every individual on record.
 
-Scholars name each pair after the idea its two schools share.
+## The Five Pairs
 
-- The <span class="text-accent">Perception Pair</span>, light and shadow.
-- The <span class="text-accent">Flux Pair</span>, storm and frost.
-- The <span class="text-accent">Creation Pair</span>, illusion and chaos.
-- The <span class="text-accent">Mortality Pair</span>, blood and unholy.
-- The <span class="text-accent">Nature Pair</span>, druidic and elemental.
+Each pair shares a subject. What the two schools do with it can be very different.
 
-Ordinary people seldom bother with the names. A farmer who has seen a storm mage and a frost mage work the same fair will tell you only that the two seem made for each other, and that is close enough.
+- <span class="text-accent">Perception.</span> Light restores the true state of a body or object. Shadow warps it.
+- <span class="text-accent">Flux.</span> Storm gathers energy. Frost draws it away.
+- <span class="text-accent">Creation.</span> Illusion gives an idea physical form. Chaos erases.
+- <span class="text-accent">Mortality.</span> Blood moves life force. Unholy magic carries out the caster's commands.
+- <span class="text-accent">Nature.</span> Druids guide living growth and decay. Elementalists move the elements.
 
-## Pressing Against Each Other
+## When Spells Meet
 
-Mages of a pair who turn their crafts on each other's work are pressing palm to palm. For light and shadow, storm and frost, and illusion and chaos, <span class="text-warm">the two workings cancel, and the stronger one wins but comes out weaker by whatever the other cancelled.</span> When a light mage holds out against a warping, the thing ends up only part of the way to what the shadow mage wanted. <span class="text-warm">The Mortality and Nature pairs never cancel,</span> because their two schools act on different parts of the idea they share.
+Set a light mage and a shadow mage to work on the same straight plank. One tries to twist it. The other tries to keep it straight. For a moment the wood seems to flicker between two shapes. If the shadow mage has the advantage, the plank bends, but far less than it would have bent without opposition.
 
-People who have stood near two paired mages pushing at one another describe a feeling of being caught between two winds, though the air itself barely moves. Hair lifts and settles. A dog in the room will usually leave it.
+<span class="text-accent">Light and shadow, storm and frost, and illusion and chaos can counter each other directly.</span> The weaker spell takes some of the strength out of the stronger one. <span class="text-warm">The Mortality and Nature pairs never cancel each other.</span>
 
-The same two schools can just as easily work together, and paired mages often do. Pressing against each other is a choice, and most mages make it only in a fight or a quarrel. Schools from different pairs can still undo each other's work in the ways their own pages describe, such as chaos erasing a spell or frost draining one.
+People caught between opposing spells describe the sensation of standing in two winds at once, even in a closed room.
 
-> "Palm to palm, the stronger hand wins," mages say, usually to a student who has just lost a contest of that kind.
+Opposition is a choice. A shadow mage working on their own body has good reason to keep a light mage close at hand. Even schools from different pairs can interfere with one another. Chaos can erase a spell and frost can drain it.
 
 ## The Perception Pair
 
-Light and shadow both work on what a thing truly is. A light mage pulls a thing toward its true state, which is how light heals a wound and makes a hidden thing plain. A shadow mage pulls it away, and the thing warps or rots. See [[Light Magic]] and [[Shadow Magic]].
+[[Light Magic|Light]] draws a body or an object back toward its true state. [[Shadow Magic|Shadow]] draws it away. Light can mend a wound or restore faded writing. It will do nothing to reveal a perfectly sound door hidden behind a tapestry.
 
-If a shadow mage warps a plank while a light mage holds it straight, the plank bends only as far as the shadow mage is stronger. Those who have watched it say the plank seems to flicker between two shapes, as if the eye cannot decide what it is looking at. A light mage can also undo a warping afterward, until the warped state has become the thing's new true state. That takes a deep warping, usually pushed the same way over a long time, and nobody can say exactly where the line falls. For that reason, shadow mages who warp their own bodies like to keep a light mage close.
+A light mage can straighten the plank even after the shadow mage has gone home. The difficulty comes if someone keeps twisting the wood the same way over a long period. A deep enough change can become the new true state of the wood. From then on, light will faithfully preserve the bend.
 
 ## The Flux Pair
 
-Leave a kettle off the fire and it cools until it matches the kitchen. Warmth and motion everywhere spread and thin out in the same way, and storm and frost both work against it. A storm mage gathers them into one place and holds them there, and a frost mage draws them out of a place the world keeps trying to fill. See [[Storm Magic]] and [[Frost Magic]].
+Leave a kettle off the fire and it cools until it matches the kitchen. Warmth and motion tend to spread. [[Storm Magic|Storm]] gathers that energy into one place and holds it there. [[Frost Magic|Frost]] draws it out of a place the world keeps trying to fill.
 
-Put against each other, the two cancel. Frost can drain a gathering while the storm mage is still building it. Storm can refill a cold place just as quickly. Engineers count on this, and they often call in frost to deaden a storm-driven device before anyone opens it up. A candle between two such mages gutters, flares, and gutters again.
+A frost mage can drain energy as fast as a storm mage gathers it. A storm mage can replenish the warmth leaving a room. A candle between the two gutters, flares, and gutters again.
 
-Storm and frost can also work side by side in one working, each doing its own part, so that their effects help each other.
+Engineers put this to good use. Before opening a device that runs on storm magic, they often have a frost mage drain the stored power.
 
 ## The Creation Pair
 
-Illusion brings into being what the mage imagines, and chaos erases what it touches. <span class="text-accent">Both schools depend on how well the mage understands the thing in front of them.</span> An illusion is only as good as the illusionist's grasp of the thing they make, and a chaos mage who does not know exactly what is in front of them erases whatever is there instead of what they meant. Scholars call this the most demanding of the pairs. See [[Illusion Magic]] and [[Chaos Magic]].
+A weed in a flowerbed presents much the same difficulty to an illusionist as to a chaos mage. Neither can see where the roots end. An illusionist may give the weed too few roots. A chaos mage may take half the flowerbed with it.
 
-Chaos erases an illusion as readily as anything else. While both mages are at work, though, an illusionist can push back and hold a thing in place against an erasure still under way. Understanding decides what each of them can make or erase, but a contest like this goes to whichever mage has more strength and stamina to put behind it. Watchers say the edge of the thing frays and knits, frays and knits. <span class="text-warm">Once an erasure is finished, nothing brings back what it took.</span> An illusionist can still make a likeness of the lost thing, but it vanishes when they stop holding it, as any illusion does.
+Both [[Illusion Magic|illusion]] and [[Chaos Magic|chaos]] demand a close knowledge of the subject. Many scholars consider this the most difficult pair to master.
 
-> "Hold it while it is still there," illusionists say of chaos.
+Chaos can erase an illusion. While the erasure is in progress, an illusionist can hold the subject together against it. Witnesses describe an edge that frays and knits, frays and knits. Once the erasure is complete, even the finest illusionist can offer only a likeness. It will vanish when the magic runs out.
 
 ## The Mortality Pair
 
-Every living person is two things at once, a body kept alive by life force and a will that drives it. Blood magic works on the first and moves life force from one living body into another. Unholy magic is the craft of the second. The mage sets their own will into magic and makes it carry out what they want, most famously to raise the dead. Physicians and priests have described a person in these two halves for a long time. See [[Blood Magic]] and [[Unholy Magic]].
+Physicians and priests have long described a person in two parts. There is the life that sustains the body and the will that directs it.
 
-Blood and unholy work on different halves of a person and never cancel each other. In practice they work well side by side, each reaching a part of a person that the other leaves alone. <span class="text-warm">Only Vampires can practice both,</span> because only Vampires can channel blood magic. Vampires who learn unholy magic tend to speak of it as the other half of the craft they already have.
+[[Blood Magic]] moves life force between living bodies. An [[Unholy Magic|unholy mage]] impresses their own will on magic. The body that gets up and walks at their command can be centuries dead.
+
+The two schools have no common hold on a body through which to oppose each other. Only Vampires can channel both. Many who learn unholy magic speak of it as the other half of a craft they have known all their lives.
 
 ## The Nature Pair
 
-Druids and elementalists both work with the world as it already is. A druid guides living things through growth and decay. An elementalist moves fire, water, earth, wind, and lightning, the things that were never alive. Both draw on untyped magic, which belongs to no single school, so neither craft has a gem of its own. See [[Druidic Magic]], [[Elemental Magic]], and [[Gems]].
+Watch a druid and an elementalist work the same field. One coaxes the roots deeper while the other loosens the soil. Neither disturbs the other's spell.
 
-The two schools leave each other's work alone, so a druid and an elementalist can work the same field together, one coaxing the roots while the other turns the soil. The paths that each wears into a person's [[Meridians|meridians]] sit easily side by side, and just as easily beside storm, frost, blood, and unholy. <span class="text-warm">Light, shadow, illusion, and chaos need paths that fit with neither, so a druid or elementalist cannot practice any of those four.</span> One who wants them must first set their own craft aside.
+[[Druidic Magic]] governs living growth and decay. [[Elemental Magic]] moves fire, water, earth, wind, and lightning. Both draw on magic that belongs to no particular school. Neither has a gem of its own. See [[Gems]].
+
+The patterns these schools leave in a mage's [[Meridians|meridians]] fit together and alongside storm, frost, blood, and unholy magic. They cannot coexist with the patterns needed for light, shadow, illusion, or chaos. Switching between those groups takes several months away from the old practice.
 
 ## Learning Both
 
-Anyone whose race can learn both schools of a pair may learn both, and each school's page says who can learn it. How rare it is to master both depends on the pair, and not always for the same reason.
+If your race permits both schools, you can study them together. Few people master both, for reasons that vary considerably from one pair to the next.
 
 Mastering light and shadow together is rare, and the mix is frowned on, nowhere more than in the Church of Luminance. The few who master both tell a different story from the one the Church tells. They say the two crafts ask for much the same frame of mind, that learning the second comes easier than anyone expects, and that there is a harmony between them that most light mages refuse to see. See [[Church of Luminance]].
 
-Years of storm work teach a mage to answer every problem by adding more, and years of frost teach them to take away, so a mage who keeps both must keep catching their own hands. I once met a Human who works storm and frost both, and she spoke about it the way people speak of keeping two dogs that hate each other. Illusion and chaos both need a deep understanding of the world, but an illusionist spends years imagining things into being, and a chaos mage spends them noting exactly what is. Holding both habits in one mind is rarer still.
+One Human told me that practicing both storm and frost was like keeping two dogs that hated each other. Years of storm work had taught her to answer every difficulty by adding more power. With frost she had to learn when to draw it away.
 
-<span class="text-accent">A Mytt has three schools, one from each of the Perception, Flux, and Creation pairs, and never both schools of a pair.</span> Every Mytt on record follows the pattern, and the scholars who studied them used it to draw the pairs more clearly than anyone had before. See [[Mytt]].
+An illusionist spends years picturing what might be there. A chaos mage must account for exactly what is there. Few can keep both habits.
 
-## What Is Argued
+## Different Ways to Explain the Pairs
 
-The pairs were noticed before anyone thought to explain them, first in which mages worked well together and later in Mytts, and the explanations still disagree.
+### A Dispute Among Philosophers
 
-### Among Natural Philosophers
+The oldest explanation likens a pair to two faces of a coin. Turn one face up and the other must go down. It suits light and shadow beautifully. It leaves two whole pairs unexplained.
 
-The older view is that each pair is one quality of the world pulled in two directions, heads and tails of a single coin, and that paired schools cancel because they pull against each other. It fits light and shadow neatly. It has far more trouble with blood and unholy, or with druidic and elemental magic, which share an idea and still never cancel. A younger group holds that sharing an idea is not enough, and that two schools cancel only when they push one and the same thing in two directions. Blood and unholy act on different halves of a person, they say, and druids and elementalists act on different kinds of matter, so the two never meet head on. Over dinner, the older philosophers answer that this only gives the puzzle a new name.
+Younger philosophers argue that two spells can cancel only if they act on the same subject in opposite ways. A root and the soil around it are separate subjects. So are life force and will. Over dinner, the older philosophers answer that this only gives the puzzle a new name.
 
 ### In Hafjallheim
 
-The Faith of Shifting Eons saw storm and frost as a pair long before any scholar named one. The <span class="text-accent">Storm Speaker</span> stirs the world into action and the <span class="text-accent">Frost Father</span> blankets it for rest, and the faithful hold that a world given only one of them would either storm forever or freeze in place. Many of them see the other pairs as the same two gods wearing different faces. The faith allows a person to lean toward one god, so long as their life comes full circle in the end, and a few storm mages there take up a little frost in old age for that reason. See [[Faith of Shifting Eons]].
+In Hafjallheim, the faithful paired storm with frost long before scholars gave the pair a name. The <span class="text-accent">Storm Speaker</span> stirs the world into action and the <span class="text-accent">Frost Father</span> blankets it for rest. Many see the other pairs as the same two gods wearing different faces.
+
+The [[Faith of Shifting Eons]] allows a person to favor one god so long as their life comes full circle. That is why a few storm mages in Hafjallheim take up frost in their old age.
 
 ### Among the Drift
 
-Followers of the Drift hold that everything is always becoming something else, and that no thing has a true state to return to. The Perception Pair as scholars describe it makes little sense to them. A Drift teacher asked about light mages will usually smile and call them shadow mages with a better memory. In their eyes light only drags a thing back toward what it used to be, and that is one more kind of drift. See [[The Drift]].
+Followers of the Drift hold that everything is always becoming something else. To them there is no true state to return to. A Drift teacher asked about light mages will usually smile and call them shadow mages with a better memory. See [[The Drift]].
 
-## Rules at a Glance, OOC
+## Roleplay Rules, OOC
 
-<span class="text-warm">If this page says paired schools can do it, you can RP it.</span> You do not need a ticket. Cancelling another mage's working with its pair, in a duel or anywhere else, and learning both schools of a pair when your race can learn them, are yours to use. Play it with confidence.
+<span class="text-warm">You can learn both schools of a pair if your race allows it.</span> You can also oppose another spell with its pair without a ticket in ordinary play. For large effects, see the ticket rules below.
 
-### Respect Other Players
+### Consent and Contests
 
-Cancelling another player's working is using magic on their character, so get their consent first, as with any magic. When two players' workings cancel, the stronger one wins. Compare your ranks in the two specialties, and the higher rank is stronger, so a Proficient (2) storm mage cannot stand against a Seasoned (3) frost mage. If your ranks are the same, agree between you which one wins. If you cannot agree, open a ticket.
+Get the other player's consent before you counter their spell. For the three pairs that can cancel each other, compare your specialty ranks.
+
+- The higher rank wins. A Seasoned frost mage, rank 3, beats a Proficient storm mage, rank 2.
+- Reduce the winning spell's effect to account for the weaker spell.
+- If your ranks match, agree on the outcome together. If you cannot agree, open a ticket.
 
 ### When to Open a Ticket
 
-Open a ticket when you want to do any of these.
+Open a ticket before you do any of the following.
 
-- Push past what this page describes, or try an edge case that the page does not cover.
-- Run an experiment and get guidance on how it turns out.
-- Do something with a big impact, such as cancelling a large ward or a ritual worked by many mages.
-- Make something permanent, or run a ritual with lasting results.
-- Touch anything in the restricted categories on the [RP Limitations](/codex?page=systems/rp-limitations) page.
+- Test a new way for two schools to interact that the rules here do not cover.
+- Run an experiment that needs a ruling from staff.
+- Cancel a large ward, a ritual involving many mages, or a spell of similar scale.
+- Create a permanent magical effect.
+- Perform a ritual with lasting results.
+
+For restricted projects, speak to staff first. A ticket cannot override the bans in [RP Limitations](/codex?page=systems/rp-limitations).
 
 ### Hard Limits
 
-- Light and shadow, storm and frost, and illusion and chaos cancel when they are put against each other. The stronger working wins, and it comes out weaker by whatever the other cancelled.
-- Blood and unholy never cancel each other. Druidic and elemental never cancel each other.
-- An illusionist can hold a thing against an erasure only while the erasure is under way. A finished erasure is permanent.
-- Light cannot undo a warping that has become the thing's new true state.
+- Only light and shadow, storm and frost, and illusion and chaos can cancel each other as pairs.
+- Blood and unholy never cancel each other. Neither do druidic and elemental magic.
+- You can use illusion to resist an erasure in progress. Once the erasure is complete, it is permanent.
+- Light cannot reverse a change once the warped form becomes the new true state.
 - A Mytt has three schools, one from each of the Perception, Flux, and Creation pairs, and never both schools of a pair.
 - Only Vampires can practice both blood and unholy magic.
 - A person who practices druidic or elemental magic cannot also practice light, shadow, illusion, or chaos.

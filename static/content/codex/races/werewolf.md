@@ -1,4 +1,4 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-orange-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-orange-500 block mb-1">Restricted Magic Schools</span><span class="text-base text-tprimary-50">Werewolves cannot use blood, unholy, illusion, chaos, light, or shadow magic.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-orange-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-orange-500 block mb-1">Restricted Magic Schools</span><span class="text-base text-tprimary-50">Werewolves cannot channel blood, unholy, illusion, chaos, light, or shadow magic.</span></div>
 
 ## Overview
 
@@ -27,7 +27,7 @@
     <span class="font-cinzel text-xs uppercase tracking-wider text-tprimary-500 block mb-2">Restrictions</span>
 - Cannot use horses.
 - Cannot shapeshift into a frog, rat, or bat.
-- Cannot use chaos, illusion, shadow, light, blood, or unholy schools of magic.
+- You can channel only storm, frost, elemental, and druidic magic.
   </div>
   <div class="p-4 rounded bg-background-800/60 border border-tprimary-900/30">
     <span class="font-cinzel text-xs uppercase tracking-wider text-tprimary-500 block mb-2">Benefits</span>

@@ -1,4 +1,4 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-green-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-green-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Only vampires and humans can use unholy magic.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-green-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-green-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Only Vampires and Humans can channel unholy magic. Anyone can use a ritual or device that channels it for them.</span></div>
 
 Unholy magic is the school of will and intent. Where other schools manipulate
 forces or substances, unholy magic imposes the practitioner's purpose directly

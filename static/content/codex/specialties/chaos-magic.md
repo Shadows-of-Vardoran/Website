@@ -1,4 +1,4 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-purple-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-purple-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Incompatible with Elemental and Druidic magic.<br>Mytts may take either Chaos or Illusion magic, but not both.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-purple-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-purple-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Werewolves cannot learn chaos magic. You cannot practice it alongside elemental or druidic magic.<br>Mytts may take either Chaos or Illusion magic, but not both.</span></div>
 
 Chaos magic is the school of unmaking. Its operative effect is erasure. Things
 subject to chaos magic stop existing entirely, with no residue or remnant left

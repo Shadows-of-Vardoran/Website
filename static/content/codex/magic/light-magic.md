@@ -1,197 +1,162 @@
 <div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-yellow-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-yellow-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Light magic cannot be practiced together with elemental or druidic magic. Mytts may practice light or shadow magic, but not both. Werewolves cannot practice light magic.</span></div>
 
-Anyone who has had a shoulder put back into its socket knows the moment that light magic is built around, the sudden rightness when something returns to where it belongs. It restores things to their true state. People often say it reveals the truth, and in a sense it does, because once a thing is pulled back to what it really is, anyone can see what that is.
+The last crack in the vase closes with a faint ringing, like a wet finger drawn around the rim of a glass. That sound generally marks the end of an apprentice's first lesson in light magic. The second begins when the teacher takes away most of the pieces.
 
 ## The True State
 
-Every light working rests on one idea, the true state of a thing. <span class="text-accent">The true state is what a thing actually is when nothing has damaged, warped, or corrupted it.</span>
+A broken vase is still a vase. Under the warm glow of a light spell, the pieces creep toward one another until the edges meet. Even a missing chip needn't trouble the apprentice. Enough of the rim survives to show where the curve ought to go.
 
-Apprentices are usually taught with a vase. Once a vase breaks, its pieces are out of their true state, which is to be a whole vase. A light mage can pull them back together, while the magic pushes every piece toward what it really is. The edges creep toward each other under a pale, warm glow, and the last crack closes with a faint ringing, like a wet finger run around the rim of a glass.
+Leave the apprentice a single shard and the best you can hope for is a rather fine shard.
 
-## Filling the Gap
+Light draws an object or a living body toward its <span class="text-accent">true state</span>, the form it would have without damage or corruption. <span class="text-warm">Enough of that form must survive to guide the repair.</span> Restorers reckon they need a good deal more than half, though nobody has found an exact measure.
 
-Light magic can even fill in a small part that is missing. If a vase loses a chip that is never found, light can still make it whole. Most of the vase is still there, and what remains shows what belongs in the gap. Light closes a wound in the same way.
+## What Survives
 
-A single shard from that vase is another matter. A shard on its own has the true state of a shard, with no whole vase in it for the light to find. <span class="text-warm">Light magic can only fill a gap when most of the true state is still there to guide it.</span>
+Time matters surprisingly little. A vase broken ten years ago mends as readily as one dropped this morning. Scholars have gathered pieces of ancient stone tablets and restored whole passages of weathered script. Grind the tablet to dust and light will find only dust.
 
-No master can name an exact amount. Most of the thing must be there, a good deal more than half of it. A vase missing a few chips can be restored, and a handful of shards can only be restored into a handful of better shards.
-
-> "Bring all the pieces," restorers say.
-
-## Too Broken to Restore
-
-There is a point past which a thing has been broken or changed so much that its true state is gone. Grind an old stone tablet to dust and what you have is dust, with nothing of the tablet left for light to pull back toward.
-
-Short of that point, the age of the damage makes no difference. A vase that broke ten years ago comes back as easily as one that broke this morning, as long as enough of it remains, and scholars have gathered the scattered pieces of ancient tablets and restored them whole. Slow wear works the same way. A stone tablet whose carved runes have weathered away little by little, until nobody can read them, can be restored with every rune intact.
+A light mage in Vardoran once restored a brick more than three hundred years old to its original condition. I am rather more impressed by what the same mage did for a wounded woman. A beam fine enough to follow the tears in her clothes mended the fabric without touching the injured skin beneath.
 
 ## Change Over Time
 
-Living things change all the time. A body is never quite the same from one moment to the next, so its true state moves with it, and natural change is part of what a living thing is.
+I once asked a light healer to do something about my knees, and she told me, kindly, that my knees were exactly as they ought to be.
 
-That is why light magic cannot make an old person young. Age belongs to the body as much as its height does. I once asked a light healer to do something about my knees, and she told me, kindly, that my knees were exactly as they ought to be.
+A living body changes as it grows old. Light can heal an injury at any age, but it cannot give you back your youth. Even an old scar may have become part of you. A recent or unusual scar sometimes yields to treatment.
 
-Food can be pulled back from rot, though only so far. A cut of meat or a picked apple was never going to live again, and its true state is just fresh food, so food that has just started to turn can be saved. Food that has rotted into a puddle of goop is past help. An old scar has usually become part of the body over the years and stays, but a recent or unusual scar may still respond.
+Light can save an apple or a cut of meat just as it begins to spoil. Once the flesh has rotted away, there is too little left to restore.
 
-Rust is harder to judge. Light magic may be able to clear rust from iron, but the line between damage and ordinary change is often unclear, and the mage has to see clearly which side of it the rust falls on.
+Opinions differ on whether rust counts as damage or simply as part of the iron's age. A mage who cannot tell may find the rust stubbornly in place.
 
 > "Age is not a wound," light mages say.
 
-## Things That Were Made
+## The Maker's Hand
 
-A crafted thing has a true state of its own. A sword's true state is to be a sword, whatever ore it came from, so light will mend a notched blade and leave it a blade. Changes that people make on purpose work the same way. A tattoo, a surgery, or a prosthetic becomes part of what a thing is, and light leaves it in place.
+Light will take a nick out of a sword without turning the blade back into ore. Deliberate changes to a body can belong there too. A tattoo stays, as do a prosthesis and the work of a surgeon.
 
-There is one known exception. Quartz is the gem of light magic, and glass made from quartz keeps some of that tie to light, so light magic can pull quartz glass back toward quartz crystal. No other crafted material is made from a gem in this way.
+Quartz glass is the one known exception among crafted materials. A light mage can draw it back into crystal. Most light mages carry a piece of quartz because it stores light magic alone. Some bond between the stone and the light seems to survive the furnace. See [[Gems]].
 
-## What Light Touches
+## What Light Reveals
 
-Light mages mend far more than pottery. Their magic works on objects, on bodies, and on whatever those are made of, and it works on magic itself, so a light mage can mend a spell or a ward as readily as a jug.
+An old inscription can return if enough of the strokes survive beneath the stains and wear. A message erased completely is lost. Invisible ink stays invisible. That is what the ink is for.
 
-<span class="text-warm">Light magic does not act on minds, ideas, or concepts.</span> It cannot reach into a person's thoughts or restore an idea, and it cannot act on will, even the will that drives something animated. A lie is no more physical than an idea, so light can neither tell when a person is lying nor make them tell the truth.
+Light can restore the shape of a door that shadow magic has disguised. It cannot find a door merely hidden from view.
 
-## Hidden Things
-
-Light only restores, and so a thing that is merely out of sight remains hidden. A hidden door stays hidden unless being hidden is somehow a departure from its true state. Invisible ink stays just as invisible. Being invisible is what the ink is for.
-
-Writing is a finer case. Old writing that has faded or been blotted out over many years may come back if enough of it remains, while a note that someone wrote and then erased completely is gone for good.
+<span class="text-warm">Light cannot tell you when someone lies or compel them to speak the truth.</span> Thoughts, ideas, memories, and will are beyond its reach. A light mage can mend the bones of an animated skeleton without disturbing the command that keeps it on its feet. A damaged spell or ward can itself be the subject of a repair.
 
 ## Healing
 
-A light mage who heals pushes the body back toward the state it was in before an injury changed it. To the patient it feels natural, and a healed arm is that person's own arm again, shaped by the body's own past rather than by the healer's idea of an arm.
+Patients sometimes say that being healed by light feels like being remembered. The ache eases and the limb settles into a shape the body knows. The healer needs to understand the injury, but the patient's own body supplies the pattern for the repair.
 
-Those who have been healed by light say it feels less like being mended than like being remembered. The ache fades, the body settles back into a shape it knows, and the color comes back into a pale face while bystanders watch. To the mage, a working that takes feels like a key turning in the lock it was made for.
+When Dr. Edward Oak treated a patient with a punctured lung and shattered leg bones, the light mages beside him found that small corrections worked better than a single surge. They restored the lung and brought the bones back into line a little at a time.
 
 ### Lost Parts
 
-Light magic can regrow a small missing piece of a finger, such as a fingertip. A finger that is gone altogether stays gone, and so does a hand or an arm. A finger that was cut off and recovered is different. Held in place and lined up correctly, it can be joined back on, because most of the hand's true state is still there.
+A healer can regrow a fingertip. If the whole finger was lost, someone must find it and bring it back. The healer can then line it up with the hand and rejoin it. A missing hand or arm is too much to regrow, with one exception among Mytts.
 
-### Dead Tissue
-
-A living body's true state is living flesh, and light cannot make dead flesh live again. A wound with dead tissue in it must have that tissue cut away before light can heal what remains.
+Dead tissue has to come away before a light mage can heal the living flesh around it.
 
 ### Disease, Poison, and Corruption
 
-Light magic heals disease and clears venom sap corruption. Poison is more complicated. Light can repair the damage a poison has done while leaving the poison itself where it is. <span class="text-warm">The poison must be drawn out by other means, or it will keep doing harm.</span>
+Light can heal disease and clear venom sap corruption. With ordinary poison it repairs the damage while leaving the poison in the body. <span class="text-warm">Until someone removes the poison, the patient will keep getting worse.</span>
 
 ### The Brain and the Mind
 
-The brain is the means by which the mind controls the body. Light magic can heal an injured brain and restore what the brain physically does, but any harm to the mind itself stays. A blow to the head that cost someone their memories leaves them lost, however well the brain is healed. The mind lies beyond the reach of light.
+A healer can repair an injured brain and restore its physical functions. If the blow cost the patient a memory, the memory stays lost.
 
 ### Death
 
-<span class="text-warm">Light magic cannot undo death.</span> The true state of a dead thing is to be dead, and restoring a corpse toward its true state only returns it to that.
+<span class="text-warm">Light cannot undo death.</span> A corpse is already in its true state.
 
 ## Light and the Races
 
-Most patients feel light healing as nothing stranger than relief. Light magic works normally on Humans, Talam, and Werewolves. Since a Talam's body is their true state, light leaves the change that made them Talam alone. Werewolves feel no discomfort from it.
+Humans, Talam, and Werewolves respond much alike to treatment. Light leaves a Talam's nature intact. A Werewolf feels no particular discomfort.
 
 ### Vampires
 
-Vampirism separates a person from humanity and leaves a Vampire living outside of their true state. Light magic heals a Vampire's minor injuries, though the Vampire finds it uncomfortable. When a large amount of light acts on a Vampire's whole body, it tries to pull them back toward being Human. Their vampirism resists, which is very painful, and in extreme cases the Vampire turns to ash and must reconstitute.
+A Vampire can tolerate a little light on a wound, though few enjoy the sensation. Bathe the whole body in enough light and the magic tries to restore the Human the Vampire once was. Vampirism resists. The struggle is agonizing and can reduce the Vampire to ash, leaving them to reconstitute.
 
 Vampires can practice light magic. They must take care when they turn it on themselves and use it only in very small, focused amounts.
 
-### Blood Samples
-
-Light magic can turn a sample of Vampire blood, or of Werewolf blood, back into living Human blood.
-
 ### Mytts
 
-<span class="text-accent">Light magic is far more effective on Mytts than on anyone else.</span> It works this way on every Mytt. A large amount of focused light can even regrow a Mytt's lost hand, which no other race can hope for, though it takes a great deal of light and is rarely done.
+All Mytts respond far more strongly to light than Humans do. In rare cases, healers have used a great deal of concentrated light to regrow an entire missing hand.
 
-## Clarity Is the Limit
+### Selina Bright's Blood Samples
 
-<span class="text-warm">Light magic answers to what is actually true, whatever the mage believes.</span> A healer who misreads an injury may spend their effort on the wrong thing and fail to heal it. The more complex a thing is, the harder it is to see clearly, and the harder it is to restore.
+Selina Bright exposed samples of Vampire and Werewolf blood to light. Both turned back into living Human blood. In each case the blood type matched the one the donor had before they turned.
 
-Self-deception weakens a light mage more than anything else. A mage who lies to themselves, who cannot bear to see things as they are, or who clings to a story they prefer will feel their hold on the school slipping. Light works poorly through a mind that hides from the truth, like a lamp behind a dirty pane, though masters are firm that the magic passes no judgment on anyone.
+## The Farbane Fires
 
-Every person carries blind spots about the world and about themselves, so every light mage reaches a limit somewhere.
+During the Farbane fires, elementalists drove water into the roots and druids helped the trees drink. Frost mages drew out the heat. The light mages who kept the scorched trees alive had to study each one in turn. No two had grown quite alike.
 
-> "A liar's lamp burns low," light mages warn their apprentices.
+## A Healer's Judgment
+
+A healer can be quite certain of a diagnosis and spend an hour treating the wrong injury. Light answers to the injury as it is. The more complicated the damage, the more likely a healer is to overlook some part of it.
+
+The most troublesome errors are often the ones a mage has a personal interest in believing. A habit of deceiving oneself weakens the gift. Even the best healers have their blind spots. Whether this says anything about a mage's virtue is a matter on which the clergy and the healers have rather different opinions.
 
 ## Light and Shadow
 
-Light and shadow are a pair, which scholars call the Perception Pair. [[Shadow Magic|Shadow magic]] warps a thing away from its true state, and the true state becomes hard to see because the thing is no longer in it. Light pulls the same rope the other way, which is how it undoes shadow corruption. Put against each other, in a fight or anywhere else, the two cancel, and the stronger working wins. See [[Paired Schools]].
-
-## Quartz
-
-Most light mages keep a piece of quartz somewhere about them. Quartz is the gem of light magic, and it stores light magic and nothing else. See [[Gems]].
+[[Shadow Magic]] can twist flesh, spoil a material, or corrupt a spell. Light can reverse the change until it runs so deep that the altered form becomes the new true state. If both mages act at once, the weaker spell reduces the effect of the stronger. Together the schools form the Perception Pair. See [[Paired Schools]].
 
 ## Light in a Fight
 
-Light magic shows itself as light whenever it can be seen. <span class="text-accent">It is real light,</span> bright enough to blind someone or fill a dark room, though it is a different thing from sunlight and does not burn Vampires as the sun does. A bolt of light hurts a Vampire about as much as it would hurt anyone. It takes a great deal of light over the whole body before it starts pulling a Vampire toward being Human.
+A light mage can fill a dark room with a gentle glow or blind someone with a flash. Neither burns a Vampire as sunlight does. A bolt hurts a Vampire about as much as anyone else. It takes intense light over the whole body to reduce a Vampire to ash.
 
-A mage can condense this light enough to strike with it. In practice mages use it for small round barriers, for beams and bolts, and to bathe others in healing light. Other shapes are possible, but a shape lasts only while the mage keeps channeling, and few have found one worth the trouble.
+Mages can concentrate light into beams, bolts, and small round barriers, or spread it over a patient to heal them. They can shape it in other ways, too, but the shape lasts only while they channel.
 
 Striking with light goes against its nature. The magic exists to return things to their true state, and light mages who fight with it compare the feeling to driving nails with a jeweler's glass.
 
-## Who Teaches It
+## The Memory of Glass
 
-Light magic first appeared among the faithful of the [[Church of Luminance]], who call it holy magic, and for years afterward the Church held a near monopoly on teaching and practicing it. As magic has spread across the world that hold has slipped. The monks of the Hallowed Mountains teach light in their own way, and independent healers pass it on to apprentices of their own, though plenty of priests still frown on light learned outside the Church.
+One school of thought holds that a perfect vase exists somewhere beyond every ordinary vase. Light draws the broken copy toward that ideal. Its supporters have never had a good answer for the single shard.
 
-## What Is Argued
+Others believe that the material itself remembers. A body remembers yesterday more clearly than its youth. A shard, separated from the rest, remembers only its own shape.
 
-The shard is where most arguments about light magic begin.
+Quartz glass troubles everyone. Nobody can say why glass should remember the stone when a sword forgets its ore.
 
-### Form and Memory
+## The Gift of Luminance
 
-Some hold that every thing has a perfect form, a vase behind every vase, and that light draws a broken thing back toward it. Others think there is no perfect vase anywhere, only the memory a thing keeps of how it was, so a shard remembers being a shard and a body remembers yesterday rather than its youth. Those who hold the first view have never had a good answer for the shard. Quartz glass troubles everyone. Nobody can say why glass made from quartz should remember the stone when a sword forgets its ore.
+In 1265-AF, light appeared among the faithful of the Church. It was the third school the world had seen and the first open to mortals. Over three brutal years it turned the war against Dracula. In 1268-AF the Church's greatest champion faced him at the place now called Dracula's Demise. Dracula fell there.
+
+For years the [[Church of Luminance]] held a near monopoly on teaching holy magic. Independent healers now take apprentices of their own, to the lasting displeasure of some priests.
 
 ### Within the Church of Luminance
 
-When light first came into the hands of the faithful, the Church took it as proof that Luminance had answered, and they have argued over what the gift means ever since. Most of the faithful say the god was great long before any magic, and they honor holy magic above every other gift while leaving room for the rest. The Church's harder faction, the militant wing that led the fighting against Dracula, call light the only true gift and every other school a temptation. To them, the dimming of light in a mage who lies to themselves is a plain sign that it belongs to the honest and the faithful. In Novosvet, a Mytt who works light is called a <span class="text-accent">false light</span>, one who tries to lead the faithful astray. See [[Church of Luminance]].
+Most of the faithful honor light above the other schools and still make room for them in the service of Luminance. The militant faction that fought Dracula calls light the only true gift. To them, the dimming of a dishonest mage's power is proof enough. In Novosvet, a Mytt who practices the art may hear themselves called a <span class="text-accent">false light</span>, a guide who leads the faithful astray.
 
 ### In the Hallowed Mountains
 
-When magic spread, many monks of the Hallowed Mountains found a natural gift for light. They had spent decades looking hard at their own minds and bodies, and they say that is no accident. The monks think of light as a mirror and call it the <span class="text-accent">Clear Eye</span>. A monk who wants to learn it is first set to years of self-examination, on the belief that the light comes most readily to those who have already looked at themselves without flinching. See [[The Hallowed Mountains]].
+The monks of [[The Hallowed Mountains]] call light the <span class="text-accent">Clear Eye</span>. When magic first appeared, many of the monks who took to light most readily had spent decades studying their own minds and bodies. They see no coincidence in that. A novice may spend years in quiet reflection before the first lesson in casting.
 
-## Known Uses in History
+## Roleplay Rules, OOC
 
-### The War Against Dracula
+<span class="text-warm">You can mend a vase, heal a wound, or repeat Selina Bright's work on a blood sample without a ticket.</span> Use the limits of your specialty. Regrowing a Mytt's hand requires a ticket.
 
-In 1265 AF, light magic appeared in the hands of the Church's faithful. It was the third magic the world had seen, and the first open to mortals. The Church turned it against Dracula and over three brutal years swung the war. In 1268 AF the Church's greatest champion faced Dracula at the place now called Dracula's Demise, and Dracula fell.
+### Consent
 
-### An Ancient Brick
-
-A light mage in Vardoran restored a brick more than three hundred years old to the state it was in when it was new. The same mage later repaired a wounded woman's garments with a beam so narrow that it never touched the injured body beneath.
-
-### Surgery
-
-When a patient came in with a punctured lung and shattered bones, Dr. Edward Oak worked alongside light mages. Light restored the lung and set the broken leg bones back in line, and the work went best in small, careful steps rather than in one great surge.
-
-### Blood Made Living Again
-
-Selina Bright tested light magic on samples of Vampire blood and Werewolf blood. Both turned back into living Human blood, of the same type the person had before they were turned. It is one of the most important discoveries yet in the search to understand these conditions.
-
-### The Farbane Fires
-
-When fire burned inside the great trees of Farbane, mages of several schools worked together to save the forest. Elementalists poured water into the roots, druids made the trees drink, frost mages drew the heat away, and light mages kept the scorched trees alive. They learned to work slowly on a tree, because every tree has grown into its own true state and light has to find each one.
-
-## Rules at a Glance, OOC
-
-<span class="text-warm">If this page says light magic can do it, you can RP it.</span> You do not need a ticket. Everything described above, from mending a broken vase to turning a Vampire blood sample back into Human blood, is yours to use. Play it with confidence.
-
-### Respect Other Players
-
-Get consent before you use light magic on another player's character, as with any magic. This includes healing them and striking them. Light is very painful for a Vampire in large amounts on the whole body, and it can turn them to ash, after which they reconstitute. You may RP this freely, with the Vampire's player's consent. Light is also far stronger on a Mytt than on anyone else.
+Get the other player's consent before you heal or harm their character. If intense light would reduce a Vampire to ash, agree on that outcome first. With consent, you can play out the Vampire's reconstitution without a ticket.
 
 ### When to Open a Ticket
 
-Open a ticket when you want to do any of these.
+Open a ticket before you do any of the following.
 
-- Push past what this page describes, or try an edge case that the page does not cover.
-- Run an experiment and get guidance on how it turns out.
+- Attempt a restoration beyond the known abilities of light magic.
+- Run an experiment that needs a ruling from staff.
 - Regrow a Mytt's lost hand.
-- Do something with a big impact, such as restoring a whole ruined building at once, or taking the blood sample findings further than this page describes.
-- Make something permanent, or run a ritual with lasting results.
-- Touch anything in the restricted categories on the [RP Limitations](/codex?page=systems/rp-limitations) page.
+- Restore an entire ruined building or attempt a change of similar scale.
+- Take the blood sample experiments beyond the results described here.
+- Create a permanent magical effect.
+- Perform a ritual with lasting results.
+
+For restricted projects, speak to staff first. A ticket cannot override the bans in [RP Limitations](/codex?page=systems/rp-limitations).
 
 ### Hard Limits
 
 - Light magic cannot create a large missing part. One shard does not become a whole vase.
-- Light magic cannot restore a thing destroyed past what it was, such as a tablet ground to dust.
+- You cannot recover an object once its original form is lost, as with a tablet ground to dust.
 - Light magic cannot make an old person young.
 - Light magic cannot turn a crafted thing back into its raw materials. Quartz glass is the only exception.
-- Light magic can regrow only a small missing piece, such as a fingertip. It can rejoin a severed finger that was recovered, but cannot regrow a finger, hand, or arm that is gone, except for a Mytt's hand.
+- You can regrow a fingertip or reattach a recovered finger. You cannot regrow a whole missing finger, hand, or arm. A Mytt's hand is the one exception.
 - Light magic cannot remove a poison from the body.
 - Light magic cannot restore dead tissue or undo death.
 - Light magic cannot read, change, or restore a mind, a memory, or an idea.
@@ -202,7 +167,7 @@ Open a ticket when you want to do any of these.
 
 ### With Other Schools
 
-- <span class="text-accent">Illusion</span> is not weakened by light. Light often makes an illusion stronger, because the true state of an illusion is to be an illusion. See [[Illusion Magic]].
+- <span class="text-accent">Light</span> can stabilize an illusion by restoring the form the caster gave it. See [[Illusion Magic]].
 - <span class="text-accent">Unholy</span> constructs can have their cracked or broken bones repaired by light, but light cannot touch the will that animates them. See [[Unholy Magic]].
 - <span class="text-accent">Wards</span> of any school may be repaired by light when they break, depending on the circumstances.
 
