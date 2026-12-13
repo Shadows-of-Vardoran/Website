@@ -110,7 +110,7 @@ Every person carries blind spots about the world and about themselves, so every 
 
 ## Light and Shadow
 
-Light and shadow are opposites. [[Shadow Magic|Shadow magic]] warps a thing away from its true state, and the true state becomes hard to see because the thing is no longer in it. Light pulls the same rope the other way, which is how it undoes shadow corruption. In a fight the two meet in more complicated ways than cancelling each other out. See [[Opposites]].
+Light and shadow are opposites. [[Shadow Magic|Shadow magic]] warps a thing away from its true state, and the true state becomes hard to see because the thing is no longer in it. Light pulls the same rope the other way, which is how it undoes shadow corruption. In a fight the two meet in more complicated ways than cancelling each other out. See [[Paired Schools]].
 
 ## Quartz
 

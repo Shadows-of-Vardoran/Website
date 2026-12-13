@@ -138,7 +138,7 @@ Open a ticket when you want to do any of these.
 
 ### With Other Schools
 
-- <span class="text-accent">Blood</span> is not the opposite of unholy. Unholy has no opposite. The two have a natural closeness and complement each other. See [[Blood Magic]] and [[Opposites]].
+- <span class="text-accent">Blood</span> is not the opposite of unholy. Unholy has no opposite. The two have a natural closeness and complement each other. See [[Blood Magic]] and [[Paired Schools]].
 - <span class="text-accent">Shadow</span> can warp the will stamped onto an animated thing, and the commands held in scourgestone.
 - <span class="text-accent">Light</span> can repair the bones of an animated skeleton, but it cannot touch the will that moves them.
 

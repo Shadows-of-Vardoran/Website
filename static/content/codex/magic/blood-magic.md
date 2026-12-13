@@ -137,7 +137,7 @@ Open a ticket when you want to do any of these.
 
 ### With Other Schools
 
-- <span class="text-accent">Unholy</span> is not the opposite of blood. The two have a natural closeness and complement each other. See [[Unholy Magic]] and [[Opposites]].
+- <span class="text-accent">Unholy</span> is not the opposite of blood. The two have a natural closeness and complement each other. See [[Unholy Magic]] and [[Paired Schools]].
 
 ## Practicing Blood Magic
 

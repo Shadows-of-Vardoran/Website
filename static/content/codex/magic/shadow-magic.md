@@ -139,7 +139,7 @@ Open a ticket when you want to do any of these.
 ### With Other Schools
 
 - <span class="text-accent">Illusion</span> and shadow together are one of the most powerful pairings for discovery. An illusion mage imagines a thing and a shadow mage warps it into a shape neither could have imagined alone, so the pair are often used to find out what a thing could become. The result stays an illusion and fades. See [[Illusion Magic]].
-- <span class="text-accent">Light</span> and shadow do not cancel out in a fight. See [[Opposites]].
+- <span class="text-accent">Light</span> and shadow do not cancel out in a fight. See [[Paired Schools]].
 
 ## Practicing Shadow Magic
 

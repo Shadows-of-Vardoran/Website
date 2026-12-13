@@ -40,11 +40,26 @@
       "sidebarIcons": true,
       "entryGroups": [
         {
+          "id": "foundations",
+          "name": "Foundations"
+        },
+        {
           "id": "schools",
           "name": "Schools of Magic"
         }
       ],
       "entries": [
+        {
+          "slug": "paired-schools",
+          "name": "Paired Schools",
+          "order": 0,
+          "tagline": "Five pairs, two sides of each",
+          "colorKey": "violet",
+          "icon": "circle-half-full",
+          "group": "foundations",
+          "aliases": ["Pairs", "School Pairs", "Perception Pair", "Flux Pair", "Creation Pair", "Mortality Pair", "Nature Pair"],
+          "related": ["races/mytt", "religions/faith-of-shifting-eons", "religions/the-drift"]
+        },
         {
           "slug": "blood-magic",
           "name": "Blood Magic",
