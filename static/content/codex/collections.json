@@ -188,6 +188,16 @@
       "layout": "grid",
       "entries": [
         {
+          "slug": "gems",
+          "name": "Gems",
+          "order": 0,
+          "tagline": "Eight stones, each holding one school",
+          "colorKey": "teal",
+          "icon": "diamond-stone",
+          "aliases": ["Gem", "Gemstones", "Quartz", "Obsidian", "Topaz", "Sapphire", "Miststone", "Mist Stone", "Amethyst", "Ruby", "Emerald", "Spell Lens", "Spell Lenses", "Gem Tiers"],
+          "related": ["materials/witchdust", "magic/meridians", "magic/storm-magic"]
+        },
+        {
           "slug": "witchdust",
           "name": "Witchdust",
           "order": 1,
