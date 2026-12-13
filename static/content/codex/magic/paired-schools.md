@@ -40,7 +40,7 @@ Storm and frost can also work side by side in one working, each doing its own pa
 
 Illusion brings into being what the mage imagines, and chaos erases what it touches. <span class="text-accent">Both schools depend on how well the mage understands the thing in front of them.</span> An illusion is only as good as the illusionist's grasp of the thing they make, and a chaos mage who does not know exactly what is in front of them erases whatever is there instead of what they meant. Scholars call this the most demanding of the pairs. See [[Illusion Magic]] and [[Chaos Magic]].
 
-Chaos erases an illusion as readily as anything else. While both mages are at work, though, an illusionist can push back and hold a thing in place against an erasure still under way, and the stronger of the two wins. Watchers say the edge of the thing frays and knits, frays and knits. <span class="text-warm">Once an erasure is finished, nothing brings back what it took.</span> An illusionist can still make a likeness of the lost thing, but it vanishes when they stop holding it, as any illusion does.
+Chaos erases an illusion as readily as anything else. While both mages are at work, though, an illusionist can push back and hold a thing in place against an erasure still under way. Understanding decides what each of them can make or erase, but a contest like this goes to whichever mage has more strength and stamina to put behind it. Watchers say the edge of the thing frays and knits, frays and knits. <span class="text-warm">Once an erasure is finished, nothing brings back what it took.</span> An illusionist can still make a likeness of the lost thing, but it vanishes when they stop holding it, as any illusion does.
 
 > "Hold it while it is still there," illusionists say of chaos.
 
@@ -48,17 +48,21 @@ Chaos erases an illusion as readily as anything else. While both mages are at wo
 
 Every living person is two things at once, a body kept alive by life force and a will that drives it. Blood magic works on the first and moves life force from one living body into another. Unholy magic is the craft of the second. The mage sets their own will into magic and makes it carry out what they want, most famously to raise the dead. Physicians and priests have described a person in these two halves for a long time. See [[Blood Magic]] and [[Unholy Magic]].
 
-Blood and unholy work on different halves of a person and never cancel each other. In practice they work well side by side, each reaching a part of a person that the other leaves alone. <span class="text-warm">Only Vampires can practice both,</span> because only Vampires can channel blood magic. Vampires who learn unholy magic tend to speak of it as the other half of blood magic.
+Blood and unholy work on different halves of a person and never cancel each other. In practice they work well side by side, each reaching a part of a person that the other leaves alone. <span class="text-warm">Only Vampires can practice both,</span> because only Vampires can channel blood magic. Vampires who learn unholy magic tend to speak of it as the other half of the craft they already have.
 
 ## The Nature Pair
 
-Druids and elementalists both work with the world as it already is. A druid guides living things through growth and decay. An elementalist moves fire, water, earth, wind, and lightning, the things that were never alive. Both draw on untyped magic, which belongs to no single school, so neither craft has a gem of its own. See [[Gems]]. See [[Druidic Magic]] and [[Elemental Magic]].
+Druids and elementalists both work with the world as it already is. A druid guides living things through growth and decay. An elementalist moves fire, water, earth, wind, and lightning, the things that were never alive. Both draw on untyped magic, which belongs to no single school, so neither craft has a gem of its own. See [[Druidic Magic]], [[Elemental Magic]], and [[Gems]].
 
 The two schools leave each other's work alone, so a druid and an elementalist can work the same field together, one coaxing the roots while the other turns the soil. The paths that each wears into a person's [[Meridians|meridians]] sit easily side by side, and just as easily beside storm, frost, blood, and unholy. <span class="text-warm">Light, shadow, illusion, and chaos need paths that fit with neither, so a druid or elementalist cannot practice any of those four.</span> One who wants them must first set their own craft aside.
 
 ## Learning Both
 
-Anyone whose race can learn both schools of a pair may learn both, and each school's page says who can learn it. How rare it is to master both depends on the pair. Years of storm work teach a mage to answer every problem by adding more, and years of frost teach them to take away, so a mage who keeps both must keep catching their own hands. I once met a Human who works storm and frost both, and she spoke about it the way people speak of keeping two dogs that hate each other. Illusion and chaos both need a deep understanding of the world, but an illusionist spends years imagining things into being, and a chaos mage spends them noting exactly what is. Holding both habits in one mind is rarer still.
+Anyone whose race can learn both schools of a pair may learn both, and each school's page says who can learn it. How rare it is to master both depends on the pair, and not always for the same reason.
+
+Mastering light and shadow together is rare, and the mix is frowned on, nowhere more than in the Church of Luminance. The few who master both tell a different story from the one the Church tells. They say the two crafts ask for much the same frame of mind, that learning the second comes easier than anyone expects, and that there is a harmony between them that most light mages refuse to see. See [[Church of Luminance]].
+
+Years of storm work teach a mage to answer every problem by adding more, and years of frost teach them to take away, so a mage who keeps both must keep catching their own hands. I once met a Human who works storm and frost both, and she spoke about it the way people speak of keeping two dogs that hate each other. Illusion and chaos both need a deep understanding of the world, but an illusionist spends years imagining things into being, and a chaos mage spends them noting exactly what is. Holding both habits in one mind is rarer still.
 
 <span class="text-accent">A Mytt has three schools, one from each of the Perception, Flux, and Creation pairs, and never both schools of a pair.</span> Every Mytt on record follows the pattern, and the scholars who studied them used it to draw the pairs more clearly than anyone had before. See [[Mytt]].
 
@@ -84,7 +88,7 @@ Followers of the Drift hold that everything is always becoming something else, a
 
 ### Respect Other Players
 
-Cancelling another player's working is using magic on their character, so get their consent first, as with any magic. When two players' workings cancel, agree between you which one is stronger. If you cannot agree, open a ticket.
+Cancelling another player's working is using magic on their character, so get their consent first, as with any magic. When two players' workings cancel, the stronger one wins. Compare your ranks in the two specialties, and the higher rank is stronger, so a Proficient (2) storm mage cannot stand against a Seasoned (3) frost mage. If your ranks are the same, agree between you which one wins. If you cannot agree, open a ticket.
 
 ### When to Open a Ticket
 
