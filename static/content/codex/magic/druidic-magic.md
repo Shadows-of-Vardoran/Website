@@ -121,7 +121,7 @@ Open a ticket when you want to do any of these.
 
 ### With Other Schools
 
-- <span class="text-accent">Elemental</span> magic runs on the same untyped magic, and you can practice both. See [[Elemental Magic]].
+- <span class="text-accent">Elemental</span> magic is the pair of druidic, and together they are the Nature Pair. It runs on the same untyped magic, and the two never cancel each other. You can practice both. See [[Elemental Magic]] and [[Paired Schools]].
 - <span class="text-accent">Blood, unholy, storm, and frost</span> magic can also be practiced alongside druidic magic, if your race can learn them.
 
 ## Practicing Druidic Magic

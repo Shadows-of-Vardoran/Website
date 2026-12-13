@@ -50,6 +50,17 @@
       ],
       "entries": [
         {
+          "slug": "meridians",
+          "name": "Meridians",
+          "order": 0,
+          "tagline": "The grain that magic follows",
+          "colorKey": "violet",
+          "icon": "vector-polyline",
+          "group": "foundations",
+          "aliases": ["Spell Veins", "Meridian Clog", "Meridian Burn", "Spell Rot", "Backlash"],
+          "related": ["magic/paired-schools", "races/human", "races/vampire"]
+        },
+        {
           "slug": "paired-schools",
           "name": "Paired Schools",
           "order": 0,

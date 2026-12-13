@@ -134,7 +134,7 @@ Open a ticket when you want to do any of these.
 
 ### With Other Schools
 
-- <span class="text-accent">Druidic</span> magic runs on the same untyped magic. You can practice both, and druids and elementalists often work side by side. See [[Druidic Magic]].
+- <span class="text-accent">Druidic</span> magic is the pair of elemental, and together they are the Nature Pair. It runs on the same untyped magic, and the two never cancel each other. You can practice both, and druids and elementalists often work side by side. See [[Druidic Magic]] and [[Paired Schools]].
 
 ## Practicing Elemental Magic
 
