@@ -16,7 +16,7 @@ How cleanly a chaos mage erases depends on how well they understand what they ar
 
 The danger is worst with things that are hard to understand. A chaos mage who tries to erase the pain from their own cut hand, without truly knowing what pain is, may erase their ability to feel pain at all.
 
-Illusion has the same rule from the other side, since an illusionist can only make what they understand. That shared rule is a large part of why the two schools are called opposites.
+Illusion has the same rule from the other side, since an illusionist can only make what they understand. That shared rule is a large part of why the two schools are called a pair.
 
 ## Discipline
 
@@ -134,7 +134,7 @@ Open a ticket when you want to do any of these.
 
 ### With Other Schools
 
-- <span class="text-accent">Illusion</span> is the opposite of chaos. Chaos erases illusions as readily as anything else, and an illusionist can make a temporary likeness of something chaos took, though the original stays gone. See [[Illusion Magic]].
+- <span class="text-accent">Illusion</span> is the pair of chaos, and the two cancel when put against each other. Chaos erases illusions as readily as anything else. While an erasure is still under way, an illusionist can hold a thing in place against it, and the mage with more strength and stamina wins. An illusionist can also make a temporary likeness of something chaos took, though the original stays gone. See [[Illusion Magic]] and [[Paired Schools]].
 - <span class="text-accent">Light</span> can mend what chaos left behind, if most of the thing remains. See [[Light Magic]].
 - You can practice chaos alongside any school except elemental and druidic, as long as your race can learn it.
 

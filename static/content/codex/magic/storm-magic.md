@@ -8,7 +8,7 @@ Energy left to itself spreads out and thins away like warmth leaking from a cup.
 
 <span class="text-warm">Storm magic cannot create energy.</span> It only gathers what is already there, leaving the place it came from a little poorer. People standing near a storm mage at work feel the air turn faintly cool and still. Candle flames in the room dim and shrink, and a sharp smell like the air after a lightning strike hangs about the mage for a while afterward.
 
-Its opposite is [[Frost Magic|frost magic]], which draws the same energy away.
+Its pair is [[Frost Magic|frost magic]], which draws the same energy away, and scholars call the two the Flux Pair.
 
 ## Holding It
 
@@ -50,7 +50,7 @@ Energy gathered inside a thing heats it. A storm mage's own hand grows hot and c
 
 ## Two Kinds of Mind
 
-The two opposite schools leave opposite habits in the people who practice them. Frost mages are drawn to the places where energy is not. Storm mages are drawn to abundance and to building intensity, and their first answer to almost any problem is to add more. The older ones will admit this has burned more than one of their workings.
+The two schools of the pair leave contrary habits in the people who practice them. Frost mages are drawn to the places where energy is not. Storm mages are drawn to abundance and to building intensity, and their first answer to almost any problem is to add more. The older ones will admit this has burned more than one of their workings.
 
 ## Weather and Other Great Workings
 

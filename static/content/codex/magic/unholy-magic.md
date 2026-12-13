@@ -4,7 +4,7 @@ Everyone knows the feeling of making up their mind, that small hard setting of t
 
 ## Many Names
 
-The Church of Luminance calls its own light magic holy and gave this school the opposite name. The name stuck. The Church had the authority to name such things when the schools were young, and a craft that keeps company with the dead was easy to call profane. Most practitioners consider their craft about as holy as a hammer and prefer to call it <span class="text-accent">willful magic</span> or <span class="text-accent">necromancy</span>.
+The Church of Luminance calls its own light magic holy, and it named this school unholy to set the two apart. The name stuck. The Church had the authority to name such things when the schools were young, and a craft that keeps company with the dead was easy to call profane. Most practitioners consider their craft about as holy as a hammer and prefer to call it <span class="text-accent">willful magic</span> or <span class="text-accent">necromancy</span>.
 
 In tavern stories a necromancer can stop a living heart with a look. The real craft is humbler and stranger. It works on objects, on the bodies and bones of the dead, and on the scraps of mind they leave behind.
 
@@ -138,7 +138,7 @@ Open a ticket when you want to do any of these.
 
 ### With Other Schools
 
-- <span class="text-accent">Blood</span> is not the opposite of unholy. Unholy has no opposite. The two have a natural closeness and complement each other. See [[Blood Magic]] and [[Paired Schools]].
+- <span class="text-accent">Blood</span> is the pair of unholy, and together they are the Mortality Pair. The two never cancel each other. They have a natural closeness and complement each other. See [[Blood Magic]] and [[Paired Schools]].
 - <span class="text-accent">Shadow</span> can warp the will stamped onto an animated thing, and the commands held in scourgestone.
 - <span class="text-accent">Light</span> can repair the bones of an animated skeleton, but it cannot touch the will that moves them.
 

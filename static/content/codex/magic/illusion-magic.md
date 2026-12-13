@@ -143,7 +143,7 @@ Open a ticket when you want to do any of these.
 
 - <span class="text-accent">Light</span> makes an illusion steadier. Light holds a thing to its true state, and an illusion's true state is the shape its caster gave it. See [[Light Magic]].
 - <span class="text-accent">Shadow</span> can warp an illusion into shapes the illusionist would never have thought of alone, which makes the pair a favorite for finding out what a thing could become. The result fades like any illusion. See [[Shadow Magic]].
-- <span class="text-accent">Chaos</span> is the opposite of illusion and erases illusions as readily as anything else. See [[Chaos Magic]].
+- <span class="text-accent">Chaos</span> is the pair of illusion and erases illusions as readily as anything else. While an erasure is still under way, you can hold a thing in place against it, and the mage with more strength and stamina wins. A finished erasure is permanent. See [[Chaos Magic]] and [[Paired Schools]].
 - <span class="text-accent">Unholy</span> magic can shape illusion magic for you. You gather raw illusion magic without picturing anything at all, and an unholy mage gives it a shape by command. The shape follows that command and has no mind of its own. See [[Unholy Magic]].
 - You can practice illusion alongside any school except elemental and druidic, as long as your race can learn it.
 

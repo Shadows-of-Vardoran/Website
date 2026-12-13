@@ -8,7 +8,7 @@ When frost mages talk about warmth they mean far more than heat. They mean the m
 
 Most frost mages describe the drawing as breathing in on the coldest morning of the year. An ache settles in the hands and climbs slowly up the arms, and it lingers after the work is done, so plenty of older frost mages keep their gloves on indoors. People nearby tend to notice before any frost appears. Their breath starts to fog in a warm room. A cup of tea left beside a working mage goes cold long before it should, and the windows nearest them fern over with rime from the inside.
 
-[[Storm Magic|Storm magic]] is its opposite. A storm mage gathers that same life and power into one place and holds it there until it breaks loose as lightning, and a frost mage spends their craft drawing it away.
+Frost belongs to the Flux Pair, and [[Storm Magic|storm magic]] is the other half. A storm mage gathers that same life and power into one place and holds it there until it breaks loose as lightning, and a frost mage spends their craft drawing it away.
 
 ## The Thaw
 
