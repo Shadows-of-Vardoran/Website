@@ -27,7 +27,28 @@
       "colorKey": "indigo",
       "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    The shape of the world, the sky above it, and the nature of the people who live in it.\r\n  </p>\r\n</div>",
       "layout": "grid",
-      "entries": []
+      "entries": [
+        {
+          "slug": "astronomy",
+          "name": "Astronomy",
+          "order": 0,
+          "tagline": "The wandering planets, missing stars, and blood moons",
+          "colorKey": "indigo",
+          "icon": "telescope",
+          "aliases": ["Blood Moon", "Blood Moons", "Telescope", "Constellations", "Planets", "Star Charts"],
+          "related": ["materials/gems", "materials/witchdust", "materials/common-materials", "organizations/the-archivum"]
+        },
+        {
+          "slug": "endless-sea",
+          "name": "The Endless Sea",
+          "order": 1,
+          "tagline": "Where the maps end in the north",
+          "colorKey": "cyan",
+          "icon": "waves",
+          "aliases": ["Endless Sea"],
+          "related": ["nations/hafjallheim", "cosmology/astronomy"]
+        }
+      ]
     },
     {
       "id": "magic",
@@ -35,7 +56,7 @@
       "group": "world",
       "icon": "creation",
       "colorKey": "teal",
-      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    Accounts of the ten schools of magic, from the first spells an apprentice learns to discoveries that changed Vardoran.\r\n  </p>\r\n  <p>\r\n    You can find new uses for familiar magic within your specialty. The examples are a starting point. Each school's roleplay rules explain when you need another player's consent or a ticket.\r\n  </p>\r\n</div>",
+      "description": "<p class=\"text-lg leading-relaxed\">Until about fifteen years ago, you could sing to a seed all morning and have little to show for it by supper.</p>",
       "layout": "grid",
       "sidebarIcons": true,
       "entryGroups": [
@@ -70,6 +91,39 @@
           "group": "foundations",
           "aliases": ["Pairs", "School Pairs", "Perception Pair", "Flux Pair", "Creation Pair", "Mortality Pair", "Nature Pair"],
           "related": ["races/mytt", "religions/faith-of-shifting-eons", "religions/the-drift"]
+        },
+        {
+          "slug": "places-of-power",
+          "name": "Places of Power",
+          "order": 0,
+          "tagline": "Where spells come more easily",
+          "colorKey": "teal",
+          "icon": "map-marker-radius",
+          "group": "foundations",
+          "aliases": ["Hotspot", "Hotspots", "Magical Hotspots", "Spider Cave"],
+          "related": ["materials/gems", "magic/paired-schools", "magic/unholy-magic", "creatures/the-cursed-forest"]
+        },
+        {
+          "slug": "reconstitution",
+          "name": "Reconstitution",
+          "order": 0,
+          "tagline": "What returns when a body is lost",
+          "colorKey": "violet",
+          "icon": "restore",
+          "group": "foundations",
+          "aliases": ["Reconstituting", "Reforming", "Lasting Injuries", "RainMarked", "BloodTouched"],
+          "related": ["races/vampire", "races/mytt", "magic/light-magic", "systems/rp-limitations"]
+        },
+        {
+          "slug": "combining-schools",
+          "name": "Combining Schools",
+          "order": 0,
+          "tagline": "What mages can do together",
+          "colorKey": "violet",
+          "icon": "set-center",
+          "group": "foundations",
+          "aliases": ["Combinations", "Combined Spells", "Combining Magic", "Collaborative Magic"],
+          "related": ["magic/paired-schools", "magic/meridians", "specialties/ritualism", "systems/rp-limitations"]
         },
         {
           "slug": "blood-magic",
@@ -186,11 +240,66 @@
       "colorKey": "cyan",
       "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    Gems, strange substances, and the devices that people build from them.\r\n  </p>\r\n</div>",
       "layout": "grid",
+      "entryGroups": [
+        {
+          "id": "common",
+          "name": "Common Materials"
+        },
+        {
+          "id": "magical",
+          "name": "Magical Materials"
+        }
+      ],
       "entries": [
+        {
+          "slug": "common-materials",
+          "name": "General Materials",
+          "group": "common",
+          "order": 0,
+          "tagline": "What jewelers, artificers, and alchemists look for",
+          "colorKey": "cyan",
+          "icon": "gold",
+          "aliases": ["Common Materials", "Silver", "Gold", "Copper", "Ember Glass", "Scourgestone", "Magical Plants", "Coal", "Mutant Grease"],
+          "related": ["materials/gems", "materials/witchdust", "specialties/alchemy", "magic/unholy-magic"]
+        },
+        {
+          "slug": "radium",
+          "name": "Radium",
+          "group": "common",
+          "order": 1,
+          "tagline": "The metal that keeps its glow",
+          "colorKey": "chartreuse",
+          "icon": "anvil",
+          "aliases": ["Radium Ingot", "Radiance", "Power Core", "Power Cores"],
+          "related": ["materials/common-materials", "organizations/trancendum", "specialties/engineer", "specialties/blacksmith"]
+        },
+        {
+          "slug": "resonators",
+          "name": "Resonators",
+          "group": "common",
+          "order": 2,
+          "tagline": "How dark silver carries magic through walls",
+          "colorKey": "cyan",
+          "icon": "sine-wave",
+          "aliases": ["Resonator", "Dark Silver", "Gem Array", "Focuser"],
+          "related": ["materials/gems", "specialties/engineer", "commands/crafting", "systems/rp-limitations"]
+        },
+        {
+          "slug": "castle-hearts",
+          "name": "Castle Hearts",
+          "group": "common",
+          "order": 3,
+          "tagline": "The magic that raises and guards a castle",
+          "colorKey": "red",
+          "icon": "castle",
+          "aliases": ["Castle Heart", "Castle Magics"],
+          "related": ["nations/qalidran", "specialties/architect", "commands/architect"]
+        },
         {
           "slug": "gems",
           "name": "Gems",
-          "order": 0,
+          "group": "magical",
+          "order": 4,
           "tagline": "Eight stones, each holding one school",
           "colorKey": "teal",
           "icon": "diamond-stone",
@@ -200,7 +309,8 @@
         {
           "slug": "witchdust",
           "name": "Witchdust",
-          "order": 1,
+          "group": "magical",
+          "order": 5,
           "tagline": "Magic, crystallized and asleep",
           "colorKey": "violet",
           "aliases": ["Witch Dust", "Witch Crystal", "Witch Gem", "Witch Jewel"],
@@ -214,9 +324,50 @@
       "group": "world",
       "icon": "paw",
       "colorKey": "red",
-      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    The monsters, curses, and plagues that magic brought into the world.\r\n  </p>\r\n</div>",
+      "description": "<div class=\"text-lg leading-relaxed\">\r\n  <p class=\"mb-4\">\r\n    The beasts that lived here before magic came, the creatures that followed, and the afflictions of the land.\r\n  </p>\r\n</div>",
       "layout": "grid",
-      "entries": []
+      "entries": [
+        {
+          "slug": "bestiary",
+          "name": "Bestiary",
+          "order": 0,
+          "tagline": "What changed when the beasts took to magic",
+          "colorKey": "red",
+          "icon": "paw",
+          "aliases": ["Monsters", "Scarecrows", "Wicked Rats", "Mantraps", "Treants", "Giant Spiders", "Nightlurkers", "Night Lurkers", "Golems", "Harpies", "Ogres", "Yetis", "Mountain Terrors", "Chimera", "Talzur", "Greatworms", "Worm Terrors", "Sandworms", "Sand Whales", "Sea Serpents"],
+          "related": ["magic/reconstitution", "nations/vardoran", "nations/omen-plateau", "creatures/the-cursed-forest"]
+        },
+        {
+          "slug": "ephemerates",
+          "name": "Ephemerates",
+          "order": 1,
+          "tagline": "What draws a creature of magic to an open window",
+          "colorKey": "violet",
+          "icon": "bat",
+          "aliases": ["Ephemerate", "Shadow Bat", "Ephemerate Summoning"],
+          "related": ["specialties/ritualism", "materials/gems", "materials/witchdust", "systems/rp-limitations"]
+        },
+        {
+          "slug": "the-plague",
+          "name": "The Plague",
+          "order": 2,
+          "tagline": "The fever that emptied the villages of Norus",
+          "colorKey": "chartreuse",
+          "icon": "grave-stone",
+          "aliases": ["Norus Plague", "The Norus Plague", "Plague Dead"],
+          "related": ["nations/norus"]
+        },
+        {
+          "slug": "the-cursed-forest",
+          "name": "The Cursed Forest",
+          "order": 3,
+          "tagline": "Three villages where a mountain stood",
+          "colorKey": "teal",
+          "icon": "forest",
+          "aliases": ["Cursed Forest", "Forest Madness", "Wisps", "Ben the Wanderer", "Ben's Brambles", "Village Ghosts"],
+          "related": ["nations/vardoran", "nations/nova-franka", "magic/places-of-power", "creatures/bestiary"]
+        }
+      ]
     },
     {
       "id": "nations",
@@ -233,6 +384,8 @@
           "order": 1,
           "tagline": "A Kingless Kingdom, a Forgotten Backwater",
           "colorKey": "gold",
+          "aliases": ["Dunley Farmlands", "Farbane Woods", "Gloomrot", "Mortium", "Oakveil Woods", "Silverlight Hills", "Brighthaven"],
+          "related": ["nations/the-hallowed-mountains", "creatures/the-cursed-forest", "organizations/dunley-militia", "organizations/trancendum"],
           "featured": true
         },
         {
@@ -240,6 +393,8 @@
           "name": "Aetheria",
           "order": 2,
           "tagline": "Where the Peaks Touch the Stars",
+          "aliases": ["Land of the Air and Stars", "Solaria", "Twilaria", "Lunaria"],
+          "related": ["religions/aetherian-tenets", "races/talam", "nations/nova-franka"],
           "colorKey": "violet"
         },
         {
@@ -247,6 +402,8 @@
           "name": "Ajania",
           "order": 3,
           "tagline": "The Silver Kingdom of the Gallant Mountains",
+          "aliases": ["The Silver Kingdom", "Gallant Mountains", "Briye Mon"],
+          "related": ["materials/common-materials", "nations/miscellaneous-regions"],
           "colorKey": "sky"
         },
         {
@@ -254,6 +411,8 @@
           "name": "Alinar",
           "order": 4,
           "tagline": "Where Three Philosophies Shape One Nation",
+          "aliases": ["Denvitus", "Rimoria", "Nevandir"],
+          "related": ["organizations/trancendum", "nations/novosvet"],
           "colorKey": "emerald"
         },
         {
@@ -261,6 +420,8 @@
           "name": "Frankleburg",
           "order": 5,
           "tagline": "The Land of a Thousand Queens",
+          "aliases": ["Cité D'or", "Ministry of Queens"],
+          "related": ["nations/nova-franka", "religions/the-faith-of-the-fish", "nations/qalidran"],
           "colorKey": "amber"
         },
         {
@@ -268,6 +429,8 @@
           "name": "Hafjallheim",
           "order": 6,
           "tagline": "Where Frost Tests the Bold",
+          "aliases": ["Thyoth", "Hvtirdal", "Stormyr", "Skogwyrd"],
+          "related": ["religions/faith-of-shifting-eons", "cosmology/endless-sea", "nations/the-hallowed-mountains"],
           "colorKey": "blue"
         },
         {
@@ -275,6 +438,8 @@
           "name": "The Hallowed Mountains",
           "order": 7,
           "tagline": "Where Enlightenment Is Earned in Stone and Silence",
+          "aliases": ["Hallowed Mountains", "Sun's Rise", "The Roving Bazaar"],
+          "related": ["religions/light-worship", "nations/vardoran", "nations/hafjallheim", "nations/novosvet"],
           "colorKey": "slate"
         },
         {
@@ -282,6 +447,8 @@
           "name": "Lakkrah",
           "order": 8,
           "tagline": "The Best Place for a Storm Is the Horizon",
+          "aliases": ["Lakkrah Archipelago", "The Gold Frontier", "Anchorsdown"],
+          "related": ["religions/the-circling-storm", "nations/pisciv-vol", "nations/norus"],
           "colorKey": "orange"
         },
         {
@@ -289,6 +456,8 @@
           "name": "Norus",
           "order": 9,
           "tagline": "Where storms guard the scholars' domain",
+          "aliases": ["Vushter", "Hollihavn", "Halbjark"],
+          "related": ["creatures/the-plague", "organizations/trancendum", "nations/novosvet"],
           "colorKey": "indigo"
         },
         {
@@ -296,6 +465,8 @@
           "name": "Nova Franka",
           "order": 10,
           "tagline": "Where the Axe Keeps the Dark at Bay",
+          "aliases": ["Saint-Lumos", "Marjory's Landing"],
+          "related": ["creatures/the-cursed-forest", "nations/aetheria", "nations/frankleburg"],
           "colorKey": "green"
         },
         {
@@ -303,6 +474,8 @@
           "name": "Novosvet",
           "order": 11,
           "tagline": "Light Shines Brightest in Despair",
+          "aliases": ["Goldsteeple", "Dormiria", "The Docent Valley", "The Night Wastes"],
+          "related": ["religions/luminance", "organizations/church-of-luminance", "nations/vardoran"],
           "colorKey": "yellow"
         },
         {
@@ -310,6 +483,8 @@
           "name": "Omen Plateau",
           "order": 12,
           "tagline": "Where the sun repels all but the hardened",
+          "aliases": ["Zaladran", "The Bramblescar"],
+          "related": ["nations/welronz", "creatures/bestiary", "cosmology/astronomy"],
           "colorKey": "stone"
         },
         {
@@ -317,6 +492,8 @@
           "name": "Pisciv Vol",
           "order": 13,
           "tagline": "The sea is their sanctuary, the ship their church",
+          "aliases": ["Seer's Island", "Princess's Crown"],
+          "related": ["nations/lakkrah", "religions/the-faith-of-the-fish"],
           "colorKey": "cyan"
         },
         {
@@ -324,6 +501,8 @@
           "name": "Qalidran",
           "order": 14,
           "tagline": "The Vampiric Parlor",
+          "aliases": ["The Fifth Hell", "The Inner Palace", "The Five Bodies", "The Vampiric Parlor"],
+          "related": ["religions/the-great-temple-of-qalidran", "races/vampire", "materials/castle-hearts", "nations/miscellaneous-regions"],
           "colorKey": "red"
         },
         {
@@ -331,6 +510,8 @@
           "name": "Sul'uun",
           "order": 15,
           "tagline": "By the Mercy of the Moon, by the Curse of the Sun",
+          "aliases": ["Sul'uun Empire", "Tolra", "Wana Crater"],
+          "related": ["religions/luntoll", "nations/miscellaneous-regions"],
           "colorKey": "rose"
         },
         {
@@ -338,6 +519,8 @@
           "name": "Welronz",
           "order": 16,
           "tagline": "Where Wheat and Cattle Define the Land",
+          "aliases": ["Lake Bannoe", "Archideld"],
+          "related": ["nations/omen-plateau", "nations/aetheria"],
           "colorKey": "lime"
         },
         {
@@ -345,6 +528,8 @@
           "name": "Miscellaneous Regions",
           "order": 17,
           "tagline": "Lands Beyond the Major Nations",
+          "aliases": ["Blaethean Salt Flats", "Nosterra", "Glacian Wilds", "Shattered Peninsula", "Deepwater Lake", "Lythe Rainforest", "Forest of Uln", "Whispering Peaks", "The World's Teeth"],
+          "related": ["nations/the-hallowed-mountains", "nations/qalidran", "nations/suluun", "cosmology/endless-sea"],
           "colorKey": "gray",
           "wide": true
         }
@@ -364,42 +549,95 @@
           "name": "The Great Temple of Qalidran",
           "order": 1,
           "tagline": "Where the Progenitor's word becomes law",
-          "colorKey": "red"
+          "colorKey": "red",
+          "aliases": ["The Second Descendant", "Scarlet Tome"],
+          "related": ["nations/qalidran", "races/vampire", "magic/blood-magic"]
         },
         {
           "slug": "luntoll",
           "name": "Luntoll",
           "order": 2,
           "tagline": "Balancing the sun's curse and the moon's mercy",
-          "colorKey": "gold"
+          "colorKey": "gold",
+          "aliases": ["The Faith of Sul'uun"],
+          "related": ["nations/suluun", "religions/light-worship"]
         },
         {
           "slug": "the-faith-of-the-fish",
           "name": "The Faith of the Fish",
           "order": 3,
           "tagline": "Where all life rests upon the divine fish",
-          "colorKey": "blue"
+          "colorKey": "blue",
+          "aliases": ["The Fish", "The Holy Fish"],
+          "related": ["nations/frankleburg", "religions/luminance"]
         },
         {
           "slug": "the-drift",
           "name": "The Drift",
           "order": 4,
           "tagline": "Where everything drifts and nothing remains the same",
-          "colorKey": "violet"
+          "colorKey": "violet",
+          "related": ["magic/shadow-magic", "races/vampire"]
         },
         {
           "slug": "aetherian-tenets",
           "name": "Aetherian Tenets",
           "order": 5,
           "tagline": "Living in harmony with the cycles of existence",
-          "colorKey": "sky"
+          "colorKey": "sky",
+          "related": ["nations/aetheria", "races/talam"]
         },
         {
           "slug": "faith-of-shifting-eons",
           "name": "Faith of Shifting Eons",
           "order": 6,
           "tagline": "The eternal cycle of storm and stillness",
-          "colorKey": "blue"
+          "colorKey": "blue",
+          "aliases": ["The cycle of existence and thought", "Storm Speaker", "Frost Father"],
+          "related": ["nations/hafjallheim", "magic/storm-magic", "magic/frost-magic"]
+        },
+        {
+          "slug": "luminance",
+          "name": "Luminance",
+          "order": 7,
+          "tagline": "The foremost religion in the world by number of practitioners",
+          "colorKey": "yellow",
+          "aliases": ["Reginald the Humble", "Potamia", "Jubilee", "Vanya", "Solarus sect", "Goldsteeple sect"],
+          "related": ["organizations/church-of-luminance", "religions/light-worship", "nations/novosvet", "magic/light-magic"]
+        },
+        {
+          "slug": "light-worship",
+          "name": "Light Worship",
+          "order": 8,
+          "tagline": "Time, like the sun, is a circle.",
+          "colorKey": "gold",
+          "aliases": ["Dishi"],
+          "related": ["nations/the-hallowed-mountains", "religions/luminance", "religions/luntoll"]
+        },
+        {
+          "slug": "curiosity",
+          "name": "Curiosity",
+          "order": 9,
+          "tagline": "Reality is only ever experienced through imperfect models",
+          "colorKey": "teal",
+          "related": ["magic/illusion-magic", "religions/impermanence"]
+        },
+        {
+          "slug": "impermanence",
+          "name": "Impermanence",
+          "order": 10,
+          "tagline": "Erasure, nothingness, absence",
+          "colorKey": "violet",
+          "related": ["magic/chaos-magic", "religions/curiosity"]
+        },
+        {
+          "slug": "the-circling-storm",
+          "name": "The Circling Storm",
+          "order": 11,
+          "tagline": "Ruling superstition of the Lakkrah Archipelago",
+          "colorKey": "cyan",
+          "aliases": ["Circling Storm", "Stormsure"],
+          "related": ["nations/lakkrah", "races/mytt"]
         }
       ]
     },
@@ -418,7 +656,9 @@
           "order": 1,
           "tagline": "Before magic, there was faith",
           "colorKey": "yellow",
-          "icon": "church-of-luminance"
+          "icon": "church-of-luminance",
+          "aliases": ["The Church of Luminance", "Solarus"],
+          "related": ["religions/luminance", "nations/novosvet", "organizations/dunley-militia", "systems/citizenship"]
         },
         {
           "slug": "the-archivum",
@@ -426,7 +666,9 @@
           "order": 2,
           "tagline": "Understanding over control",
           "colorKey": "teal",
-          "icon": "the-archivum"
+          "icon": "the-archivum",
+          "aliases": ["Archivum"],
+          "related": ["nations/vardoran", "cosmology/astronomy", "magic/places-of-power"]
         },
         {
           "slug": "trancendum",
@@ -434,7 +676,9 @@
           "order": 3,
           "tagline": "Beyond the limits of flesh",
           "colorKey": "chartreuse",
-          "icon": "trancendum"
+          "icon": "trancendum",
+          "aliases": ["The Trancendum", "Henry Blackbrew", "Rustlock"],
+          "related": ["nations/norus", "materials/radium", "organizations/church-of-luminance", "systems/citizenship"]
         },
         {
           "slug": "noctum",
@@ -442,7 +686,9 @@
           "order": 4,
           "tagline": "Until Dracula returns",
           "colorKey": "slate",
-          "icon": "noctum"
+          "icon": "noctum",
+          "aliases": ["The Legion of Noctum", "Legion of Noctum", "Cult of Noctum"],
+          "related": ["nations/vardoran", "nations/qalidran", "organizations/dunley-militia"]
         },
         {
           "slug": "vampire-hunters-guild",
@@ -450,7 +696,9 @@
           "order": 5,
           "tagline": "Three centuries in blood",
           "colorKey": "gray",
-          "icon": "vampire-hunters-guild"
+          "icon": "vampire-hunters-guild",
+          "aliases": ["VHG", "Vampire Hunters Guild"],
+          "related": ["races/vampire", "races/werewolf", "nations/vardoran"]
         },
         {
           "slug": "farbane-bandits",
@@ -458,7 +706,9 @@
           "order": 6,
           "tagline": "Survival is the only law",
           "colorKey": "orange",
-          "icon": "farbane-bandits"
+          "icon": "farbane-bandits",
+          "aliases": ["The Farbane Bandits"],
+          "related": ["nations/vardoran", "organizations/dunley-militia", "creatures/bestiary"]
         },
         {
           "slug": "dunley-militia",
@@ -466,7 +716,9 @@
           "order": 7,
           "tagline": "Always there",
           "colorKey": "green",
-          "icon": "dunley-militia"
+          "icon": "dunley-militia",
+          "aliases": ["The Dunley Militia"],
+          "related": ["nations/vardoran", "organizations/church-of-luminance", "organizations/noctum", "systems/citizenship"]
         },
         {
           "slug": "venomblades",
@@ -474,7 +726,9 @@
           "order": 8,
           "tagline": "Corruption has a purpose",
           "colorKey": "violet",
-          "icon": "venomblades"
+          "icon": "venomblades",
+          "aliases": ["Venom Blades", "Megara", "Venom Sap"],
+          "related": ["nations/vardoran", "organizations/church-of-luminance", "magic/light-magic"]
         }
       ]
     },
@@ -491,6 +745,7 @@
           "name": "Vampire",
           "order": 1,
           "tagline": "Centuries of hunger, an eternity of shadow",
+          "related": ["magic/reconstitution", "magic/blood-magic", "nations/qalidran", "commands/onboarding"],
           "colorKey": "red",
           "blurb": "You are a vampire, a creature of the night bound by an eternal thirst. Your existence is a cycle of feeding, hiding, and rising. The sun is your enemy, but the darkness is your domain. You command blood magic, move with preternatural speed, and your senses pierce the veil of night. But every gift has a price, and your hunger is never truly sated."
         },
@@ -499,6 +754,7 @@
           "name": "Human",
           "order": 2,
           "tagline": "No birthright. No limit.",
+          "related": ["commands/onboarding", "systems/mortality-contract", "commands/mortality", "magic/meridians"],
           "colorKey": "sky",
           "blurb": "You are human, untainted by the curse of vampirism but no less capable. Where vampires rely on dark gifts, you rely on wit, will, and the enduring fire of mortality. You walk freely in sunlight, forge alliances where others see only prey, and your ambition is unbounded by the limitations of the damned."
         },
@@ -507,6 +763,7 @@
           "name": "Werewolf",
           "order": 3,
           "tagline": "New to this world, already hunted",
+          "related": ["systems/mortality-contract", "commands/onboarding", "organizations/vampire-hunters-guild"],
           "colorKey": "orange",
           "blurb": "You are a werewolf, a creature caught between two natures. By day you walk among mortals, but when the moon rises the beast stirs. Your strength, speed, and senses far outstrip any natural predator. The curse grants you power, but control is a constant battle, and every transformation threatens to be your last."
         },
@@ -515,6 +772,7 @@
           "name": "Mytt",
           "order": 4,
           "tagline": "Ancient. Elsewhere. Not from here.",
+          "related": ["commands/onboarding", "commands/mytt-blood", "magic/paired-schools", "magic/reconstitution"],
           "colorKey": "violet",
           "blurb": "You are a Mytt, a being whose form is suffused with raw magical energy. Mortal flesh anchors you to the physical world, but you were never wholly of it. Magic is not something you study. It is something you are. Spells flow through you like breath, and the veil between worlds is thinner in your presence."
         },
@@ -523,6 +781,7 @@
           "name": "Talam",
           "order": 5,
           "tagline": "Changed by magic, bound to the wild",
+          "related": ["commands/onboarding", "systems/mortality-contract", "systems/citizenship"],
           "colorKey": "green",
           "blurb": "You are Talam, changed by magic and bound to the wild. The earth reshaped you when the world began to change, leaving you as an imperfect joining between man and nature. Whether changed under the sun, the moon, or the twilight between them, you carry the wild within you."
         }
@@ -730,7 +989,7 @@
       "group": "playing",
       "icon": "console",
       "colorKey": "slate",
-      "layout": "tabs",
+      "layout": "catalog",
       "entries": [
         {
           "slug": "onboarding",
@@ -843,12 +1102,6 @@
       "layout": "grid",
       "entries": [
         {
-          "slug": "magic",
-          "name": "Magic",
-          "colorKey": "teal",
-          "order": 1
-        },
-        {
           "slug": "citizenship",
           "name": "Citizenship",
           "colorKey": "sky",
@@ -867,16 +1120,11 @@
           "order": 4
         },
         {
-          "slug": "world-particulars",
-          "name": "World Particulars",
-          "colorKey": "stone",
-          "order": 5
-        },
-        {
           "slug": "faq",
           "name": "Frequently Asked Questions",
           "colorKey": "violet",
-          "order": 6
+          "aliases": ["FAQ", "World Particulars", "Blind Characters", "Blindness"],
+          "order": 5
         }
       ]
     }

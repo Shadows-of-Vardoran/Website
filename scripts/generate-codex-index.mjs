@@ -12,6 +12,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { playerCatalog, addGuide, commandEntries } from './player-commands.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CODEX = path.join(ROOT, 'static', 'content', 'codex');
@@ -142,10 +143,17 @@ async function main() {
   const warnings = [];
   const errors = [];
   const entries = [];
+  let catalog;
 
   for (const collection of manifest.collections) {
     const dir = path.join(CODEX, collection.id);
     const slugs = new Set();
+    if (collection.layout === 'catalog') {
+      const commandsDir = path.join(CODEX, '..', 'commands');
+      const source = JSON.parse(await fs.readFile(path.join(commandsDir, 'commands.json'), 'utf8'));
+      const overrides = JSON.parse((await readIfExists(path.join(commandsDir, 'commands.overrides.json'))) ?? '{}');
+      catalog = playerCatalog(source, overrides, collection.entries);
+    }
 
     for (const entry of collection.entries ?? []) {
       slugs.add(entry.slug);
@@ -153,7 +161,7 @@ async function main() {
       const body = await readIfExists(path.join(dir, `${entry.slug}.md`));
       if (body === null) warnings.push(`missing entry file '${relFile}'`);
 
-      const parts = [body ?? ''];
+      const parts = [collection.layout === 'catalog' ? addGuide(catalog, entry.slug, body ?? '') : (body ?? '')];
       if (collection.layout === 'picker') {
         const leveling = await readIfExists(path.join(dir, `${entry.slug}${LEVELING_SUFFIX}`));
         if (leveling !== null) parts.push(leveling);
@@ -173,6 +181,7 @@ async function main() {
       });
     }
 
+    if (collection.layout === 'catalog') entries.push(...commandEntries(catalog, collection));
     for (const file of await listEntryFiles(dir)) {
       const slug = file.slice(0, -'.md'.length);
       if (!slugs.has(slug)) errors.push(`'${collection.id}/${file}' is in the collection folder but not in the manifest`);
@@ -187,6 +196,7 @@ async function main() {
   }
 
   const index = { generatedAt: new Date().toISOString(), entries };
+  if (catalog) await fs.writeFile(path.join(CODEX, 'player-commands.json'), JSON.stringify(catalog), 'utf8');
   await fs.writeFile(OUTPUT, JSON.stringify(index, null, 2) + '\n', 'utf-8');
 
   const bytes = (await fs.stat(OUTPUT)).size;

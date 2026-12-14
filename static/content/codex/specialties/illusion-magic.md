@@ -1,30 +1,21 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-teal-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-teal-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Werewolves cannot learn illusion magic. You cannot practice it alongside elemental or druidic magic.<br>Mytts may take either Chaos or Illusion magic, but not both.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-teal-800/60"><span class="text-base font-cinzel font-bold uppercase tracking-wider text-teal-500 block mb-1">Restriction</span><span class="block text-base leading-relaxed text-tprimary-50">Werewolves cannot learn illusion magic. You cannot practice it alongside elemental or druidic magic.<br>Mytts may take either Chaos or Illusion magic, but not both.</span></div>
 
-An illusionist gives physical form to what they imagine. An illusory key can
-turn a lock, provided the caster knows how to shape the teeth. More power
-cannot supply a detail the caster never learned.
+Give an illusion a visible or physical form. Open a ticket before you use a ritual or device to sustain it. See [Illusion Magic](/codex?page=magic/illusion-magic) for roleplay rules, consent, and tickets.
 
-An illusion made in haste may shimmer at the edges or lack a detail that
-someone familiar with the original would notice. A careful copy can look and
-feel genuine. In that case, only magic can reveal the difference.
+### Rank 1, Practicing
 
-## What You Can Do
+**Q, E, Dash, R, C, Ult.** `banshee_wail`, `cursed_smith_axes`
 
-- Give temporary form to an object, a structure, or a creature you understand.
-- Create a sound, a scent, or a taste.
-- Use an illusory wall for shelter or an illusory blade to cut. The cut remains
-  after the blade disappears.
+### Rank 2, Proficient
 
-## What You Cannot Do
+**Q, E, Dash, R, C, Ult.** `poloma_hard_projectile`, `poloma_otherside`
 
-- You cannot make an illusion permanent. If you sustain it yourself, it ends
-  when you stop channeling or lose focus. A ritual or device can sustain it
-  for you. Open a ticket first, as described in [Illusion Magic](/codex?page=magic/illusion-magic).
-- You cannot erase an object. You can damage it with something you conjure.
-- You cannot give an illusory creature a mind of its own.
-- You cannot put thoughts, memories, or sensations directly into another mind.
+### Rank 3, Seasoned
 
-## Features
+**All except Q.** `hammer_slam`
 
-- Access to illusion magic-themed abilities at each specialty level. Use the
-  [Abilities Commands](/codex?page=commands/abilities) to assign abilities to your spell slots.
+**Ult only.** `illusion_serpent`
+
+### How to Use This Specialty
+
+Use `.sov spell list` to see your spells. Use `.sov spell set <slot> <name>` to equip one. For example, `.sov spell set q banshee_wail`. See [Ability Commands](/codex?page=commands/abilities).

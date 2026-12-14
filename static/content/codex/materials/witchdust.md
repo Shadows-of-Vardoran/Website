@@ -8,7 +8,7 @@ Ritualists explain it to apprentices with a jar of water. A charged gem holds ma
 
 Miners in Vardoran know the look of a witch cluster, a crust of glittering crystal grown into a vein of gems. Clusters form in gem veins all over the world, and in Vardoran they grow in the quartz and blood crystal veins. <span class="text-accent">Vardoran holds more witchdust than anywhere else in the world.</span> Mining a cluster gives witchdust. Prospectors will tell you that you never find it where there is silver, and so far nobody has proven them wrong.
 
-It can also be made. Not long ago researchers found that sunlight focused through a charged ruby lens turns the magic it touches into witchdust, and a little of it drips out at the narrowest point of the beam.
+Researchers in Vardoran found a way to make witchdust in broad daylight. They focused sunlight through a charged ruby lens. Where the beam narrowed to a point, the magic it touched turned to witchdust and fell in little drops.
 
 ## Handling It
 

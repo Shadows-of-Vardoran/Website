@@ -1,14 +1,19 @@
-<h1 id="the-hallowed-mountains" class="leading-none">The Hallowed Mountains</h1>
-*The Hidden People Beyond the Pass*
+<dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 my-5 rounded-lg bg-background-800/60 p-4">
+  <div><dt class="text-accent font-bold">Position</dt><dd>On the western continent, directly west of Vardoran and west of Norus. North of Novosvet, south of Hafjallheim, and east of Sul'uun.</dd></div>
+  <div><dt class="text-accent font-bold">Founded</dt><dd>No formal founding</dd></div>
+  <div><dt class="text-accent font-bold">Government</dt><dd>None. Independent monasteries and valley communities</dd></div>
+  <div><dt class="text-accent font-bold">Peoples</dt><dd>Valley dwellers and monks, nearly all human</dd></div>
+  <div><dt class="text-accent font-bold">Calendar</dt><dd>Counts in cycles of ten years, resetting every century</dd></div>
+</dl>
 
 ## Historical Overview
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-slate-800/60 to-slate-950/80 flex-shrink-0 border border-slate-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Most historians reckon that the oldest monasteries and permanent settlements in The Hallowed Mountains predate the founding of Nosterra by centuries. However, the oldest surviving records discussing the region only date back so far as 900 years ago.</p>
-    <p>The people of The Hallowed Mountains struggle to identify their own records. The general populace do not have a common language or writing system, instead speaking in a variety of sister languages each distinct to the particular valley that village lies in. Furthermore, the region does not use the common calendar. Instead, they count the years in ten cycles of ten, so every century their calendar resets to year 1, making their records difficult to parse for the outsiders who do gain entry.</p>
-    <p>The people of The Hallowed Mountains therefore consider their culture and history to be cyclical, static, and unchanging.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Most historians believe the oldest monasteries and permanent settlements in the Hallowed Mountains predate the founding of Nosterra by centuries. The oldest surviving records that discuss the region only go back about 900 years.</p>
+    <p>The people struggle to identify their own records. The general population has no common language or writing system. They speak a family of sister languages, each distinct to the valley a village sits in. They also do not use the common calendar. They count the years in ten cycles of ten, so their calendar resets to year 1 every century. That makes their records very hard for outsiders to read, even when an outsider gets in.</p>
+    <p>The people therefore see their culture and history as cyclical, static, and unchanging.</p>
   </div>
 </div>
 
@@ -16,11 +21,11 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-slate-800/60 to-slate-950/80 flex-shrink-0 border border-slate-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>There are two distinct groups that live within The Hallowed Mountains, those who live in the valleys, and those who live on the mountains.</p>
-    <p>The Valley-Dwellers are pastoralists who graze goats, yaks, and other animals for their milk and meat. It is a simple and often cold life, but a fulfilling one. These people do move from valley to valley on occasion to find better grazing lands for their herds, but their settlements can last a number of years, so they are not truly nomadic or sedentary.</p>
-    <p>The Monks however live in beautiful elaborate monasteries that dot the peaks of the highest spires. These people seek enlightenment by separating themselves from the materiality of the world as much as possible. However, they do still need food, shelter, and beauty. So, they train. The monks give these Hallowed Mountains their name. And although the mountains are considered impenetrable to most, the monks can take travelers through, at a steep cost.</p>
-    <p>The Hallowed Mountains are not a formal government at all. Most of the monasteries barely interact with one another, but these people have retained their independence through their dedication to thriving in such an inhospitable land.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Two groups live in the mountains: those in the valleys and those on the peaks.</p>
+    <p><strong class="text-accent">Valley dwellers</strong> are pastoralists. They graze goats, yaks, and other animals for milk and meat. The life is simple and often cold, but fulfilling. They move from valley to valley when grazing runs thin, but a settlement can last for years, so they are neither truly nomadic nor truly settled.</p>
+    <p><strong class="text-accent">Monks</strong> live in elaborate monasteries on the highest spires. They seek enlightenment by separating themselves from the material world as much as they can. They still need food, shelter, and beauty, so they train for them. The monks give the mountains their name. The range is thought impassable, but the monks can take travellers through for a steep price.</p>
+    <p>The Hallowed Mountains have no formal government. Most monasteries barely deal with one another. These people kept their independence by being dedicated enough to thrive in an inhospitable land.</p>
   </div>
 </div>
 
@@ -28,11 +33,12 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-slate-800/60 to-slate-950/80 flex-shrink-0 border border-slate-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>With the rise of magic, many monks who have spent decades in careful introspection and honing of their bodies, minds, and souls, find that they have natural aptitudes towards magics of Light and Frost.</p>
-    <p>Nearly all the people of the mountains are human. Vampires rarely stay long in a region with so little prey, so little cover from the sun, and so many capable light-wielders, even before the rise of light magic, vampires found the monks to be difficult prey. Werewolves do have a niche within the mountains, though far away from the civilized regions. Werewolves can survive in the cold through their hunting, and the region is so sparsely populated they do little harm to anyone but wandering and foolish travelers.</p>
-    <p>Talam and Mytts are welcomed within both the high monasteries and the pastoral folk of the valleys. The people are happy to adapt foreign beliefs and compromise them with their own so long as the individuals are happy to do the same. Anyone too pushy with outside beliefs will be laughed out of a village or excluded from a monastery.</p>
-    <p>If willing, a Talam or Mytt could completely adopt this culture and live a happy, albeit simple life within The Hallowed Mountains.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>With the rise of magic, many monks who spent decades in careful introspection and training of body, mind, and soul found natural aptitude for Light and Frost magic.</p>
+    <p>Nearly everyone in the mountains is human.</p>
+    <p>Vampires rarely stay. The region has little prey, little cover from the sun, and many capable Light wielders. Even before Light magic rose, the monks were difficult prey.</p>
+    <p>Werewolves have a place in the mountains, far from the settled areas. They survive the cold by hunting, and the land is empty enough that they harm nobody but wandering fools.</p>
+    <p>Talam and Mytts are welcomed in both the high monasteries and the pastoral valleys. The people are happy to adopt outside beliefs and blend them with their own, as long as the newcomer does the same. Anyone too pushy with outside beliefs is laughed out of a village or excluded from a monastery. A Talam or Mytt who is willing can adopt the culture completely and live a simple, happy life there.</p>
   </div>
 </div>
 
@@ -40,9 +46,9 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-slate-800/60 to-slate-950/80 flex-shrink-0 border border-slate-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The monks drove off the incursions of Dracula when he rose to power, or rather, the lands themselves did. With the rise of magic in the following years, the monks are having to dedicate more time than ever to the defense of The Hallowed Mountains. Incursion into the lands from an organized power would lead to the death of their culture.</p>
-    <p>The monks have few allies and see enemies all around them. But they adhere strictly to practices of pure defense and resist the taking of another life in all but the most dire circumstances. Monks who find themselves drawn to more direct theories of politics and leadership find themselves cast out into the rest of the world.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>The monks drove off Dracula's incursions when he rose, or the lands did. With magic rising, the monks spend more time than ever defending the mountains. A coordinated invasion by an organised power would end their culture.</p>
+    <p>The monks have few allies and see enemies on every side. They hold strictly to pure defence and refuse to take a life except in the most dire circumstances. Monks drawn toward politics or leadership are cast out into the wider world.</p>
   </div>
 </div>
 
@@ -52,8 +58,8 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-slate-800/60 to-slate-950/80 flex-shrink-0 border border-slate-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The common name for the monastery built at the peak of the highest mountain in the range. That monastery faces westward and overlooks many valleys of the mountains. It is a tradition to pray eastward during the sunrise in the valleys immediately nearest to this monastery.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>The monastery at the peak of the highest mountain in the range. It faces west and looks over many valleys. In the valleys nearest to it, the tradition is to pray east at sunrise.</p>
   </div>
 </div>
 
@@ -61,8 +67,8 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-slate-800/60 to-slate-950/80 flex-shrink-0 border border-slate-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Moves annually between the valleys. Once a year, the people of the valleys converge to trade, party, and celebrate the turning of the year. This movement usually occurs in early summer and they remain together for a full month. This time is when many marriages happen as the people excitedly mingle between normally isolated tribes. The monks abstain from visiting the Roving Bazaar.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>A market that moves between valleys once a year. In early summer the valley people gather to trade, celebrate the turning of the year, and stay together for a full month. Many marriages are made there, as normally isolated communities mix. The monks do not attend.</p>
   </div>
 </div>
 
@@ -70,8 +76,8 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-slate-800/60 to-slate-950/80 flex-shrink-0 border border-slate-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Rumored to lie within the Hallowed Mountains. Myrverious claims to be the first of all vampires and has been cast out completely from vampire society. The people of the Mountains are essentially unaware of his presence, lending credence to the idea that he might simply be an urban legend.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Rumoured to lie somewhere in the mountains. Myrverious claims to be the first of all vampires and has been cast out of vampire society entirely. The mountain people are unaware of him, which lends weight to the idea that he is only a legend.</p>
   </div>
 </div>
 
@@ -79,7 +85,7 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-slate-800/60 to-slate-950/80 flex-shrink-0 border border-slate-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>This region invented the base-10 counting system commonly used in modern day.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>The region invented the base 10 counting system that the modern world uses.</p>
   </div>
 </div>

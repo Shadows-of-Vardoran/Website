@@ -1,3 +1,8 @@
+<div class="mb-6 px-4 py-3 rounded border border-amber-600/70 bg-amber-950/20">
+  <span class="block mb-1 font-cinzel font-bold uppercase tracking-wider text-amber-300">Changes are pending</span>
+  <span class="text-tprimary-50">These are the Season 3 rules. The team is still reviewing the Mortality Contract for Season 4.</span>
+</div>
+
 The mortality contract applies to all mortal player races. It governs how injuries are classified, when medical RP is required, and what happens when a character reaches the end of their mortality. The specific settings that determine how many critical injuries a race can survive, and what options are available upon death, are defined in each race's own document.
 
 <div class="p-4 rounded border border-tprimary-900/30 bg-background-800/60 text-[0.925rem]">

@@ -1,31 +1,31 @@
-To be a blacksmith is to understand the steel in your hands and the
-possibilities hidden within it. Where others see a finished weapon, a blacksmith
-sees what it could become with the right reshaping. The forge is not just a
-workplace. It is where intention meets metal.
+Change the abilities on a held weapon. Forging costs materials. Use `.sov forge list <slot>` to find abilities that match the slot and the handedness of the weapon.
 
-## RP Themes
+### Rank 1, Practicing
 
-- Weapon design, modification, and the pursuit of the perfect blade.
-- Metal crafting in all its forms, from precision components to crude structural
-  parts.
-- Shaping raw materials into functional and decorative forms through forging,
-  tempering, and annealing.
-- The relationship between smith and forge, discipline, heat, and timing.
-- Reputation and craftsmanship, the weight of a name stamped into steel.
+Forge the Q ability with `.sov forge q <ability>`.
 
-## Features
+**Q, E, Dash, R, C, Ult.** `stalker_projectile`
 
-- Access to modded commands that allow you to change the weapon ability on the
-  Q, E, and auto-attack slots of a weapon. Higher blacksmithing levels unlock
-  more slots: level 1 grants the Q slot, level 2 grants the E slot, and level 3
-  grants the auto-attack slot.
-- Abilities placed on a weapon must follow handedness, which ensures the ability
-  looks appropriate on the weapon.
-- Changing weapon abilities costs materials.
-- Assign a custom name to an item, displayed when someone uses the inspect
-  command, equips the weapon, or uses a weapon emote with it.
-- Weapons forged by a blacksmith can normally only be reforged by that same
-  blacksmith. Blacksmiths may toggle this restriction off for weapons they have
-  forged.
-- See the [Blacksmithing Commands](/codex?page=commands/blacksmithing) section for command
-  syntax and usage.
+**Recipes.** `bone_reaper`, `bone_slashers`, `reinforced_bone_reaper`, `reinforced_bone_slashers`, `copper_reaper`, `copper_slashers`, `merciless_copper_reaper`, `merciless_copper_slashers`
+
+### Rank 2, Proficient
+
+Forge the E ability with `.sov forge e <ability>`.
+
+**Q, E, Dash, R, C, Ult.** `v_hunter_melee_straight`
+
+**Recipes.** `iron_reaper_undead_general`
+
+### Rank 3, Seasoned
+
+Forge the primary attack with `.sov forge primary <ability>`.
+
+**Q, E, Dash, R, C, Ult.** `stalker_spike_trap`, `seismic_jump`
+
+### How to Use This Specialty
+
+Use `.sov spell list` to see your spells. Use `.sov spell set <slot> <name>` to equip one. For example, `.sov spell set q stalker_projectile`. See [Ability Commands](/codex?page=commands/abilities).
+
+Use `.sov forge name` and `.sov forge desc` to identify your work. The name appears during inspection, when equipped, and in weapon emotes. Only the original smith can normally reforge the item. Use `.sov forge lock` to change that setting. See [Blacksmithing Commands](/codex?page=commands/blacksmithing).
+
+Use `.sov craftlist` to see available recipes and `.sov craftinfo "<recipeName>"` to check the materials. See [Crafting Commands](/codex?page=commands/crafting).

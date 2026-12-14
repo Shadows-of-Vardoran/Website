@@ -1,62 +1,43 @@
-## The Drift
+Everything is in flux. Nothing can stay as it was. There is no true state of things, and the world is always becoming something else.
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Everything is in flux. Nothing ever can remain as it was. There is no true state of things, the world itself is always in a state of becoming something else. Some people call this corruption, but those people are wrong. The true believers recognize it as the Drift. It is not celebrated, nor is it feared. It is existence itself.</p>
-  </div>
-</div>
+Some people call this corruption. The faithful say those people are wrong. The true name is the Drift. It is not celebrated and it is not feared. It is existence itself.
 
-### Identity
+## Identity
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The biggest question of the faith is this: at what point does something cease to be what it once was? If you replace every plank of a ship, if a kingdom changes rulers a hundred times, if grief and sorrow completely transform a person, what is still the same? They have no answer for this. Instead it becomes the center of meditation and debate.</p>
-  </div>
-</div>
+The central question is simple. <span class="text-accent">At what point does something stop being what it once was?</span>
 
-### Corruption as Distance
+Replace every plank of a ship, one by one. Change a kingdom's ruler a hundred times. Let grief and sorrow remake a person. What is left that is the same?
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Corruption is not viewed as decay. It is viewed as the distance something has drifted. Everything accumulates distance from its origin. Some things go slowly, some catastrophically, some willingly and some unwillingly. A scar is corruption. Wisdom is corruption. Love and hate are corruption. None are inherently violent or wicked. They simply move someone further from who they are.</p>
-  </div>
-</div>
+The faith has no answer. The question is the centre of its meditation and debate.
 
-### The Physical Body
+## Corruption
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The body is the easiest way that the Drift is observed. Scars, age, missing limbs, disease, strength, all evidence that things are not static. The faithful rarely pursue perfect magical healing because they believe scars have become part of someone who is now, not merely damage. This is not a pain cult. They do not go out hurting themselves.</p>
-  </div>
-</div>
+Corruption is not decay. It is the distance something has drifted from its origin. Everything gathers distance.
 
-### The Mind and Memory
+Some things go slowly. Some go catastrophically. Some go willingly and some are dragged. A scar is corruption. Wisdom is corruption. Love and hate are corruption. None of them are inherently violent or wicked. They simply move a person further from who they were.
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Memory is the only thing that can resist Drift. You cannot stop it. You cannot witness it. Families keep detailed history. Names are repeated across generations. Important objects are never made to look new; repairs stay visible. The past is not sacred, but forgetting the path of change is very dangerous.</p>
-  </div>
-</div>
+## The Body
 
-### Shadow Magic and the Drift
+The body is the easiest place to see the Drift. Scars, age, a missing limb, disease, and strength are all evidence that nothing is static.
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Shadow mages are revered because they can actually cause something to Drift. Ordinary people and things change throughout the years. A shadow mage can deliberately change something. They are as much philosophers as they are mages to these practitioners. They are not priests. They are active observers. People who can ask and answer: if I move this further from what it is, what remains after?</p>
-  </div>
-</div>
+The faithful rarely seek perfect magical healing. A scar has become part of who someone is now, not a defect to erase. This is not a pain cult. They do not go out and hurt themselves.
 
-### View on Vampires
+## The Mind
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The faithful are fascinated by vampires. They do not view them as monsters. They are the greatest unanswered question. If someone can become that different, where does identity end? Are they even the same person? Is the human in there somewhere? Has something new genuinely been created? There is no consensus. Some believe that vampires are humans stretched and drifted impossibly thin. Others believe that they are a new ascended being. The debates will likely never end.</p>
-  </div>
-</div>
+<span class="text-accent">Memory is the only thing that can resist the Drift.</span> It cannot be stopped and it cannot be witnessed, so the faithful hold on to what can be remembered.
+
+Families keep detailed histories. Names repeat across generations. Important objects are never restored to look new. Repairs stay visible. The past is not sacred, but forgetting the path of change is dangerous.
+
+## Shadow Magic
+
+Shadow mages are revered, because they can make something drift on purpose.
+
+Everyone and everything changes across the years. A shadow mage can choose the change. To the faithful they are philosophers as much as mages, and observers rather than priests. They ask and answer the question: if I move this further from what it is, what remains after?
+
+## Vampires
+
+The faithful are fascinated by vampires. They do not see monsters. They see the greatest unanswered question.
+
+If a person can become that different, where does identity end? Are they still the same person? Is the human still in there? Has something genuinely new been made?
+
+There is no consensus. Some hold that vampires are humans stretched and drifted impossibly thin. Others hold that they are a new ascended being. The debate will probably never end.

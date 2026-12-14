@@ -1,24 +1,25 @@
-To be a martial artist is to dedicate yourself to the body as weapon and
-instrument. It is discipline, repetition, and the pursuit of physical
-excellence, sharpening what you were born with until it becomes more than
-enough. A martial artist may also practice magic. This is not a rejection of the
-arcane. It is its own discipline, focused on the physical, standing alongside
-magic rather than against it. Where others reach for spells and steel, the
-martial artist reaches inward.
+Add melee attacks and movement abilities to your spell pool. You can also take magic specialties. The slot limits below apply even when an ability name ends in `q` or `e`.
 
-## RP Themes
+### Rank 1, Practicing
 
-- Discipline and the long road of training, repetition, and refinement.
-- Close-quarters combat and the intimacy of fighting without distance or
-  intermediary.
-- The philosophy of the body, pushing physical limits through form, breath, and
-  will.
-- Style and tradition, the lineage of techniques passed from master to student.
-- Restraint and precision, the ability to end a fight in a single strike and the
-  wisdom to know when not to.
+**Q, E, Dash, R, C, Ult.** `mount_travel`
 
-## Features
+**All slots.** `spear_twirl`
 
-- Access to a selection of melee combat abilities at each specialty level,
-  focused on the physical rather than the magical. Use the
-  [Abilities Commands](/codex?page=commands/abilities) to assign abilities to your spell slots.
+**Primary only.** `axe_attack`, `claws_attack`, `hammers_attack`, `mace_attack`, `reaper_attack`, `slashers_attack`, `sword_attack`, `greatsword_attack`, `spear_attack`
+
+### Rank 2, Proficient
+
+**Q, E, Dash, R, C, Ult.** `axe_throw`, `dagger_projectile`
+
+**Q or E.** `axe_q`, `claws_q`, `claws_e`, `mace_q`, `mace_e`, `reaper_q`, `slashers_q`, `sword_q`, `spear_q`, `greatsword_q`, `greatsword_e`, `hammers_q`, `daggers_e`, `daggers_q`, `twinblades_e`, `whip_e`, `pollaxe_q`, `pollaxe_e_recast`
+
+### Rank 3, Seasoned
+
+**Ult only.** `whirlwind`
+
+**Q, E, Dash, R, C, Ult.** `round_kick`
+
+### How to Use This Specialty
+
+Use `.sov spell list` to see your spells. Use `.sov spell set <slot> <name>` to equip one. For example, `.sov spell set q mount_travel`. See [Ability Commands](/codex?page=commands/abilities).

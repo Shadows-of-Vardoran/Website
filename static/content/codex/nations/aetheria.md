@@ -1,16 +1,22 @@
-<h1 id="aetheria-the-land-of-the-air-and-stars" class="leading-none">Aetheria, the Land of the Air and Stars</h1>
-<p class="italic text-tprimary-400">(ay-thee-ree-uh)<br>Founded in 1268</p>
+<dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 my-5 rounded-lg bg-background-800/60 p-4">
+  <div><dt class="text-accent font-bold">Pronunciation</dt><dd>ay-thee-ree-uh</dd></div>
+  <div><dt class="text-accent font-bold">Other Names</dt><dd>Land of the Air and Stars</dd></div>
+  <div><dt class="text-accent font-bold">Founded</dt><dd>1268-AF</dd></div>
+  <div><dt class="text-accent font-bold">Government</dt><dd>The Eleven</dd></div>
+  <div><dt class="text-accent font-bold">Population</dt><dd>About 95 percent Talam</dd></div>
+  <div><dt class="text-accent font-bold">Technology</dt><dd>Forbidden</dd></div>
+</dl>
 
 ## Historical Overview
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Aetheria. The Land of the Air and Stars. It is a collection of three large islands and eight small ones. It is said that Aetheria is a mountain range that rose from the sea with the emergence of magic. Their shores are sharp, and their peaks high above the clouds. The land is difficult to navigate, and thus innately safe from outsiders.</p>
-    <p>Following the emergence of magic in 1268-AF, Talam gathered around the three islands of Aetheria: Solaria, Twilaria, and Lunaria, and formally founded their nation. Aetheria rests atop a multi-pronged magical hotspot. A massive wellspring of natural magics, it acts as a bastion, constantly pushing to balance the surge of magic that occurred. It has made magic and vegetation plentiful, despite the harsh climate of the tall mountains.</p>
-    <p>Aetherians are dedicated to the study of magic. The Talam wish to gather more of their people and to understand the strange world in which they now find themselves. The study of magic is vital, and the passion of all Aetherians.</p>
-    <p>Their nation is a young one, ruled over by the founding Talam who found the islands and declared them home. Aetherians refer to this collective as The Eleven. They serve as a judicial and logistical ruler, deciding where paths will be built and bridges will be implemented. The Eleven are a mix of the three Circles, not favoring one over either of the others.</p>
-    <p>The Eleven are spiritual leaders, trusted elders, and beloved members of their communities. They are listened to when they speak, venerated by their peers for finding the beautiful mountains that Aetherians call home. All eleven of them are Talam.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Aetheria is a collection of three large islands and eight small ones. It is said that Aetheria is a mountain range that rose from the sea when magic emerged. Its shores are sharp and its peaks stand above the clouds. The land is hard to cross, which makes it naturally safe from outsiders.</p>
+    <p>After magic emerged in 1268-AF, Talam gathered around the three main islands, Solaria, Twilaria, and Lunaria, and founded their nation.</p>
+    <p>Aetheria is a massive wellspring of natural magic. That is why magic and plant life are plentiful, despite the harsh climate of the high mountains.</p>
+    <p>Aetherians are dedicated to the study of magic. They want to gather more of their people and to understand the strange world they now live in. The study of magic is vital to them, and it is the shared passion of the nation.</p>
+    <p>The nation is young. It is ruled by the founding Talam who found the islands and claimed them. Aetherians call that group The Eleven. They are a judicial and logistical authority, deciding where roads are built and where bridges go. They are a mix of the three Circles and favour none of them. They are spiritual leaders, trusted elders, and loved members of their communities. All eleven are Talam.</p>
   </div>
 </div>
 
@@ -18,13 +24,13 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Each island is centralized around the Three Circles: Talaghria on Solaria, Talagaela on Twilaria, and Talafaesga on Lunaira. However, travel between the three is encouraged and very common. The mountains are very close together, so much so that the three islands can be walked between during low tide.</p>
-    <p>Large bridges connect the mountains, each made from cables of metal and durable planks of wood. Pillars have been built from the sea to act as foundations for the bridges. They are a modern architectural marvel, able to withstand high winds and the spray of the sea.</p>
-    <p>Known for its exports of rare silks, gems, jewelry, and things not of this world, Aetheria is a land where the impossible is made real, a place of indescribable beauty and grace, of islands that pierce the sky, wreathed in mist and clouds. Its people find joy in the elegant simplicity of a life seeped in magic.</p>
-    <p>Talam culture is synonymous with Aetherian culture. They have a healthy respect for magic and the natural world, living side by side with nature. Balance between the living and the natural world is a core tenant of their beliefs. As is worship of the Sun.</p>
-    <p>Invention that relies on burning machines and bottled lightning is not prized. It is forbidden. For to challenge the power of magic's rule is to challenge the way of the world itself. The balance and natural order is coveted. Those who step outside the lines are swiftly banished from Aetheria's peaks.</p>
-    <p>Aetherians eat from carefully maintained terrace farms and the generous fresh water springs the mountains provide. It is a place of beauty, with abundant waterfalls and curious collections of floating pebbles that circle the highest parts of the mountains. Some Aetherians believe that, should they fully grasp the depths of magic, someday they, too, shall fly.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Each island is centred on one of the Circles. Talaghria hold Solaria, Talageala hold Twilaria, and Talafeasga hold Lunaria. Travel between the three is encouraged and common. The mountains sit close enough that all three islands can be walked between at low tide.</p>
+    <p>Large bridges connect the peaks, built from metal cables and heavy wooden planks, with pillars raised from the sea as foundations. They are a modern architectural marvel, built to stand against high wind and sea spray.</p>
+    <p>Aetheria exports rare silks, gems, and jewellery. It is a place where the impossible is made real. Its people take joy in the elegant simplicity of a life steeped in magic.</p>
+    <p>Talam culture and Aetherian culture are the same thing. They respect magic and the natural world and live beside nature rather than over it. Balance between the living and the natural world is a core belief, and so is worship of the Sun.</p>
+    <p>Invention that burns fuel or bottles lightning is forbidden. To challenge the rule of magic is to challenge the way of the world. The balance and natural order are protected, and those who step outside the lines are banished from the peaks.</p>
+    <p>Aetherians eat from carefully kept terrace farms and from the springs the mountains provide. Waterfalls are abundant. Curious collections of floating pebbles circle the highest peaks. Some Aetherians believe that if they fully grasp the depths of magic, they will fly.</p>
   </div>
 </div>
 
@@ -32,9 +38,9 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>While roughly 95% of the population is Talam, there are others, mostly people with magic, amongst their number. All who share their beliefs or a healthy willingness to learn, are welcome in Aetheria.</p>
-    <p>Magic and the natural world are synonymous and equally valued. The Talam believe in the beauty of the natural world, and the importance of its balance.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>About 95 percent of the population is Talam. The rest are mostly people with magic. Anyone who shares their beliefs, or shows a healthy willingness to learn, is welcome.</p>
+    <p>Magic and the natural world are treated as one and the same, and both are valued.</p>
   </div>
 </div>
 
@@ -42,11 +48,11 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The nation of Aetheria is young, barely created and not yet present on the world stage.</p>
-    <p>They have a healthy distaste for nations like Norus that rely on machines.</p>
-    <p>Aetheria has an antagonistic relationship with both Welronz and Pisciv Vol, as their islands literally appeared in the path of the other nations' major trade route. They have begun to have sea skirmishes with Pisciv Vol in particular, and the northern nation's recent piracy has resulted in the deaths of many Aetherierites.</p>
-    <p>All Aetherians are wary of outsiders, unless those outsiders are visibly Talam. Nova Franka has consistent contact with Aetheria, who they consider to be their closest ally. The two small nations trade in resources, information, and magic. The Talam of Nova Franka have started a cultural practice of visiting Aetheria as a sort of pilgrimage.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Aetheria is young. It has barely been created and is not yet a presence on the world stage.</p>
+    <p>They dislike nations such as Norus that depend on machines.</p>
+    <p>Aetheria is on bad terms with Welronz and Pisciv Vol, because the islands rose in the path of both nations' main trade routes. Sea skirmishes with Pisciv Vol have already begun, and northern piracy has killed many Aetherians.</p>
+    <p>Aetherians are wary of outsiders unless those outsiders are visibly Talam. Nova Franka keeps steady contact with Aetheria and is treated as their closest ally. The two trade resources, information, and magic. Talam in Nova Franka have made a practice of visiting Aetheria as a pilgrimage.</p>
   </div>
 </div>
 
@@ -56,9 +62,8 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The first and tallest peak, Solaria rests to the east and basks in the suns' rays far longer than the other two islands. They grow the bulk of the food here, as Solaria's faces are the softest of the tree mountains, with the most room for terrace farms and people's homes.</p>
-    <p>People live in small mountaintop villages, and around their terrace farms. The main port is at the mountain's base, along with several fishing villages and trade hubs.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>The first and tallest peak, east of the others, and the island that catches the sun longest. It grows most of the food, because its faces are the softest of the three and leave the most room for terrace farms and homes. People live in small villages on the mountaintops and around the farms. The main port sits at the mountain's base, with fishing villages and trade hubs around it.</p>
   </div>
 </div>
 
@@ -66,9 +71,8 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Twilaria is the southernmost island, and rests firmly in Solaria's shadow. As a result, the island only gets light in the latter half of the day. Twilaria is their center of industry, where their tailors raise domesticated silk worms and their artisans build their bridges.</p>
-    <p>The mountaintop is flat, and home to Aetheria's only forest, the Twilight Grove. Maintaining the health of the grove is considered both sacred and vital to the Talam who tend to it. Some live in tree houses, while others permanently camp on the forest floor.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>The southernmost island, held in Solaria's shadow. It only gets light in the second half of the day. It is the centre of industry, where tailors raise domesticated silkworms and artisans build the bridges. The mountaintop is flat and holds Aetheria's only forest, the Twilight Grove. Keeping the grove healthy is sacred and vital. Some live in tree houses, and others camp permanently on the forest floor.</p>
   </div>
 </div>
 
@@ -76,9 +80,8 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Sequestered between the other two islands, Lunaira sees precious little daylight, only glancing at the sun when it is at its highest. There is very little natural vegetation on Lunaira, but it has complex cave systems that are rich in gems and precious metals.</p>
-    <p>Residents of Lunaria dwell primarily in the caves and homes built into the mountainside. It is the steepest of the three islands, and due to the lack of light, is considered the most dangerous despite being the shortest.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Set between the other two, Lunaria sees little daylight and only when the sun is at its highest. There is almost no natural vegetation. It has complex cave systems rich in gems and precious metals. Its people live in the caves and in homes built into the mountainside. It is the steepest of the three and, for the lack of light, the most dangerous, even though it is the shortest.</p>
   </div>
 </div>
 
@@ -86,7 +89,7 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Aetherians believe that as they bolster their magic the mountains will grow taller and thus closer to the sacred Sun.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Aetherians believe that as their magic grows stronger, the mountains will grow taller, and so come closer to the sacred Sun.</p>
   </div>
 </div>

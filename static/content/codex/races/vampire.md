@@ -1,10 +1,10 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-red-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-red-500 block mb-1">Unified Vampire Lore</span><span class="text-base text-tprimary-50">All vampires in Season 3 share a common species lore. This gives players a shared foundation to research, experiment, and discover what vampirism is. There is still plenty of room to make your vampire unique. We ask that you work within the established lore rather than bringing in personalized variations from previous seasons or external media.</span><span class="text-base text-tprimary-50 block mt-2">In addition, we do not allow hybrids such as dhampirs.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-red-800/60"><span class="text-base font-cinzel font-bold uppercase tracking-wider text-red-500 block mb-1">Unified Vampire Lore</span><span class="block text-base leading-relaxed text-tprimary-50">All vampires in Season 3 share a common species lore. This gives players a shared foundation to research, experiment, and discover what vampirism is. There is still plenty of room to make your vampire unique. We ask that you work within the established lore rather than bringing in personalized variations from previous seasons or external media.</span><span class="block text-base leading-relaxed text-tprimary-50 block mt-2">In addition, we do not allow hybrids such as dhampirs.</span></div>
 
 ## Overview
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Three hundred years ago, the first vampire walked the earth, and with them came the first magic this world had ever seen. That magic was blood magic, though your kind did not think of it as blood magic then. It was simply what you were, what you could do, the power that sustained you. Your kind have had centuries since to understand what you are, to build culture and hierarchy and ways of surviving in a world that has always wanted you dead. Most of your kind live within the walls of Qalidran, the vampiric island nation, where bloodlines and generational distance from the Progenitor define everything. You may come from there, or you may not. Either way, its shadow falls on how your kind understand themselves.</p>
     <p>You are sustained by blood. You burn in the sun. Silver harms you in ways that go beyond the physical. Garlic and holy magic are your enemies. These are not weaknesses that can be trained away. They are simply what you are.</p>
     <p>What you gain in return is considerable. You do not age. You do not die of illness or natural causes. Your body can reconstitute from destruction that would end anything else. Blood magic is yours by nature, a birthright rather than a discipline. And with magic now flooding into the world beyond the schools your kind already knew, there is more available to you than any vampire in history has had access to.</p>
@@ -16,15 +16,15 @@
 
 Vampires are the vanilla gameplay experience. All schools of magic are available. No specialties are restricted. Vampires begin play with Bat Form unlocked.
 
-<div class="grid grid-cols-2 max-md:grid-cols-1 gap-4 mt-7">
-  <div class="p-4 rounded bg-background-800/60 border border-tprimary-900/30">
-    <span class="font-cinzel text-xs uppercase tracking-wider text-tprimary-500 block mb-2">Restrictions</span>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-5">
+  <div class="min-w-0 p-4 rounded bg-background-800/60 border border-tprimary-900/30">
+    <span class="font-cinzel text-sm font-bold uppercase tracking-wider text-warm block mb-2">Restrictions</span>
 - No restrictions. Vanilla experience.
 - Sunlight settings are more brutal than normal.
   </div>
-  <div class="p-4 rounded bg-background-800/60 border border-tprimary-900/30">
-    <span class="font-cinzel text-xs uppercase tracking-wider text-tprimary-500 block mb-2">Benefits</span>
-- Bat Form unlocked at start.
+  <div class="min-w-0 p-4 rounded bg-background-800/60 border border-tprimary-900/30">
+    <span class="font-cinzel text-sm font-bold uppercase tracking-wider text-accent block mb-2">Benefits</span>
+- <strong class="text-accent">Bat Form unlocked at start.</strong>
 - Only race capable of wielding blood magic.
 - One of only two races (vampires and humans) capable of wielding necromancy/unholy magic.
   </div>
@@ -32,13 +32,13 @@ Vampires are the vanilla gameplay experience. All schools of magic are available
 
 ## Mortality Contract
 
-No mortality contract. Vampires do not age, do not die of natural causes, and can reconstitute from physical destruction without limit. A vampire only dies when the player decides their story ends. There is no mortality system tracking for this race.
+No mortality contract. Vampires do not age, do not die of natural causes, and can reconstitute from physical destruction without limit. <strong class="text-accent">A vampire only dies when the player decides their story ends.</strong> There is no mortality system tracking for this race.
 
 ## Vampiric Origins
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>There are two distinct origins of vampirism: the Bitten, and the Risen.</p>
     <p>The first, and far more common method, is direct conversion of a human by an existing vampire: the Bitten vampire.</p>
     <p>Vampiric blood contains an active blood magic component capable of rewriting another being's body if the conditions are right. The conversion cannot take hold in a living person. The body's own systems resist and overwrite the changes too quickly. Introduction of a vampire's blood into a living person will kill them outright, or renders them a mindless thrall. When a vampire introduces their blood to a human who dies immediately after, that blood magic then alters them from human to vampire.</p>
@@ -67,7 +67,7 @@ No mortality contract. Vampires do not age, do not die of natural causes, and ca
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Vampires cannot spontaneously come into existence, they were all once human. There are no vampiric children, nor babies born to vampiric parents. Other races, such as the Talam, Mytts, and Werewolves, cannot become vampires.</p>
   </div>
 </div>
@@ -78,7 +78,7 @@ No mortality contract. Vampires do not age, do not die of natural causes, and ca
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>85% to 90% of the world's vampires reside in Qalidran. Their vampiric population measures somewhere between 8,500 and 9,000. There are estimated to be 1,000 to 1,500 vampires living globally outside of Qalidran's walls. These vampires live in small, isolated communities or roam the lands alone.</p>
   </div>
 </div>
@@ -87,7 +87,7 @@ No mortality contract. Vampires do not age, do not die of natural causes, and ca
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Blood bonds may be used to convey basic emotions, current vitality, and status (e.g. reconstituting, death, torpor). One cannot communicate words, images, or complex thoughts via blood bond. Magic may only be spread down blood bonds, but only if you are physically in the same location as the other vampire.</p>
     <p><span class="text-warm font-bold">Blood bonds connect all vampires who are of the same direct bloodline upon their creation.</span> While one's bond with their vampiric sire is very powerful, one will also have innate ties to their immediate vampiric family. However, this tie only extends within one direct generation. A bitten vampire is tied to their sire, their own sirelings, and their siblings, vampires turned by the same vampire who turned them. However, there are no innate blood bonds between one and their sire's vampiric sibling; nor those siblings' own sirelings. It is only those of the closest relations that have bonds upon creation. Some choose to create additional blood bonds with those they are close to, while others do not.</p>
     <h3 class="mt-6 mb-2">Example</h3>
@@ -108,7 +108,7 @@ No mortality contract. Vampires do not age, do not die of natural causes, and ca
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Some clans have "resireing rituals", where they manually undergo the process of creating blood bonds with their new sigilmates, thus folding them formally into the family/sigil/clan. However, the new member would not gain bonds with vampires not present for the ritual, later new additions to the bloodline upon their turning, nor would their bloodline change. They would retain their ties to their own original sireline/bloodline after the ritual, and any of the boons or banes that come with it. It is a ceremonial and binding ritual, yes, but vampires do not possess the power to intrinsically change one's bloodline into another.</p>
     <p>Vampire bloodlines typically determine their favored school of magic, as well as a myriad of minor boons: some may not need sleep, while others may become particularly studious. Each bloodline is unique, with its own quirks and flavor. Banes such as blood curses, additional weaknesses, or personality deficiencies may also be passed down via bloodline.</p>
     <p>How much or how little one's bloodline affects them varies dramatically from vampire to vampire and bloodline to bloodline. Some vampires have no bloodline traits at all; only passing on blood bonds and clan names to those that they sire.</p>
@@ -119,7 +119,7 @@ No mortality contract. Vampires do not age, do not die of natural causes, and ca
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Vampiric culture is not a singular, cohesive thing. Vampires exist across every region of the world, arise under wildly different circumstances, and live out their unlives in contexts shaped by local history, politics, religion, and the communities they came from. Attempting to define a unified vampiric culture would be like attempting to define a unified human culture. The category is too broad and the variation too significant for any single description to hold.</p>
     <p>However, despite the vast and complex world we live in, upwards of 90% of all the world's vampires live within Qalidran's imposing walls. Much of vampiric culture is directly informed by Qalidran's culture as a result. Qalidran is both the epicenter and the origin of the vampiric condition. This fact has spread countless ripples into how vampires conduct themselves, view the world, and navigate their undeaths.</p>
     <p>The Progenitor of vampirism is said to reside in Qalidran, along with his Five Descendants. Those five vampires are widely believed to be the source of the vast majority of vampiric bloodlines. Vampires in Qalidran take pride in their origins, and many can recount their generational lines off the cuff.</p>
@@ -135,7 +135,7 @@ No mortality contract. Vampires do not age, do not die of natural causes, and ca
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Parlor vampires have a core belief that the closer one is to the Progenitor, the fewer bites that have occurred between you and him, directly informs how powerful one's vampiric magics are. First, second, and third generation vampires are said to be worlds' away from a vampire with sixth or seventh generation vampirism.</p>
   </div>
 </div>
@@ -146,7 +146,7 @@ No mortality contract. Vampires do not age, do not die of natural causes, and ca
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Vampires are social creatures, and by and far live in collectives called sigils or clans. The terms are used interchangeably, and are a necessity for survival. Especially if they live outside of Qalidran, where humans, werewolves, and vampire hunters exist around every corner to try and force them to final death.</p>
     <p>Within Qualidran, around 2/3rds of the sigils are Bloodline Sigils, meaning that most vampires within them are direct vampiric relations to one another. These groups vary in size from five to fifty.</p>
     <p>In Qalidran there is a social practice of declaring a new clan or sigil, usually resulting in one clan splitting in-two because they simply grew too large to manage. A vampire may have blood bonds with vampiric siblings who have departed into another official clan as a result. These are sometimes referred to as Sister Sigils; as the two clans have similar heritage and blood bonds stretching between them.</p>
@@ -160,7 +160,7 @@ No mortality contract. Vampires do not age, do not die of natural causes, and ca
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>The standard vampire; and the most common variety. Bitten vampires are drained by their sire, given a bit of their maker's blood, and then laid down within the earth. Should all go well they will rise upon the next rising moon in undeath. If unlucky, they will never complete the transformation and either rise a thrall or never crawl from their grave at all.</p>
     <p>Micro-cultures for the Bitten vary, and are informed by the oldest members' cultural origins. Some clans are casual and warm with one another, while others function as businesses or rigid formal hierarchies.</p>
     <p>Sigils/Clans are treated similarly to family units. While there is no concept of mothers or fathers, one's sigil is one's <em>family.</em> They are most Bitten vampires' closest companions. A Bitten vampire's bloodline is composed of their friends, their family, their business partners, and their peers.</p>
@@ -176,7 +176,7 @@ No mortality contract. Vampires do not age, do not die of natural causes, and ca
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Those made of non-bitten magical means tend to be alone upon their manifestation. It would be exceptionally rare for two vampires to rise from the same curse or magical bloom. They have no innate blood bonds upon their creation, and some may struggle to form them with their fellow vampires as a result of their unique origin of vampirism.</p>
     <p>They are far less social with other vampires because they are not innately led into a built-in community. There are Risen vampires that have never met another vampire, and are utterly unaware of vampiric customs, practices, and social norms.</p>
     <p>It is relatively common for multiple Risen vampires to create a Quilted clan, choosing to forgo isolation for the sake of survival. These clans are small and composed of diverse vampires from all over the world. Many are nomadic, as discovery amongst humans is a sure death.</p>
@@ -195,7 +195,7 @@ No mortality contract. Vampires do not age, do not die of natural causes, and ca
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Risen vampires commonly abandon sirelings, either because they do not possess innate blood bonds, or because they sired a new vampire entirely by accident. In some cases, the blood bond between sire and sireling is so weak it goes completely unnoticed. As a result, it is less common to find large bloodlines of Risen vampires in a single sigil.</p>
     <p>Risen vampire Bloodlines are still referred to as such even if there are multiple generations. This is largely due to Qalidran's cultural influence. Without a tie to the Progenitor nearly all Risen clans are shuffled into the same box, regardless of their size.</p>
   </div>

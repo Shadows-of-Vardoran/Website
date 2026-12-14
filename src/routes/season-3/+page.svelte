@@ -15,10 +15,10 @@
     'playable-races': 'races',
     citizenship: 'systems/citizenship',
     specialties: 'specialties',
-    magic: 'systems/magic',
+    magic: 'magic',
     'mortality-contract': 'systems/mortality-contract',
     'magic-tech-ceiling': 'systems/rp-limitations',
-    'world-particulars': 'systems/world-particulars',
+    'world-particulars': 'systems/faq',
     commands: 'commands',
     faq: 'systems/faq',
   };

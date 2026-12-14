@@ -9,6 +9,7 @@ docs
 
 # Generated Codex search index, built by `yarn gen:codex`
 /static/content/codex/search-index.json
+/static/content/codex/player-commands.json
 
 # OS
 .DS_Store

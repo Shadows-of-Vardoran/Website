@@ -1,117 +1,123 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-violet-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-violet-500 block mb-1">Restricted Magic Schools</span><span class="text-base text-tprimary-50">Mytts cannot channel blood, unholy, elemental, or druidic magic.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-violet-800/60"><span class="text-base font-cinzel font-bold uppercase tracking-wider text-violet-500 block mb-1">Restricted Magic Schools</span><span class="block text-base leading-relaxed text-tprimary-50">Mytts cannot channel blood, unholy, elemental, or druidic magic.</span></div>
 
 ## Overview
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>You do not belong here. You have always known this, in whatever way knowing works for something like you.</p>
-    <p>You existed long before any of this. Long before the world had a word for magic, long before mortals had drawn their first map or built their first wall, you were already something. Somewhere else, in a state of existence that does not translate cleanly into mortal language, you simply were. Ancient in ways that have no useful measure here. Aware. Present. Yourself.</p>
-    <p>And then something shifted, and you followed it, the way water follows a crack in stone, not entirely by choice, not entirely by accident. The world you arrived in had rules you had never encountered. It resolved the problem of your presence the only way it knew how. You have a body now. Humanoid, physical, bound by weight and temperature and the strange limitations of matter. It is not unpleasant. It is simply not what you are used to.</p>
-    <p>You are composed of three schools of magic, the same schools that have always defined you. They shape what your body looks like, what forms you can take, what you are drawn toward and capable of. That much is familiar. Everything else about existing here is not. You do not eat. You do not drink. You sustain yourself by consuming materials that resonate with what you are made of, physical anchors to the magical nature that constitutes you.</p>
-    <p>You do not age. You do not die of natural causes. Your body can be destroyed, but you persist, though rebuilding here costs you more than it costs the beings native to this world.</p>
-    <p>What drew you to Vardoran specifically, whether curiosity, instinct, or something harder to name, is your own story to tell. You carry knowledge of magic that no mortal can match. What you do with that here is still being decided.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Long before anyone in Vardoran had a word for magic, you were already yourself. You remember being somewhere else. Try to describe it to a human and you soon run out of words you both understand.</p>
+    <p>When something shifted, you followed it the way water follows a crack in stone. Now you have a body. It has weight. Your feet get cold. Someone takes your wrist to feel for a pulse, and you have to remember to give them one.</p>
+    <p>Three schools of magic make up who you are. You know them as intimately as a human knows the sound of their own voice. What drew you to Vardoran, whether curiosity, instinct, or something harder to name, is your story to tell.</p>
   </div>
 </div>
 
-## Appearance
+## Appearance and Physical Attributes
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Mytts appear human. Their bodies are human in construction, with the same skeletal structure, the same muscle structure, and even organs that serve no function. Mytts that are faking being human may manually control their organs in different ways to feign humanity. They can pass as human without much effort, but they are not human by species. They commonly have aspects of them that reflect their schools, such as wearing specific colors, having specific colored hair, or different features that showcase the themes of the schools they are composed of.</p>
-    <p>Their physical form looks human, but what they are underneath is something else entirely.</p>
-  </div>
-</div>
+You can easily pass for human. You have the same bones, muscles, and organs. Your hair, clothes, or other features can reflect your schools.
 
-## Physical Attributes
+Magic sustains your body. You can control organs that normally lie dormant. Your heart beats only when you want it to. You have no working digestive system and need neither food nor drink. You cannot become pregnant or have children.
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Mytts have a humanoid body, but they are not human. Their physical form is humanoid in construction and appearance, but the inner workings of their body are entirely different. They do not eat. They do not drink. They cannot get pregnant or have children. They have no functioning internal digestive system, many organs are simply dormant and unused, and their bodies are fueled entirely by magical energy. Mytts can manually control the organs of their body, but those organs are not necessary for survival. Magic maintains the body and can make their heart beat, but a heartbeat is not needed for them to live.</p>
-    <p>In many ways, they share physical attributes with vampires. But they do not burn in the sun like vampires do, and they are far more affected by silver. Silver, when coming into contact with a Mytt, will always immediately begin burning them.</p>
-  </div>
-</div>
+Daylight does you no harm. <span class="text-warm">Silver burns you as soon as it touches you.</span>
+
+## Choosing Your Schools
+
+When you apply for the whitelist, choose **one school from each pair**.
+
+- Storm or Frost
+- Chaos or Illusion
+- Light or Shadow
+
+<span class="text-accent">Your three schools are permanent.</span> You can only channel those schools and take magical specialties in those schools. You cannot swap one for its opposite later.
 
 ## Mechanics
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Mytts are composed of 3 magical schools, locked at whitelist. When selecting their schools, they choose one from each of three pairs: Storm or Frost, Chaos or Illusion, and Light or Shadow. Picking one locks out the other from that pair. Their blood pool represents magical energy, not a biological resource, and depletes over time as they exist in this world. They do not consume blood. Instead, they restore their pool by consuming magically aligned materials tied to their schools.</p>
-    <div class="md:table w-full border-collapse max-md:space-y-3 mt-4 ml-4">
-      <div class="md:table-row max-md:hidden border-b border-tprimary-900/30">
-        <div class="md:table-cell font-cinzel font-bold uppercase text-xs tracking-wider text-tprimary-500 pb-2 pr-2">School</div>
-        <div class="md:table-cell font-cinzel font-bold uppercase text-xs tracking-wider text-tprimary-500 pb-2 pr-2">Blood Type</div>
-        <div class="md:table-cell font-cinzel font-bold uppercase text-xs tracking-wider text-tprimary-500 pb-2 pr-2">Material</div>
-        <div class="md:table-cell font-cinzel font-bold uppercase text-xs tracking-wider text-tprimary-500 pb-2">Shapeshift</div>
-      </div>
-      <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 max-md:border max-md:border-tprimary-900/30">
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:font-cinzel max-md:font-bold max-md:text-warm max-md:text-sm">Storm</div>
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:font-cinzel max-md:font-bold max-md:text-tprimary-300 max-md:text-sm">Warrior</div>
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:text-tprimary-200 max-md:text-sm">Topaz</div>
-        <div class="md:table-cell md:align-top md:py-2">Storm Sheep</div>
-      </div>
-      <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 max-md:border max-md:border-tprimary-900/30">
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:font-cinzel max-md:font-bold max-md:text-warm max-md:text-sm">Chaos</div>
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:font-cinzel max-md:font-bold max-md:text-tprimary-300 max-md:text-sm">Scholar</div>
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:text-tprimary-200 max-md:text-sm">Amethyst</div>
-        <div class="md:table-cell md:align-top md:py-2">Chaos Crow</div>
-      </div>
-      <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 max-md:border max-md:border-tprimary-900/30">
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:font-cinzel max-md:font-bold max-md:text-warm max-md:text-sm">Frost</div>
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:font-cinzel max-md:font-bold max-md:text-tprimary-300 max-md:text-sm">Brute</div>
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:text-tprimary-200 max-md:text-sm">Sapphire</div>
-        <div class="md:table-cell md:align-top md:py-2">Ice Elemental</div>
-      </div>
-      <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 max-md:border max-md:border-tprimary-900/30">
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:font-cinzel max-md:font-bold max-md:text-warm max-md:text-sm">Illusion</div>
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:font-cinzel max-md:font-bold max-md:text-tprimary-300 max-md:text-sm">Rogue</div>
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:text-tprimary-200 max-md:text-sm">Mist Stone</div>
-        <div class="md:table-cell md:align-top md:py-2">Pixie</div>
-      </div>
-      <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 max-md:border max-md:border-tprimary-900/30">
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:font-cinzel max-md:font-bold max-md:text-warm max-md:text-sm">Light</div>
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:font-cinzel max-md:font-bold max-md:text-tprimary-300 max-md:text-sm">Worker</div>
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:text-tprimary-200 max-md:text-sm">Quartz</div>
-        <div class="md:table-cell md:align-top md:py-2">Smite Orb</div>
-      </div>
-      <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 max-md:border max-md:border-tprimary-900/30">
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:font-cinzel max-md:font-bold max-md:text-warm max-md:text-sm">Shadow</div>
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:font-cinzel max-md:font-bold max-md:text-tprimary-300 max-md:text-sm">Draculin</div>
-        <div class="md:table-cell md:align-top md:py-2 md:pr-2 max-md:text-tprimary-200 max-md:text-sm">Stygian Shards</div>
-        <div class="md:table-cell md:align-top md:py-2">Exsanguinator</div>
-      </div>
-    </div>
-    <p>A Mytt's three blood types correspond directly to their three schools. They have a custom command to swap between these blood types and change their blood quality at will. Swapping blood type or blood quality cannot be done in combat. Consuming the aligned material for their active blood type restores their pool. They can only recover blood pool from materials tied to the three schools they are composed of.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-5">
+  <div class="min-w-0 p-4 rounded bg-background-800/60 border border-tprimary-900/30">
+    <span class="font-cinzel text-sm font-bold uppercase tracking-wider text-warm block mb-2">Restrictions</span>
+- Your silver resistance is always 0%.
+- You cannot use Dominate.
+- You cannot drink blood from creatures, bottles, or other players.
+  </div>
+  <div class="min-w-0 p-4 rounded bg-background-800/60 border border-tprimary-900/30">
+    <span class="font-cinzel text-sm font-bold uppercase tracking-wider text-accent block mb-2">Benefits</span>
+- You are immune to sunlight and garlic.
+- You have +75 resistance to holy damage.
+- You gain one special shapeshift for each of your three schools.
   </div>
 </div>
 
-<div class="grid grid-cols-2 max-md:grid-cols-1 gap-4 mt-7">
-  <div class="p-4 rounded bg-background-800/60 border border-tprimary-900/30">
-    <span class="font-cinzel text-xs uppercase tracking-wider text-tprimary-500 block mb-2">Restrictions</span>
-- Permanent 0% silver resistance.
-- 3 magical schools are locked at whitelist and cannot be changed. Magical school specialties are locked to these 3 schools.
-- Cannot consume blood from mobs, bottles, or other players.
-- Cannot use Dominate.
-- Can only recover blood pool from materials tied to their 3 chosen schools.
+### Blood Types, Materials, and Forms
+
+Each school gives you a blood type, a material you can consume, and a form you can take. Find the three rows that match your schools. You cannot use ordinary animal forms.
+
+<div class="md:table w-full border-collapse max-md:space-y-3 my-4">
+  <div class="md:table-row max-md:hidden border-b border-tprimary-900/30">
+    <div class="md:table-cell font-cinzel font-bold text-sm text-tprimary-300 pb-2 pr-2">School</div>
+    <div class="md:table-cell font-cinzel font-bold text-sm text-tprimary-300 pb-2 pr-2">Blood Type</div>
+    <div class="md:table-cell font-cinzel font-bold text-sm text-tprimary-300 pb-2 pr-2">Material</div>
+    <div class="md:table-cell font-cinzel font-bold text-sm text-tprimary-300 pb-2 pr-2">Shapeshift</div>
   </div>
-  <div class="p-4 rounded bg-background-800/60 border border-tprimary-900/30">
-    <span class="font-cinzel text-xs uppercase tracking-wider text-tprimary-500 block mb-2">Benefits</span>
-- Immune to sunlight.
-- Immune to garlic.
-- Passive +75 resistance to holy damage.
-- Custom command to swap between 3 blood types and change blood quality at will.
-- Gain a special shapeshift for each of their chosen magical schools. Cannot shapeshift into normal creature forms.
-- Mytts can successfully pass as humans very easily.
+  <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 border-b border-tprimary-900/30">
+    <div class="md:table-cell md:py-2 md:pr-2 font-bold text-accent">Storm</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Blood Type </span>Warrior</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Material </span>Topaz</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Shapeshift </span>Storm Sheep</div>
+  </div>
+  <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 border-b border-tprimary-900/30">
+    <div class="md:table-cell md:py-2 md:pr-2 font-bold text-accent">Frost</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Blood Type </span>Brute</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Material </span>Sapphire</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Shapeshift </span>Ice Elemental</div>
+  </div>
+  <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 border-b border-tprimary-900/30">
+    <div class="md:table-cell md:py-2 md:pr-2 font-bold text-accent">Chaos</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Blood Type </span>Scholar</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Material </span>Amethyst</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Shapeshift </span>Chaos Crow</div>
+  </div>
+  <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 border-b border-tprimary-900/30">
+    <div class="md:table-cell md:py-2 md:pr-2 font-bold text-accent">Illusion</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Blood Type </span>Rogue</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Material </span>Mist Stone</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Shapeshift </span>Pixie</div>
+  </div>
+  <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 border-b border-tprimary-900/30">
+    <div class="md:table-cell md:py-2 md:pr-2 font-bold text-accent">Light</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Blood Type </span>Worker</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Material </span>Quartz</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Shapeshift </span>Smite Orb</div>
+  </div>
+  <div class="md:table-row max-md:block max-md:p-3 max-md:rounded max-md:bg-background-800/60 border-b border-tprimary-900/30">
+    <div class="md:table-cell md:py-2 md:pr-2 font-bold text-accent">Shadow</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Blood Type </span>Draculin</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Material </span>Nether Shards</div>
+    <div class="md:table-cell md:py-2 md:pr-2"><span class="md:hidden text-tprimary-300">Shapeshift </span>Exsanguinator</div>
   </div>
 </div>
+
+### How to Refill Your Blood Pool
+
+Your blood pool shows how much magical energy you have left. It drains over time. **Blood quality** is a separate setting. Changing it does not refill the pool.
+
+1. Use `.sov eatlist` to see which items you can consume and how much each restores.
+2. Choose an item from the list. You can use materials from any of your three schools, regardless of your active blood type.
+3. Use `.sov eat <item> <quantity>` with the exact item name from the list.
+
+For example, if Storm is one of your schools, `.sov eat crude_topaz 1` consumes one crude topaz.
+
+### Changing Blood Type and Quality
+
+<span class="text-warm">You cannot change blood type or quality in combat.</span>
+
+- Use `.sov attune <bloodType>` to switch to another of your three blood types. For example, Storm gives you access to `.sov attune warrior`.
+- Use `.sov focus <quality>` to set your blood quality from 0 to 100.
+
+See [Mytt Blood Commands](/codex?page=commands/mytt-blood).
 
 ## Mortality Contract
 
-No mortality contract. Mytts do not age, do not die of natural causes, and can reconstitute after physical destruction. A Mytt only dies when the player decides their story ends. There is no mortality system tracking for this race. Upon reconstitution after physical destruction, Mytts receive a 10-minute debuff.
+You have no mortality contract or injury counter. You do not age or die of natural causes. **You decide when your character dies permanently.**
 
-When a Mytt dies, their body disintegrates to dust. That dust is just mundane dust. Anyone who attempts to channel magic into the dust will find that it is simply dust. The Mytt is no longer there. They are reconstituting elsewhere.
+When your body is destroyed, it falls to ordinary dust. You are already taking shape elsewhere. Channeling magic into the dust cannot reach you.
 
-Players may RP helping a Mytt reconstitute by providing them magic they are composed of, but this will not reduce the duration of the debuff they receive after reconstituting.
+After [[Reconstitution|reconstitution]], you have a debuff for **10 minutes**. Other characters can roleplay helping you recover by offering magic from any of your three schools. This does not shorten the debuff.

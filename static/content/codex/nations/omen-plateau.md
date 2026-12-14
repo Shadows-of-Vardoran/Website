@@ -1,14 +1,21 @@
-<h1 id="omen-plateau" class="leading-none">Omen Plateau</h1>
-<p class="italic text-tprimary-400">(oh-men pla-toe)<br>Founded: 959 AF</p>
+<dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 my-5 rounded-lg bg-background-800/60 p-4">
+  <div><dt class="text-accent font-bold">Pronunciation</dt><dd>oh-men pla-toe</dd></div>
+  <div><dt class="text-accent font-bold">Founded</dt><dd>959-AF</dd></div>
+  <div><dt class="text-accent font-bold">Terrain</dt><dd>Sun baked desert, with blistering days and subzero nights</dd></div>
+  <div><dt class="text-accent font-bold">Capital</dt><dd>No fixed capital. Government travels by caravan</dd></div>
+  <div><dt class="text-accent font-bold">Peoples</dt><dd>Humans on the surface, vampires in Zaladran</dd></div>
+</dl>
 
 ## Historical Overview
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-stone-800/60 to-stone-950/80 flex-shrink-0 border border-stone-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The Omen Plateau is an inhospitable desert biome with high mountains ringing it along one side that make the region difficult to enter or leave, much less cross the sunbaked and brier choked expanses that make up the region's interior. The region is characterized by blistering hot days, and subzero nights. Originally settled by humans as refuge from vampire attacks with mixed results.</p>
-    <p>The human populations have their scant few cities cloistered around sheltered oases. The humans here have thrown off the oppression of vampires, having won a major conflict in the past and drove their enemies into the sun. While the land is largely infertile and bleak, it is these very same features that makes outside attacks incredibly unattractive. The absolute lack of natural cover against the sun makes for a particularly excellent vampire deterrent. The land is not particularly mineral rich, and its strongest strategic value is simply safe passage through to its neighbouring countries; being a broad enough region that going around is almost just as costly. Travel throughout the region is dictated through lighthouses, enormous towers that serve as guideposts across the distances. "Keep the tower at your back until you can see the one ahead of you." These serve as outposts for caravans and travelers and can have townships spring up around them outside of the cities. They are for the most part, entirely under human control.</p>
-    <p>While they are not the dominant force any longer in the Omen Plateau, vampires continue to thrive in the region in a singular underground city deep in the wastelands beneath the Bramblescar. This spindly city spreads through sprawling underground tunnels and caves, where discreet nightkin might slip to the surface unnoticed.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>In the rain shadow beyond Vardoran's borders lies the Omen Plateau. It is a vast, treeless expanse of sun bleached rock and choking brier fields. A vulture subspecies of harpy lives there. The horizon is broken only by gleaming watchtowers, the only landmarks in the region.</p>
+    <p>Human settlements are few and clustered around the bases of the towers. The region holds one major city. Caravans are the only sensible way to travel, because travelling alone between towers is considered reckless.</p>
+    <p>Beneath the earth, in a network of tunnels, an ascetic vampire culture thrives. Their banner is a black on white moon ringed in thorns.</p>
+    <p>The surface is hostile, and prey is scarce. That scarcity shaped the human culture around community, mutual reliance, and frugal use of blood. The humans lost a war to humanity once before and know that their continued peace depends on secrecy.</p>
+    <p>The extreme difference between day and night made the night sky precious, and astronomy became a common pursuit. A few watchtowers are secretly run by vampires. These supposed havens are where the occasional human goes missing and never sees the sky again.</p>
   </div>
 </div>
 
@@ -16,11 +23,15 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-stone-800/60 to-stone-950/80 flex-shrink-0 border border-stone-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The Luminance faith runs deep in the Omen Plateau among the human populations. Although the symbology and teachings remain recognizable, the traditions and rituals have deviated somewhat from current day standards without direct influence from the church.</p>
-    <p>The denizens of the Plateau have fostered strong communal ties born of the harsh environment that quickly kills. Lone travelers are often regarded with curiosity, as the landscape all but necessitates working together. Travelling alone is usually the sign of either someone of incredible prowess or resources, or else a surviving victim of a tragedy. The foolish and unprepared who venture out alone almost never return.</p>
-    <p>The humans have a rich history regarding the usage of caravans. Both with historical pride in their roots first arriving here, and as a means of business; moving trade goods between settlements as well as bringing them to and from distant lands. Maintaining the lighthouses is also seen as an honourable duty. They provide guidance to everyone moving through the region, as well as offering precious shelter. Control of these lighthouses however, falls to the trade barons. Those that protect the people, govern the people. And so there is not any official capital city to be found, moreso there is a roving government that caravans between the settlements. Bringing goods and services, hearing grievances, and distributing justice. Brightly coloured and airy silks are the common dress for citizens, with the dyes sourced from Frankleburg. Anything to keep the sun and sand at bay. Gold and silver jewelry is also very popular.</p>
-    <p>On the flip side, the vampires of the region have cultivated a deeply reserved and almost ascetic lifestyle. Still feeling the pains of being overthrown, they have retreated to the only sanctuary they have left in the land. As such, they value the secrecy of their cavern home, and engage in limited raids above ground for precious sustenance. When even animal blood can be hard to come by without drawing the ire of the trade barons, blood becomes precious, and gorging habits of vampires found elsewhere in the world is looked down upon here. Their feeding habits are a low-hanging fruit for rude jokes for other vampire groups ("getting blood from a stone"), but they are usually above retort, being master stoics with an uncanny degree of self control. Being indifferent to the cold nights, astronomy is a common and well versed pastime for the nightkin here, enjoying a vast cloudless sky to drink in. The banner of the vampires here is a black-on-white moon ringed in thorns.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>The Luminance faith runs deep among the humans of the plateau. Its symbols and teachings are still recognisable, but the local traditions and rituals have drifted from the current standard without direct church influence.</p>
+    <p>The harsh land makes strong communal ties. Lone travellers are treated with curiosity, because travelling alone is usually a sign of great prowess, great resources, or a survivor of tragedy. The foolish and unprepared who go out alone almost never return.</p>
+    <p>Caravans are central to the culture. They carry pride from the first arrivals and they are the main form of business, moving goods between settlements and to distant lands.</p>
+    <p>Maintaining the lighthouses is an honourable duty, because they guide everyone through the region and offer shelter. Control of the lighthouses belongs to the trade barons. Those who protect the people govern the people. There is no official capital. A roving government travels between settlements, bringing goods and services, hearing grievances, and dispensing justice.</p>
+    <p>Bright, airy silks are common dress, dyed with pigments from Frankleburg. Gold and silver jewellery is popular. Everything is chosen to keep the sun and sand at bay.</p>
+    <p>The vampires of Zaladran live with deep reserve and near asceticism. They still feel the loss of being overthrown and keep to the only sanctuary they have left. They value the secrecy of their cavern home and raid the surface only for sustenance.</p>
+    <p>Animal blood is hard to get without angering the trade barons, so blood is precious. Gorging is looked down on. Other vampire groups joke that they get blood from a stone. The Zaladran vampires are usually above reply, being master stoics with an unusual degree of self control.</p>
+    <p>They are indifferent to the cold nights. Astronomy is a common and well studied pastime, because they have a vast, cloudless sky to read. The city is a city of astronomers and poets.</p>
   </div>
 </div>
 
@@ -28,10 +39,10 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-stone-800/60 to-stone-950/80 flex-shrink-0 border border-stone-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Trade is the lifeblood of the Omen Plateau, and so the denizens are rather open in terms of diplomacy with the other races of the world. They do however remain openly hostile against vampires, who had enslaved them in the past before they fought for their freedom.</p>
-    <p>Vampires of the region are cordial with other species, but remain tight-lipped about entryways into Zaladran, even to friends.</p>
-    <p>With the birth of magic into the world, the mirages of the Omen Plateau were believed to become more convincing and treacherous, and that only the lighthouses could pierce the illusion. A fanciful rumour, but a held belief nonetheless. The schools of Illusion and Frost became the two most common practiced in the Omen Plateau. Mirroring the heat shimmers and mirages for the day, and the subzero nights.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Trade is the lifeblood of the plateau, so its people are open in diplomacy with other races. They remain openly hostile to vampires, who once enslaved them before they fought for freedom. The vampires of the region are cordial with other species but stay tight lipped about the entrances to Zaladran, even with friends.</p>
+    <p>With the birth of magic, the mirages of the plateau were believed to become more convincing and more treacherous, and only the lighthouses could see through them. It is a fanciful rumour, but a widely held one.</p>
+    <p>Illusion and Frost are the two most practised schools. They mirror the heat shimmers of the day and the subzero nights.</p>
   </div>
 </div>
 
@@ -39,9 +50,11 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-stone-800/60 to-stone-950/80 flex-shrink-0 border border-stone-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Hafjallheim remains an important trading partner, as between the two of them, trading by sea outside of the influence of pirates remains a vital lifeline. Ease of travel by the north sea made this route a natural outcome. Welronz to the south also benefits from regular trade by caravans from the Plateau that travel as far as Frankleburg. Welronz is an important source of grain for the region, but the Vampire Hunter Guilds of the region still receive preferential treatment. The Archivum pays handsomely for star charts from the Omen Plateau, leveraging the local expertise and ideal conditions.</p>
-    <p>The entire region remains a thorn against Qalidran. The humans for being so openly anti-vampire, but being logistically problematic to attack. The vampires here also are an annoyance to Qalidran for their joint historic loss against the humans, but also for their perceived lack of hunger and ambition. The vampires of Zaladran could not care less.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Hafjallheim is an important trading partner. The sea route outside pirate influence is a lifeline for both.</p>
+    <p>Welronz to the south benefits from regular caravans that travel as far as Frankleburg. Welronz is an important source of grain, but the Vampire Hunter Guilds of the region still get preferential treatment.</p>
+    <p>The Archivum pays well for star charts from the plateau, because of the local expertise and the ideal conditions.</p>
+    <p>The whole region is a thorn in Qalidran's side. The humans are openly anti vampire and logistically painful to attack. The vampires are an annoyance to Qalidran for the old shared loss to the humans and for their perceived lack of hunger and ambition. The vampires of Zaladran could not care less.</p>
   </div>
 </div>
 
@@ -51,8 +64,8 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-stone-800/60 to-stone-950/80 flex-shrink-0 border border-stone-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Built upon the few solid foundations in the sea-like sandscape, these gleaming towers guide travelers between the shifting dunes; cutting through mirage and phantasm alike. They are the stepping stones through hazardous land and as such are often the home to towns or outposts around their base. The grandest of these sits near the coast where their unofficial human capital manages several enormous elevator cranes mounted into the clifftops. The trade barons of the region measure their power in how many of these towers they manage, even if this number rarely reaches more than three. While these are normally bastions of sanctuary, a few of them have secretly fallen under vampire control in recent years.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Built on the few solid foundations in the sea of sand, these gleaming towers guide travellers between the shifting dunes and cut through mirage and phantasm alike. They are the stepping stones across the region, and towns grow around their bases. The greatest tower sits near the coast, where the unofficial human capital runs huge elevator cranes mounted in the cliffs. Trade barons measure their power in towers, though few hold more than three. A few towers have quietly fallen under vampire control in recent years.</p>
   </div>
 </div>
 
@@ -60,8 +73,8 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-stone-800/60 to-stone-950/80 flex-shrink-0 border border-stone-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>A sprawling landscape of thorny brier fields that sift away the sand and clings to bare rock. The teeth of the Bramblescar slowly bite down and chew all it can ensnare as it crawls into the ravines and crevices. Sitting at a low-point in the plateau, what little moisture there is to be found drifts this way, feeding the flora where it can continue to menace travelers trying to come and go through the region. Parents tell their children that monsters crawl out from those shadowy boughs of thorns to steal misbehaving children away. The vampires of Zaladran make sure the parents believe it too.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>A sprawling landscape of thorny brier fields that sift away the sand and cling to bare rock. The briers slowly crawl into the ravines and crevices and chew on whatever they catch. The Bramblescar sits at a low point of the plateau, where the little moisture gathers and feeds the plants that menace travellers. Parents tell children that monsters crawl out of the thorns to steal misbehaving children. The vampires of Zaladran make sure the parents believe it.</p>
   </div>
 </div>
 
@@ -69,8 +82,8 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-stone-800/60 to-stone-950/80 flex-shrink-0 border border-stone-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The prized undercity of the Omen Plateau, hidden in the heart of the region. It sits deep in an underground cavern reached from various hidden caves and crevices. It is home to the vampires here who have taken a more patient, ascetic lifestyle. They value the secrecy of their home, and have been very slowly taking over lighthouse towers to secure a supply of blood for themselves. Semi-precious minerals dot the earthen walls and give the cavern ceiling a reflective glint that gives the false impression of the night sky. A city of astronomers and poets.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>The prized undercity, hidden in the heart of the region. It sits deep in a cavern reached through hidden caves and crevices. It is home to the vampires who chose patience and an ascetic life. They guard the secrecy of their home and have slowly taken over lighthouse towers to secure a supply of blood. Semi precious minerals in the earthen walls catch the light and make the cavern ceiling look like a night sky.</p>
   </div>
 </div>
 
@@ -78,7 +91,7 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-stone-800/60 to-stone-950/80 flex-shrink-0 border border-stone-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The region is home to a dull-coloured vulture sub-species of harpies that love to harry travelers.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>The region is home to a dull coloured vulture subspecies of harpy that loves to harry travellers.</p>
   </div>
 </div>

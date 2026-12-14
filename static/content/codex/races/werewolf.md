@@ -1,10 +1,10 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-orange-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-orange-500 block mb-1">Restricted Magic Schools</span><span class="text-base text-tprimary-50">Werewolves cannot channel blood, unholy, illusion, chaos, light, or shadow magic.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-orange-800/60"><span class="text-base font-cinzel font-bold uppercase tracking-wider text-orange-500 block mb-1">Restricted Magic Schools</span><span class="block text-base leading-relaxed text-tprimary-50">Werewolves cannot channel blood, unholy, illusion, chaos, light, or shadow magic.</span></div>
 
 ## Overview
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-orange-800/60 to-orange-950/80 flex-shrink-0 border border-orange-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Five years ago, werewolves emerged in the world. Your kind have spread around the globe since, living in small, isolated communities, fearing discovery by the Vampire Hunters' Guild. Your origins are unclear, but you have spread like wildfire.</p>
     <p>Something bit you, and the sickness took. Three days of fever and the worst pain of your life, and then you waited for the next full moon to find out what you had become. A third of the bitten die. You survived.</p>
     <p>The moon pulls at you. Your instincts sharpen under it, the urge to protect and claim and guard becoming nearly impossible to ignore. You are not alone in this. Pack bonds tie you to other wolves with a loyalty that borders on devotion, and isolation is wrong on a level beyond loneliness. Discovery means the Guild comes for everyone you love.</p>
@@ -16,21 +16,21 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-orange-800/60 to-orange-950/80 flex-shrink-0 border border-orange-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Werewolves have Sun Invulnerability, a specialized werewolf shapeshifting form, and horse speed wolf form. Available magic schools are storm, frost, elemental, and druidic schools of magic.</p>
     <p>You are mortal, bound to a mortality contract. You cannot be cured in S3, though you may seek the cure in an arc-long quest. You cannot become any other race.</p>
   </div>
 </div>
 
-<div class="grid grid-cols-2 max-md:grid-cols-1 gap-4 mt-7">
-  <div class="p-4 rounded bg-background-800/60 border border-tprimary-900/30">
-    <span class="font-cinzel text-xs uppercase tracking-wider text-tprimary-500 block mb-2">Restrictions</span>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-5">
+  <div class="min-w-0 p-4 rounded bg-background-800/60 border border-tprimary-900/30">
+    <span class="font-cinzel text-sm font-bold uppercase tracking-wider text-warm block mb-2">Restrictions</span>
 - Cannot use horses.
 - Cannot shapeshift into a frog, rat, or bat.
 - You can channel only storm, frost, elemental, and druidic magic.
   </div>
-  <div class="p-4 rounded bg-background-800/60 border border-tprimary-900/30">
-    <span class="font-cinzel text-xs uppercase tracking-wider text-tprimary-500 block mb-2">Benefits</span>
+  <div class="min-w-0 p-4 rounded bg-background-800/60 border border-tprimary-900/30">
+    <span class="font-cinzel text-sm font-bold uppercase tracking-wider text-accent block mb-2">Benefits</span>
 - Access to werewolf shapeshifts at start. The werewolf form overrides the normal bear form.
 - Has increased wolf shapeshift speed to match a horse.
 - No blood drain and are locked to 100% creature primary blood type.
@@ -43,8 +43,8 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-orange-800/60 to-orange-950/80 flex-shrink-0 border border-orange-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Werewolves are mortal player characters bound by the mortality contract, but they are considerably more resilient than humans and recover from injury without requiring outside intervention. Humans may become werewolves at any point during play. Just like with being turned by another vampire player, human players must consent OOC into being turned by the werewolf biting them. You cannot force-turn anyone.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Werewolves are mortal player characters bound by the mortality contract, but they are considerably more resilient than humans and recover from injury without requiring outside intervention. Humans may become werewolves at any point during play. Just like with being turned by another vampire player, human players must consent OOC into being turned by the werewolf biting them. <strong class="text-accent">You cannot force-turn anyone.</strong></p>
   </div>
 </div>
 
@@ -52,10 +52,10 @@
 
 - Their blood pool decreases by 10% with each minor injury, before a critical injury occurs.
 - Critical injuries are processed one at a time. A werewolf can never have more than one open critical injury at once.
-- A werewolf character can sustain nine critical injuries before death.
+- A werewolf character can sustain <strong class="text-accent">nine critical injuries</strong> before death.
 - When a critical injury is processed and resolved, it is expended. Each expended critical injury costs one life. Once a werewolf has gone through all nine lives, the mortality contract collapses and the character dies.
-- Unlike humans, MedRP is not required to recover from a critical injury.
-- When a werewolf sustains a critical injury, they receive a temporary debuff. This debuff lasts approximately one hour and resolves on its own.
+- Unlike humans, <strong class="text-accent">MedRP is not required</strong> to recover from a critical injury.
+- When a werewolf sustains a critical injury, they receive a temporary debuff. This debuff lasts <strong class="text-accent">approximately one hour</strong> and resolves on its own.
 - A doctor may optionally provide MedRP to remove the debuff early, but this is not required for survival. See the [Doctor Commands](/codex?page=commands/doctor) section for available commands.
 - Check your injury status at any time with [`.sov mortality status`](/codex?page=commands/mortality).
 </div>
@@ -64,7 +64,7 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-orange-800/60 to-orange-950/80 flex-shrink-0 border border-orange-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Humans may become werewolves at any point during play. Werewolves must get OOC consent from the human they intend to turn before doing so. You cannot force-turn anyone; the bite does not always take.</p>
   </div>
 </div>
@@ -73,7 +73,7 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-orange-800/60 to-orange-950/80 flex-shrink-0 border border-orange-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Werewolves, much like vampires, must bite their victim to turn them into a werewolf. This has three possible endings, all of which have an <strong>equal</strong> chance of occurring: death, becoming a werewolf, or mortal endurance. If you have survived the Bite Sickness in the past, you are unlikely to get it again.</p>
     <p>Immediately following the bite the area around it will become inflamed. The bite cannot be treated beyond stitches or in any real meaningful way. Doctors do not have an understanding about <em>how</em> a bitten human transforms; why some survive unscathed while others perish or become infected themselves.</p>
     <p>The bite wound is <em>persistent.</em> It aches and burns no matter what the bitten human does. The wound seeps a vile, yellow puss, and is always accompanied by a fever. Bite Sickness is intense, and should be RP'd as such. It is akin to a severe flu. Fever, cough, body aches, shakes, etc. The Bite Sickness lasts around 3 in-game days (e.g. 3 irl hours).</p>
@@ -87,7 +87,7 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-orange-800/60 to-orange-950/80 flex-shrink-0 border border-orange-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Newly transformed werewolves often have difficulty fighting their instincts, particularly at night. Something about the moon itself sets your teeth on edge. The fuller it is, the more intensely you feel your affliction. The urge to be with your packmates, to protect your pack/territory, and kill animals is very strong.</p>
     <p>The first several blood moons are generally very difficult to navigate. However, werewolf culture puts a big emphasis on sticking together. There is a fundamental <em>need</em> to be by/around other werewolves. Building packs is important to every werewolf, and a fundamental driving force in how they conduct themselves in our world.</p>
     </p>Adult werewolves who have been turned for more than a year develop a firm grip on their instincts. Hiding what they are is pivotal to their survival, afterall.</p>
@@ -98,7 +98,7 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-orange-800/60 to-orange-950/80 flex-shrink-0 border border-orange-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Werewolves have an inexplicable magical bond in-place between themselves and werewolves that they are in close proximity with. This bond is not something that can be broken easily. Pack bonds develop slowly over time, with an exception for the Werewolf who turned you. All Werewolves have an innate bond with their maker.</p>
     <p>These bonds are a powerful driving force in Werewolf behavior, culture, and purpose. How quickly Werewolves form bonds depends on the individual werewolf and the intensity of their emotional connection with their packmates; ranging from days to months to fully develop. Bonds cannot be formed in a matter of hours.</p>
   </div>
@@ -130,7 +130,7 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-orange-800/60 to-orange-950/80 flex-shrink-0 border border-orange-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>While much of werewolf micro-culture is informed by the countries in which they grew up, there are a few common themes that are found in most, if not all, werewolf packs.</p>
     <p>There is no singular pack-structure that is uniform across their communities. Usually, werewolf communities continue to function as they did before their transformations. Villages continue as villages, nomadic communities remain nomads, pirates are pirates, etc.</p>
     <p>Perhaps because of the bond between them, werewolves tend to live in intense, insular communities. There is a distinct sense of <em>US vs THEM</em> that is very prevalent in werewolf communities. Discovery means that the Vampire Hunters' Guild will come to town and murder everyone you love. All werewolves have a driving desire to take care of the werewolves within their pack structures. Whether they be a neighbor, a family member, or a lover, they are <em>yours</em>, and you want them to be whole.</p>
@@ -152,7 +152,7 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-orange-800/60 to-orange-950/80 flex-shrink-0 border border-orange-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Several instances of werewolves appearing are reported towards the tail end of 1268. However, these instances are too wide-spread to stem from one singular werewolf. Thus, it is commonly believed that werewolves have several origins, rather than one singular instance a la the Vampire Progenitor.</p>
     <p>Because being a werewolf is relatively new, the longest any player character can have been a werewolf is five years. Werewolves age at the same rate as humans. Any new children born to two werewolf parents is also a werewolf; they cannot procreate with humans or any other species.</p>
   </div>
@@ -164,7 +164,7 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-orange-800/60 to-orange-950/80 flex-shrink-0 border border-orange-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>Werewolves who are closer to the 'origin' of it tend to have harsher, more intense instincts. Some prefer their shifted form so much they never go out on two legs. Others are always hungry, grappling with a viscous desire hunt game and <em>own.</em> The more bites between a Werewolf and whatever started the species, the weaker those instincts are. The first few werewolves' territorialism is what led to the slaughter of whole villages and communities. Newer werewolves have an easier time managing the symptoms of their condition, but it is not <em>easy</em> for any of them.</p>
   </div>
 </div>
@@ -173,7 +173,7 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-orange-800/60 to-orange-950/80 flex-shrink-0 border border-orange-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
+  <div class="flex-1 min-w-0 text-[1.2rem]">
     <p>The Vampire Hunters' Guild is the main source of wide-spread information about the spread of the werewolf virus, referred to as the guild exclusively as <em>lycanthropy</em>. Lycanthropy is the virus, and werewolves/lycanthropes are the result of that virus.</p>
     <p>Werewolves argue that they are not simply humans with a virus, but rather their own species distinct from any other. However, werewolves have yet to establish any sort of wide-spread power or influence. As a result, discovery means death for werewolf communities. Countries all over the world call in the guild to ensure lycanthropy does not spread.</p>
     <p>"Origin Wolves" is the VHG's term for the handful of lone wolves that appeared in 1268 and began the spread of lycanthropy. These wolves are aggressively sought-out by the VHG. Some of them have known names and faces, which are splattered all over the world with bounties of 10,000 gold coins or more.</p>

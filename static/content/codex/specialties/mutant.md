@@ -1,26 +1,29 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-yellow-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-yellow-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">This specialty cannot be selected at character creation. A human who takes it has their secondary blood type forced to mutant. A mytt who takes it unlocks mutant as a blood type they can attune to. Humans do not gain mutated animal shapeshifts unless they have druidic magic. Mytts never gain mutated animal shapeshifts.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-yellow-800/60"><span class="text-base font-cinzel font-bold uppercase tracking-wider text-yellow-500 block mb-1">Restriction</span><span class="block text-base leading-relaxed text-tprimary-50">You cannot choose this specialty at character creation. Humans must use mutant secondary blood. Mytts can attune to this blood type but cannot use these forms. Humans need Druidic Magic to use mutated animal forms.</span></div>
 
-To be a mutant is to study the body as something that can be rewritten. Mutagens
-are the product of Trancendum research, crafted compounds that push a living
-body past its natural limits. Where other specialties work with tools or magic,
-the mutant turns the work inward, altering their own form through science rather
-than sorcery. There is no channeling here. There is preparation, injection, and
-the gamble of what the body becomes.
+Use mutagens to change your own body without channeling magic. See the [Trancendum](/codex?page=organizations/trancendum) for the origins of this research.
 
-The abilities and shapeshifts of this specialty are drawn from the mutant
-monsters that prowl Gloomrot, the twisted forms that Trancendum research has
-already produced in the wild. A mutant does not learn these shapes. They
-recreate them in their own flesh.
+### Rank 1, Practicing
 
-## RP Themes
+**Q, E, Dash, R, C, Ult.** `spitter_projectile`, `spitter_poison_rain`
 
-- Self-experimentation and the line between improvement and ruin.
-- The mutagenic path, preparation, dosing, and the body's unpredictable answers.
-- Irreversible change and the cost of becoming something new.
-- Discovery, mapping the limits of what Trancendum science can achieve.
+**Forms.** `mutant_rathorror`, `mutant_wolf`, `mutant_deer`
 
-## Features
+### Rank 2, Proficient
 
-- Access to a selection of mutant abilities and shapeshifts at each specialty
-  level, drawn from the mutant monsters of Gloomrot. Use the
-  [Abilities Commands](/codex?page=commands/abilities) to assign abilities to your spell slots.
+**Q, E, Dash, R, C, Ult.** `web_hook`, `spider_range_attack`
+
+**Forms.** `mutant_spitter`, `mutant_moose`
+
+### Rank 3, Seasoned
+
+**Q, E, Dash, R, C, Ult.** `spider_pbaoe`
+
+**Ult only.** `spider_aoe`
+
+**Forms.** `mutant_fleshgolem`, `mutant_bear`
+
+### How to Use This Specialty
+
+Use `.sov spell list` to see your spells. Use `.sov spell set <slot> <name>` to equip one. For example, `.sov spell set q spitter_projectile`. See [Ability Commands](/codex?page=commands/abilities).
+
+Your race and shapeshifting rules still apply. Use `.sov form list` to check available forms. Assign one with `.sov form set <slot> <key>`. See [Form Commands](/codex?page=commands/forms).

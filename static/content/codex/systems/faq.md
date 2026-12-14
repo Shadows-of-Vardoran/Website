@@ -1,12 +1,23 @@
 ## Frequently Asked Questions
 
 <div class="mb-6">
-  <div class="text-xl font-cinzel font-bold text-tprimary mb-2">Can vampires use holy magic?</div>
+  <div class="text-xl font-cinzel font-bold text-tprimary mb-2">Can I play a blind character?</div>
+  <div class="flex gap-4">
+    <div class="w-3 rounded bg-gradient-to-b from-stone-800/60 to-stone-950/80 flex-shrink-0 border border-stone-900/30"></div>
+    <div class="flex-1 text-lg leading-relaxed">
+      <p>Yes. Your character receives a blindness debuff. You can see only the area close to your character, near the center of your screen.</p>
+      <p>Restoring your sight requires advanced medical roleplay and a ritual with a substantial magical component. You cannot invent artificial eyes.</p>
+    </div>
+  </div>
+</div>
+
+<div class="mb-6">
+  <div class="text-xl font-cinzel font-bold text-tprimary mb-2">Can I start with Light Magic as a Vampire?</div>
   <div class="flex gap-4">
     <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
     <div class="flex-1 text-lg leading-relaxed">
-      <p>Yes, vampires can use light magic, though calling it <em>holy</em> magic is a misnomer. The school is light magic, not holy magic, and the distinction matters.</p>
-      <p>Vampires are not restricted from using light magic, but they will find it difficult to do so. They cannot whitelist with the light magic specialty at character creation, but they are not permanently locked out. Potentially using it remains open through RP and progression.</p>
+      <p>No. You can learn the <a href="/codex?page=specialties/light-magic">Light Magic specialty</a> through roleplay and progression after character creation.</p>
+      <p>Turning light magic on yourself can be dangerous. See <a href="/codex?page=magic/light-magic">Light Magic</a> for how it affects Vampires.</p>
     </div>
   </div>
 </div>
@@ -22,12 +33,11 @@
 </div>
 
 <div class="mb-6">
-  <div class="text-xl font-cinzel font-bold text-tprimary mb-2">How old can mortal races live?</div>
+  <div class="text-xl font-cinzel font-bold text-tprimary mb-2">How old can my character be?</div>
   <div class="flex gap-4">
     <div class="w-3 rounded bg-gradient-to-b from-amber-800/60 to-amber-950/80 flex-shrink-0 border border-amber-900/30"></div>
     <div class="flex-1 text-lg leading-relaxed">
-      <p>Vampires can be a maximum of 300 years old.</p>
-      <p>Humans, Talam, and werewolves can be a maximum of 90 years old, though a character at that extreme age is expected to RP the effects of old age.</p>
+      <p>The age limit is <strong>300 years</strong> for Vampires and <strong>90 years</strong> for Humans, Talam, and Werewolves. If you play an elderly mortal, roleplay the effects of age.</p>
       <p>Mytts are a special case. They do not understand time the way other races do. All Mytts are quite old, but they have only been in the world for a maximum of five years. As beings they have existed for much longer, but how long cannot be communicated in any meaningful way. They simply do not experience time in a framework that allows them to answer that question.</p>
     </div>
   </div>
@@ -84,12 +94,12 @@
 </div>
 
 <div class="mb-6">
-  <div class="text-xl font-cinzel font-bold text-tprimary mb-2">How mechanical can characters be via augmentations and machines?</div>
+  <div class="text-xl font-cinzel font-bold text-tprimary mb-2">How much of my body can I replace with machinery?</div>
   <div class="flex gap-4">
     <div class="w-3 rounded bg-gradient-to-b from-chartreuse-800/60 to-chartreuse-950/80 flex-shrink-0 border border-chartreuse-900/30"></div>
     <div class="flex-1 text-lg leading-relaxed">
-      <p>Generally, what you see in-game is achievable. Because the boss Adam exists, advanced mechanical modifications are entirely possible. However, full-blown robotic androids are not.</p>
-      <p>Adam and things like him represent the apex of research conducted by Blackbrew and the Trancendum. Achieving that level is considered the extreme high end of what is possible with augmentations. Players should tailor their expectations to their own aptitude and skill level in those fields of study.</p>
+      <p>Adam is the most advanced example of mechanical augmentation that Blackbrew and the <a href="/codex?page=organizations/trancendum">Trancendum</a> have achieved so far. You can research ways to go further. What you can build depends on your character's skills and research.</p>
+      <p>You cannot replace your entire body with a machine and play an android.</p>
     </div>
   </div>
 </div>
@@ -116,22 +126,22 @@
 </div>
 
 <div class="mb-6">
-  <div class="text-xl font-cinzel font-bold text-tprimary mb-2">What are the limits on medical research, building a hospital, and medical tools? Can a doctor use surgical claws, hatchets, or a mace?</div>
+  <div class="text-xl font-cinzel font-bold text-tprimary mb-2">Can I build a hospital and research new treatments?</div>
   <div class="flex gap-4">
     <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
     <div class="flex-1 text-lg leading-relaxed">
-      <p>There are no strict limits on medical research, but it should stay scoped to the doctoring specialty. Biological research is a separate concept. Medical-focused research is scoped to doctoring.</p>
-      <p>You are welcome to build a hospital and use any tools that make logical sense for the setting. For example, advanced modern-day medical compounds such as morphine do not fit the setting. Period-appropriate alternatives like laudanum or willow bark extract are fine.</p>
+      <p>Yes. You can build a hospital and use tools that fit the setting. You need the <a href="/codex?page=specialties/doctor">Doctor specialty</a> for medical research.</p>
+      <p>Use medicine from roughly 1780 to 1820 as a guide. Modern medical compounds are off limits. The Doctor page gives examples of remedies and language you can use in a scene.</p>
     </div>
   </div>
 </div>
 
 <div class="mb-6">
-  <div class="text-xl font-cinzel font-bold text-tprimary mb-2">Given that several races cannot use Dominate, how will servants work for them? Is there a way to obtain them through other means?</div>
+  <div class="text-xl font-cinzel font-bold text-tprimary mb-2">Can I get servants without Dominate?</div>
   <div class="flex gap-4">
     <div class="w-3 rounded bg-gradient-to-b from-violet-800/60 to-violet-950/80 flex-shrink-0 border border-violet-900/30"></div>
     <div class="flex-1 text-lg leading-relaxed">
-      <p>Last season we allowed servants to be purchased via coin for humans. We intend to continue the same system. It will be available to all races server-wide and is being worked on over the next two weeks.</p>
+      <p>Yes. You can buy servants with coins, regardless of your race.</p>
     </div>
   </div>
 </div>
@@ -152,19 +162,6 @@
     <div class="w-3 rounded bg-gradient-to-b from-emerald-800/60 to-emerald-950/80 flex-shrink-0 border border-emerald-900/30"></div>
     <div class="flex-1 text-lg leading-relaxed">
       <p>The entire map is open and explorable from day one with no region locks. Individuals who have citizenship will be teleported to their respective citizenship location after onboarding.</p>
-    </div>
-  </div>
-</div>
-
-<div class="mb-6">
-  <div class="text-xl font-cinzel font-bold text-tprimary mb-2">Will the Vampire Hunters Guild target people who are flagrant about murdering NPCs and slaughtering in Brighthaven?</div>
-  <div class="flex gap-4">
-    <div class="w-3 rounded bg-gradient-to-b from-amber-800/60 to-amber-950/80 flex-shrink-0 border border-amber-900/30"></div>
-    <div class="flex-1 text-lg leading-relaxed">
-      <p>Yes, the admins use the Vampire Hunters Guild as an in-character enforcement tool against players who do mass conflict or indiscriminate slaughter. If your character is killing other players or causing mass destruction, they will draw the guild's attention.</p>
-      <p>However, we do not want to stop people from playing the video game. If you destroy a Dunley village through normal gameplay, we will not intervene. But if you RP-broadcast that you are slaughtering villages and causing mass terror, that is a different story. The guild will react when the actions are clearly advertised through roleplay.</p>
-      <p>We only involve the guild in cases where it is clearly for RP or we feel that the consequences of a player's actions over a period of time would warrant the guild's attention. We will always open a ticket to discuss with you what the guild getting involved looks like before anything happens.</p>
-      <p>If you are interested in having the Vampire Hunters Guild come after your character, you are welcome to open a ticket and talk with us about it. If you think the guild being antagonists in your story would be something you would enjoy, we are happy to explore that.</p>
     </div>
   </div>
 </div>

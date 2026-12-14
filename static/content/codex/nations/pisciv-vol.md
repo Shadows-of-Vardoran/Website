@@ -1,16 +1,22 @@
-<h1 id="pisciv-vol" class="leading-none">Pisciv Vol</h1>
-<p class="italic text-tprimary-400">(piece-iv vol)<br>Founded in 105-AF</p>
+<dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 my-5 rounded-lg bg-background-800/60 p-4">
+  <div><dt class="text-accent font-bold">Pronunciation</dt><dd>piece-iv vol</dd></div>
+  <div><dt class="text-accent font-bold">Founded</dt><dd>105-AF</dd></div>
+  <div><dt class="text-accent font-bold">Government</dt><dd>The Great Seer and the Council of Elders</dd></div>
+  <div><dt class="text-accent font-bold">Population</dt><dd>About 98 percent human</dd></div>
+  <div><dt class="text-accent font-bold">Terrain</dt><dd>Volcanic islands along the eastern shore of the western continent</dd></div>
+</dl>
 
 ## Historical Overview
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-cyan-800/60 to-cyan-950/80 flex-shrink-0 border border-cyan-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>One of the oldest nations in the world, Piscriv Vol is a collection of islands that stretch along the eastern shore of the western continent. Once a series of disconnected tribes, they were united by their mutual faith of worshipping The Fish, and their deep hatred of the mainland.</p>
-    <p>In 90-AF their first Great Seer set out to unite the islands. She did so by 105-AF, formally naming the nation for their deity and the sea on which they rested. The Great Seers have been leaders ever since, chosen by a runic divination ceremony at birth and raised by their predecessor.</p>
-    <p>Pisciv Vol relies primarily on fish and trade, not possessing particularly fertile soil nor islands home to gems or precious metals. The people of Pisciv Vol are said to be more comfortable on ships than they are on land. Many of them live in sea-top towns on complex nets of ropework and flexible docks. They are the best seafarers in the world, offering valuable expertise to other nations. Shipwrights from Pisciv Vol are highly sought after, all retaining the long oral tradition of Pisciv ship making.</p>
-    <p>Their navy is one of the best in the world, and the largest by far. Most Piscivs own their own ship, rich families upwards of a dozen. They learn to sail as soon as they can walk.</p>
-    <p>Few wars have been waged against Pisciv Vol. Frankleburg suffered a humiliating defeat in 1009-AF. As did Sul'uun in 509-AF.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Pisciv Vol is one of the oldest nations in the world. It is a chain of islands along the eastern shore of the western continent, once a set of disconnected tribes. The tribes were united by their shared faith in The Fish and by a deep hatred of the mainland.</p>
+    <p>In 90-AF the first Great Seer set out to unite the islands, and by 105-AF she had done it. She named the nation for their deity and for the sea it rests on.</p>
+    <p>The Great Seers have led ever since. A new Seer is chosen by a runic divination ceremony at birth and raised by the one before.</p>
+    <p>The islands have no fertile soil and no gems or precious metals. The nation lives on fish and trade. Its people are said to be more comfortable on ships than on land, and many live in sea top towns built on complex nets of ropework and flexible docks.</p>
+    <p>They are the best seafarers in the world and sell that expertise to other nations. Pisciv shipwrights are highly sought after, and they keep a long oral tradition of ship making. Their navy is one of the best and by far the largest. Most Piscivs own a ship, and rich families own a dozen. They learn to sail as soon as they can walk.</p>
+    <p>Few wars have been fought against them. Frankleburg suffered a humiliating defeat in 1009-AF. Sul'uun did the same in 509-AF.</p>
   </div>
 </div>
 
@@ -18,11 +24,11 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-cyan-800/60 to-cyan-950/80 flex-shrink-0 border border-cyan-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Pisciv Vol is led by the Great Seer and a Council of Elders. However, the small islands function as largely independent communities unless there is a crisis. Island Elders oversee their own people, and only reach out to the Council if there is an issue. The Council gathers and meets once a season on Seer's Island, their capital, to address anything that may arise.</p>
-    <p>The people of Pisciv Vol are fervent worshipers of the ship. Their livelihoods and continued survival is dependant on the sea. They offer bounty frequently. Boat-bound worship is a frequent site. Altars of floating blue pyres are erected atop the ocean's surface to guide ships and burn offerings to The Fish.</p>
-    <p>They rely heavily on trade and a mix of nearby currencies. They do not have an officially minted coin of their own, but any silver and gold has value in Pisciv Vol.</p>
-    <p>Pisciv Vol does not formally condemn piracy. Some islands openly encourage piracy against the mainland. As such, piracy is very much present in the waters around Pisciv Vol. They do not target their countrymen, lest they incur the wrath of the Council, but everyone else is fair game.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Pisciv Vol is led by the Great Seer and a Council of Elders. The small islands function as independent communities unless there is a crisis. Island Elders look after their own people and only go to the Council when something needs it. The Council meets once a season on Seer's Island, the capital.</p>
+    <p>The people are fervent worshippers of the ship, because their lives depend on the sea. They make offerings often. Worship on boats is common, and altars of floating blue pyres are set on the water to guide ships and burn offerings to The Fish.</p>
+    <p>They rely on trade and a mix of nearby currencies. They mint no coin of their own, but silver and gold hold value.</p>
+    <p>Pisciv Vol does not formally condemn piracy. Some islands openly encourage it against the mainland, so piracy is common in their waters. They do not target their own people, because the Council would answer, but everyone else is fair game.</p>
   </div>
 </div>
 
@@ -30,10 +36,10 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-cyan-800/60 to-cyan-950/80 flex-shrink-0 border border-cyan-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Pisciv Vol is 98% human. While there is a degree of mysticism, they are largely leary of magic. Magic is a gift from The Fish, and not meant for use by mere mortals. Its use is frowned upon, or outright ostracized in certain communities.</p>
-    <p>Talam and their brand of magic are welcome in Pisciv Vol, as they share a similar innate respect for the forces of nature.</p>
-    <p>Vampires, werewolves, and others are killed if discovered.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Pisciv Vol is about 98 percent human. The people are wary of magic. They hold that magic is a gift from The Fish and not meant for mortal hands, so its use is frowned on and outright ostracised in some communities.</p>
+    <p>Talam and their magic are welcome, because they share the same respect for the forces of nature.</p>
+    <p>Vampires, werewolves, and other races are killed if they are discovered.</p>
   </div>
 </div>
 
@@ -41,12 +47,12 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-cyan-800/60 to-cyan-950/80 flex-shrink-0 border border-cyan-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Pisciv Vol has a strong sense of national pride, and a long history of putting nations of the world to shame with their superior navy.</p>
-    <p>Frankleburg and Pisciv Vol have a long, complicated history dotted by war and naval skirmishes. Frankleburg considers Pisciv Vol to be a nation of pirates, while Pisciv Vol has a loud stance that piracy does not exist. If you are in their waters, they may simply 'commandeer' your vessel and its contents.</p>
-    <p>They have a neutral relationship with Welronz, as their western neighbor is their main source of non-fish meats, as well as fruit. The berries that are grown in Welronz, small and bitter oranges, are highly valuable as they are rich in vitamin C and stave off scurvy.</p>
-    <p>Their relationship with Aetheria is contentious, as the nation appeared in the middle of their main trade route. People of Pisciv Vol believe that Aetheria is a cursed place. By extension, they do not trust the Talam.</p>
-    <p>Lakkrah and Pisciv Vol are allies, engaging in frequent trade of goods from their respective continents rather than sail all the way there. They are both small nations and both boast high populations of people who worship The Fish. Their only major point of contention is their difference in treatment of the magical races. They are not welcome in Pisciv Vol, but Lakkrah is more tolerant.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Pisciv Vol has strong national pride and a long history of putting other nations to shame with its navy.</p>
+    <p>Frankleburg and Pisciv Vol share a long, complicated history of war and naval skirmishes. Frankleburg calls them a nation of pirates. Pisciv Vol loudly denies that piracy exists. If you are in their waters, they may simply commandeer your vessel and its contents.</p>
+    <p>Welronz is neutral. It is the main source of non fish meat and fruit, and its small bitter oranges are valuable because they prevent scurvy.</p>
+    <p>Aetheria is a sore point, because the nation rose in the middle of their main trade route. Pisciv Vol believes Aetheria is cursed, and by extension does not trust Talam.</p>
+    <p>Lakkrah is an ally. The two trade goods from their continents instead of sailing the whole way, both are small, and both have many worshippers of The Fish. Their one serious disagreement is the treatment of the magical races. Those races are not welcome in Pisciv Vol, and Lakkrah is more tolerant.</p>
   </div>
 </div>
 
@@ -56,8 +62,8 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-cyan-800/60 to-cyan-950/80 flex-shrink-0 border border-cyan-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The capital and largest city. Most of the island is a city from shore to shore. It serves as a trade hub for the other island, and 70% of the shoreline is docks.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>The capital and largest city. Most of the island is city from shore to shore. It is the trade hub for the other islands, and 70 percent of its shoreline is docks.</p>
   </div>
 </div>
 
@@ -65,8 +71,8 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-cyan-800/60 to-cyan-950/80 flex-shrink-0 border border-cyan-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>A large volcano that is Pisciv Vol's southernmost island. The jagged peak looks like a crown, and is where the island gets its name. It erupts thrice annually, casting great plumes of ash and smoke into the sky. Worshippers of The Fish often dump bounties of the sea into the caldera as offerings.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>A large volcano and the southernmost island. The jagged peak looks like a crown, which gives the island its name. It erupts three times a year and throws ash and smoke into the sky. Worshippers of The Fish often pour bounties of the sea into the caldera as offerings.</p>
   </div>
 </div>
 
@@ -74,7 +80,7 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-cyan-800/60 to-cyan-950/80 flex-shrink-0 border border-cyan-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Pisciv Vol does not sell shoes. Most sailors prefer to be barefoot or to wear woven sandals for the ease of climbing ropes or navigating slippery decks. They make their sandals themselves out of reeds and seaweed. There is only one cobbler in the entire nation, and their primary business is in selling decorative wooden clogs as a novelty item.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Pisciv Vol does not sell shoes. Most sailors go barefoot or wear woven sandals, because they are easier on ropes and slippery decks. They make the sandals themselves from reeds and seaweed. The nation has one cobbler, and most of that business is decorative wooden clogs sold as novelties.</p>
   </div>
 </div>

@@ -1,48 +1,31 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-green-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-green-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Incompatible with Illusion, Chaos, Light, and Shadow magic.<br>Mytts cannot use druidic magic.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-green-800/60"><span class="text-base font-cinzel font-bold uppercase tracking-wider text-green-500 block mb-1">Restriction</span><span class="block text-base leading-relaxed text-tprimary-50">Incompatible with Illusion, Chaos, Light, and Shadow magic.<br>Mytts cannot use druidic magic.</span></div>
 
-Druidic magic is not a school in the traditional sense. It is a framework, a way
-of understanding and directing magical energy through the lens of nature, life,
-and the cycle that connects all living things. Where other practitioners think
-in terms of schools and properties, druidic mages think in terms of growth,
-decay, seasons, and the relationships between living things. That worldview is
-the mechanism. Magical energy channeled through that perspective takes on a
-natural expression, and the results are as real and powerful as anything
-produced through conventional magical theory. Its themes are the natural world,
-the cycle of life and death, the bond between practitioner and living things,
-and the power available to those who have spent their lives in communion with
-nature rather than in study of it.
+Guide growth, healing, and decay in living things. See [Druidic Magic](/codex?page=magic/druidic-magic) for roleplay rules, consent, and tickets.
 
-Druidic practice existed long before it actually worked. Herbalists, grove
-tenders, those who read the behavior of animals to predict the weather, those
-who performed seasonal rituals to encourage a good harvest, none of it had real
-weight behind it. Now the seed grows at a touch. The animal responds to the
-call. The forest moves with purpose. What was devotion and superstition became
-genuine power, and those who had lived closest to nature found themselves with
-an understanding of what they were doing that newcomers could not easily
-replicate.
+**Shapeshifting.** The game lists forms from rank 1. You need **rank 3** to shapeshift with Druidic Magic without a ticket. Use only animal forms and skins from the base game. You cannot use bat form.
 
-## What You Can Do
+### Rank 1, Practicing
 
-- Encourage, accelerate, or shape the growth of plants.
-- Sense an animal's fear, pain, or hunger. You can use your voice and movements
-  to calm it or warn it away. You cannot speak with it or read its thoughts.
-- Read and interpret the natural world, understanding what the behavior of
-  plants, animals, and weather is telling you.
-- At rank 3, Seasoned, you can use the animal forms and skins from the base game, except for bat form.
-- Influence natural processes such as decay, growth cycles, and the behavior of
-  living ecosystems.
+**Q, E, Dash, R, C, Ult.** `iva_tazer`, `corrupted_wind_gust`, `cursed_witch_witch_bolt`
 
-## What You Cannot Do
+**Forms.** `forest_deer`, `farmlands_ram`, `farmlands_cow`, `farmlands_sheep`, `farmlands_smallpig`
 
-- Druidic magic cannot create life from nothing. It works with what already
-  exists, encouraging and directing natural processes rather than originating
-  them.
-- Druidic magic cannot be combined with illusion, chaos, light, or shadow magic.
-  The worldviews are fundamentally incompatible.
-- Druidic magic is not frost magic. Removing energy is not the same as
-  encouraging natural decay.
+### Rank 2, Proficient
 
-## Features
+**Q, E, Dash, R, C, Ult.** `deep_breath_hard`, `glassblower_wind_dash`, `lightning_arc`, `cursed_witch_aoe_channel`
 
-- Access to druidic magic-themed abilities at each specialty level. Use the
-  [Abilities Commands](/codex?page=commands/abilities) to assign abilities to your spell slots.
+**Forms.** `militia_hound`, `bandit_wolf`, `winter_bear_standard`, `winter_wolf`, `farmland_wolf`
+
+### Rank 3, Seasoned
+
+**Q, E, Dash, R, C, Ult.** `treant_projectile`, `cursed_witch_hex`
+
+**Ult only.** `arcane_imprisonment`, `ball_lightning`
+
+**Forms.** `vermin_wicked_rat_rare`, `winter_moose`, `noctem_crow`
+
+### How to Use This Specialty
+
+Use `.sov spell list` to see your spells. Use `.sov spell set <slot> <name>` to equip one. For example, `.sov spell set q iva_tazer`. See [Ability Commands](/codex?page=commands/abilities).
+
+Your race and shapeshifting rules still apply. Use `.sov form list` to check available forms. Assign one with `.sov form set <slot> <key>`. See [Form Commands](/codex?page=commands/forms).

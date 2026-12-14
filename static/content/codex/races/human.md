@@ -1,87 +1,73 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-sky-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-sky-500 block mb-1">Blood Magic</span><span class="text-base text-tprimary-50">Humans cannot channel blood magic. You can use a ritual or device that channels it for you.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-sky-800/60"><span class="text-base font-cinzel font-bold uppercase tracking-wider text-sky-500 block mb-1">Blood Magic</span><span class="block text-base leading-relaxed text-tprimary-50">Humans cannot channel blood magic. You can use a ritual or device that channels it for you.</span></div>
 
 ## Overview
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-sky-800/60 to-sky-950/80 flex-shrink-0 border border-sky-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>You are mortal, and in a world suddenly overflowing with things that are not, that means something.</p>
-    <p>Humans were here before any of this. Before vampires, before magic, before the world stopped making sense. For most of history your kind were the only thing in it, and much of what has since joined them was once human too, warped by magic into something else entirely. You are what remains. Not untouched by the chaos, but unbroken by it. Still yourself, in a world that has been pulling people apart and rebuilding them as something new.</p>
-    <p>You are fragile by the standards of what now shares the world with you. You age. You bleed. What you have, you learned. What you will have, you will earn. You carry no birthright magic, no innate power decided for you before you had a say. Your connection to magic is the most adaptable of any race, capable of growing and shifting in directions simply not available to beings whose nature was fixed at their creation. Only a Vampire can channel blood magic. Everything else is a question of time and will.</p>
-    <p>You are mortal. That is not a consolation. It is the thing that has always driven your kind to reach further than anything else in the world, and it is the thing that sets you apart from every creature that had to become something else to survive.</p>
-    <p>Vardoran is where the answers are buried. You intend to find them.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>You are mortal. You age, you bleed, and you have only so many years to decide what to do with your life.</p>
+    <p>Humans were here before the first vampire walked the earth. Much of what now shares the world with you was once human too. You might still know the face of the wolf at your door from the mornings you spent together bringing in the harvest.</p>
+    <p>No school of magic was yours by birth. What you know, you learned. A Mytt will always have the same three schools, but the magic you practice today need not be the magic you practice ten years from now.</p>
   </div>
 </div>
+
+## Character Creation
+
+**Appearance.** Choose natural skin, hair, and eye colors. For brown eyes, use the orange eye color option.
+
+**Blood type.** Choose Scholar, Warrior, Brute, Rogue, or Worker. Your primary blood type is permanent. You cannot use Creature, Mutant, Corrupted, or Draculin blood.
+
+<span class="text-accent">Your blood quality starts at 30%. Eat fish to raise it.</span> Your blood type stays the same as your quality improves.
 
 ## Mechanics
 
-Humans are mortal and carry no innate magic. They cannot channel blood magic. They select a blood type at creation and raise its quality by eating fish. Limited to 2 magic schools at a time, but can change which schools they channel through sufficient RP.
-
-<div class="grid grid-cols-2 max-md:grid-cols-1 gap-4 mt-7">
-  <div class="p-4 rounded bg-background-800/60 border border-tprimary-900/30">
-    <span class="font-cinzel text-xs uppercase tracking-wider text-tprimary-500 block mb-2">Restrictions</span>
-- No blood drain. Cannot drink blood from mobs, bottles, or other players.
-- Blood potions have no effect. Blood type is selected at creation and does not change.
-- Limited to Scholar, Warrior, Brute, Rogue, or Worker primary blood types. Cannot use Creature, Mutant, Corrupted, or Draculin blood.
-- You cannot learn the Blood Magic specialty. Cannot use Dominate or Bloodmend.
-- Cannot shapeshift unless the druidic magic specialty is taken. With it, shapeshifting is limited to vanilla animal forms, excluding bat form, using only vanilla shapeshifting skins, from rank 3 (Seasoned) onward.
-- Limited to 2 magical schools channeled at a time.
-- Expected natural skin, hair, and eye color. Brown eyes use the orange eye color option.
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-5">
+  <div class="min-w-0 p-4 rounded bg-background-800/60 border border-tprimary-900/30">
+    <span class="font-cinzel text-sm font-bold uppercase tracking-wider text-warm block mb-2">Restrictions</span>
+- You cannot use Dominate or Bloodmend.
+- You cannot drink blood from creatures, bottles, or other players.
+- Blood potions have no effect on you.
   </div>
-  <div class="p-4 rounded bg-background-800/60 border border-tprimary-900/30">
-    <span class="font-cinzel text-xs uppercase tracking-wider text-tprimary-500 block mb-2">Benefits</span>
-- Immune to garlic, silver, and sunlight.
-- Passive +75 resistance to holy damage.
-- Can bottle their own blood once per day using [`.sov drawblood`](/codex?page=commands/mortality).
-- Can change which 2 magic schools they channel through sufficient RP.
-- Blood quality starts at a fixed 30%. You raise it by eating fish.
-- One of only two races (humans and vampires) capable of wielding necromancy/unholy magic.
+  <div class="min-w-0 p-4 rounded bg-background-800/60 border border-tprimary-900/30">
+    <span class="font-cinzel text-sm font-bold uppercase tracking-wider text-accent block mb-2">Benefits</span>
+- You are immune to sunlight, garlic, and silver.
+- You have +75 resistance to holy damage.
+- Your blood pool does not drain over time.
   </div>
 </div>
+
+Use [`.sov drawblood`](/codex?page=commands/mortality) to bottle your own blood. This costs 40 points from your blood pool. You must wait 20 hours before you can draw blood again.
+
+### Magic and Shapeshifting
+
+You can channel **up to two schools** at a time. You can change schools through roleplay and retraining. See [[Meridians]] for the time it takes and which schools you can practice together.
+
+Only Humans and Vampires can learn [[magic/unholy-magic|unholy magic]], including necromancy. You cannot learn the Blood Magic specialty.
+
+To shapeshift, you need **rank 3, Seasoned**, in the [Druidic Magic specialty](/codex?page=specialties/druidic-magic). You can then use the animal forms and skins from the base game, except for bat form.
+
+### In-Game Journal Progression
+
+Some Journal quests can block your progress if you play alone or with a group of Humans. If you get stuck, open a contract ticket. The team can help you clear the quest markers.
 
 ## Mortality Contract
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-sky-800/60 to-sky-950/80 flex-shrink-0 border border-sky-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Humans have 3 lives, aka 3 critical injuries. Critical injuries are processed one at a time. You can never have more than one open critical injury at once. When a critical injury is processed and resolved, it is expended and costs you one life.</p>
-    <ul>
-      <li>Medical RP must be received within 3 IRL days of a critical injury to survive it.</li>
-      <li>Must be treated by a doctor specialist using <a href="/codex?page=commands/doctor"><code>.sov treat &lt;player&gt;</code></a> or <a href="/codex?page=commands/doctor"><code>.sov revive</code></a>.</li>
-      <li>When human recieve their third critical injury or a critical injury goes untreated for longer than the 3 IRL day window, they die. Upon death the player may take the next 3 IRL days to choose to kill the character or turn into a vampire.</li>
-      <li>Check your injury status at any time with <a href="/codex?page=commands/mortality"><code>.sov mortality status</code></a>.</li>
-    </ul>
-  </div>
-</div>
+<span class="text-warm">You can survive your first two critical injuries with medical roleplay. Your third critical injury is fatal, even with treatment.</span>
+
+You have three lives. You can have only one open critical injury at a time. Each resolved critical injury costs one life.
+
+### When You Suffer a Critical Injury
+
+1. Check your injury count and deadline with [`.sov mortality status`](/codex?page=commands/mortality).
+2. For either of your first two injuries, get medical roleplay from a player with the Doctor specialty **within 3 real days**. If you miss that deadline, your character dies.
+3. After treatment, the doctor uses `.sov treat <player>` to resolve the injury. If you are still downed, the doctor can use `.sov revive <tier>`. See [Doctor Commands](/codex?page=commands/doctor).
+
+See the [Mortality Contract](/codex?page=systems/mortality-contract) for which injuries count as critical.
 
 ## Character Fate
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-sky-800/60 to-sky-950/80 flex-shrink-0 border border-sky-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Humans are unique in that they have multiple directions their character can take if they reach the end of their mortality, or at any point during play.</p>
-    <ul>
-      <li><strong>Permanent Death:</strong> The character dies and is gone. This is always an option.</li>
-      <li><strong>Turning (Vampire):</strong> You may choose to be turned into a vampire at any point during play. Upon sustaining your final critical injury, the decision is forced and you must choose between vampirism and permanent death. The turning process requires OOC consent from both parties and must be handled through a contract ticket. See the Vampire document for details on the turning process.</li>
-      <li><strong>Turning (Werewolf):</strong> You may choose to become a werewolf at any point during play, independent of your mortality status. This does not require death.</li>
-    </ul>
-  </div>
-</div>
+If your character dies, open a contract ticket. <span class="text-warm">You have 3 real days after death to choose between permanent death and vampirism.</span> This is a separate deadline from the time you had to get treatment.
 
-## In-Game Journal Progression
-
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-sky-800/60 to-sky-950/80 flex-shrink-0 border border-sky-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Some elements of in-game Journal Quests are blocked if you are playing a human solo or with a group of humans. If you reach a progression block, open a contract ticket and the team will help you clear those markers.</p>
-  </div>
-</div>
-
-## Appearance
-
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-sky-800/60 to-sky-950/80 flex-shrink-0 border border-sky-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>You are required to have naturalistic skin, hair, and eye colors. To represent brown eyes, use the orange eye color option.</p>
-  </div>
-</div>
+- **Permanent death.** You can always choose to end your character's story.
+- **Vampire.** You can also choose to turn during play, before a fatal injury. Both players must consent out of character. Handle the turning through a contract ticket. See [[Vampire]].
+- **Werewolf.** You can choose to become a [[Werewolf]] while alive, regardless of how many lives you have left. You must consent out of character. This is not an option after death.

@@ -6,7 +6,7 @@ import type { CodexCollection, CodexEntry, CodexEntryGroup, CodexGroup, CodexMan
 const MANIFEST_PATH = 'codex/collections.json';
 
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const LAYOUTS = ['grid', 'picker', 'tabs'] as const;
+const LAYOUTS = ['grid', 'picker', 'tabs', 'catalog'] as const;
 
 let cache: Promise<CodexManifest | null> | null = null;
 

@@ -1,18 +1,23 @@
-<h1 id="the-suluun-empire" class="leading-none">The Sul'uun Empire</h1>
-<p class="italic text-tprimary-400">(suhl-oon)<br>Founded in 12-AF</p>
+<dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 my-5 rounded-lg bg-background-800/60 p-4">
+  <div><dt class="text-accent font-bold">Pronunciation</dt><dd>suhl-oon</dd></div>
+  <div><dt class="text-accent font-bold">Founded</dt><dd>12-AF as the Kingdom of Sul'uun, 334-AF as the Empire</dd></div>
+  <div><dt class="text-accent font-bold">Capital</dt><dd>Tolra, underground</dd></div>
+  <div><dt class="text-accent font-bold">Government</dt><dd>Empire with a mage nobility</dd></div>
+  <div><dt class="text-accent font-bold">Religion</dt><dd>Luntoll, the dual faith of Sun and Moon</dd></div>
+</dl>
 
 ## Historical Overview
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-rose-800/60 to-rose-950/80 flex-shrink-0 border border-rose-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Sul'uun has a long, complicated history. A unification of tribes in 12-AF founded their kingdom in the heart of the forest of Uln. They enjoyed rapid expansion, plentiful harvests, and abundant rivers. In just a single century the Kingdom of Sul'uun became the largest country in the world.</p>
-    <p>At their onset, they worshiped a god of the sun. It was he who ensured their harvests were plentiful and their shores safe. It was to him that they pledged their loyalties. People of Sul'uun refer to him as the Great Sun, or the Holy Sun.</p>
-    <p>Their thirteenth king, and first emperor, was their undoing. Their greedy king turned his eyes beyond their borders, to the kingdom to their south, Lythe. Where Sul'uun worshiped the great and glorious Sun, Lythe worshiped the quiet splendor of the Moon. He fought long and hard to take over Lythe, but it was to no avail. He could not conquer their dense jungle strongholds.</p>
-    <p>After years of war, the king of Lythe came to the thirteenth king with an offer to join with his daughter in marriage, and lead both kingdoms together as Emperor and Empress of a new nation. He had but one condition. This newly founded empire was to worship the Moon. Not the Sun.</p>
-    <p>The greedy king agreed. The Empire of Sul'uun was founded in 334-AF, the first empire on the eastern continent. He married the daughter of the moon and cast aside worship of the Sun. Sul'uun doubled in size, but their growth came at a cost that none were prepared to pay.</p>
-    <p>The Sun could not forgive their betrayal. Ever since that day, the Sun's rays have scorched the earth of Sul'uun. It is a land where rain never falls. The once plentiful forests are naught but a barren desert. Sand, red and burning, stretches as far as the eyes can see. Nothing grows in Sul'uun. The soil is unfit for life.</p>
-    <p>Now, the people of Sul'uun hide in their foothills to the west, or the large, complex tunnels beneath the deadly sands. They beg the Sun to spare them, offering great tithes for mercy and forgiveness. The Sun does not listen.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Sul'uun began as a union of tribes that founded a kingdom in 12-AF, in the heart of the Forest of Uln. It expanded quickly, with plentiful harvests and abundant rivers. Within a century the Kingdom of Sul'uun was the largest country in the world.</p>
+    <p>At first they worshipped a god of the sun. He kept their harvests plentiful and their shores safe, and they pledged themselves to him. They call him the Great Sun, or the Holy Sun.</p>
+    <p>Their thirteenth king, and first emperor, was their undoing. He looked beyond the borders to the kingdom to the south, Lythe. Sul'uun worshipped the glorious Sun. Lythe worshipped the quiet splendour of the Moon. He fought a long war to take Lythe and failed against the dense jungle strongholds.</p>
+    <p>After years of war, the king of Lythe offered to join the kingdoms by marrying his daughter to the thirteenth king. The two would rule as Emperor and Empress of a new nation. He had one condition: the empire would worship the Moon, not the Sun.</p>
+    <p>The king agreed. The Empire of Sul'uun was founded in 334-AF, the first empire on the eastern continent. He married the daughter of the Moon and cast aside the Sun. Sul'uun doubled in size, and the cost was more than anyone was ready to pay.</p>
+    <p>The Sun did not forgive the betrayal. Since that day its rays have scorched the earth of Sul'uun. Rain never falls. The forests are gone, and red burning sand stretches to the horizon. Nothing grows. The soil is unfit for life.</p>
+    <p>The people now hide in the western foothills or in the complex tunnels beneath the sand. They beg the Sun to spare them and offer great tithes for mercy. The Sun does not listen.</p>
   </div>
 </div>
 
@@ -20,14 +25,14 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-rose-800/60 to-rose-950/80 flex-shrink-0 border border-rose-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Sul'uun is a nation focused on survival. While there is some desert vegetation they can eat, they rely largely on hunting wryms, large sand-dwelling beasts that dwell within the earth, for food. They drink the creature's blood and viscera instead of water. They eat the guts and fashion the hard shells into tools.</p>
-    <p>Sul'uun imports large amounts of dirt and water to grow what food they can. Food is grown in large, hanging baskets. Should those baskets ever touch the ground the soil becomes corrupted by the Sun God's Curse and turns into red sand. Baskets of soil are carried miles across the desert, into the subterranean cities or hilltop settlements. To drop vital soil and tarnish it is a crime punishable by death.</p>
-    <p>Sul'uunians have adopted several features of the great wyrms that they are forced to consume. Many have red or yellow eyes, and their skin has taken on a reddish or pink hue. They are a culture that believes in punishment, hard work, and a hearty heaping of a fear for the divine.</p>
-    <p>"It is by the Mercy of the Moon that we survive. It is in the Curse of the Sun that we burn."</p>
-    <p>The Empire of Sul'uun is unique in its worship, as they have a dual faith serving both the Sun and the Moon, the faith of Luntoll. There are ceremonies performed every day and every night to assuage the Sun's ire, and try to stay in the Moon's good graces. Common rituals are nightly prayer, group meditations, and collective dance.</p>
-    <p>The people of Sul'uun believe that the union of Lythe and Sul'uun represented a marriage between the Sun and the Moon. The Sun is referred to with masculine pronouns, while the Moon is distinctly feminine. Weddings are held at sunset or sunrise, when the divine couple shares the sky. Weddings held during the day or night are considered to be doomed at their onset.</p>
-    <p>To be caught worshipping another deity within Sul'uun is a crime. They believe that the Sun would take it as an insult, and heretics are executed immediately to ensure that the Sun does not punish their neighbors for their foolish transgressions.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Sul'uun is a nation built around survival. There is some desert vegetation to eat, but most food comes from hunting wyrms, the large sand dwelling beasts that move through the earth. The people drink the creature's blood and viscera instead of water. They eat the guts and make tools from the hard shells.</p>
+    <p>They import large amounts of dirt and water to grow what they can. Food grows in large hanging baskets. If a basket touches the ground, the soil is corrupted by the Sun God's Curse and turns to red sand. Soil is carried miles across the desert into the underground cities and hilltop settlements. To drop soil and ruin it is a crime punishable by death.</p>
+    <p>Sul'uunians have taken on features of the wyrms they live on. Many have red or yellow eyes, and their skin has a reddish or pink hue. The culture believes in punishment, hard work, and a healthy fear of the divine.</p>
+    <p>Their saying is: "It is by the Mercy of the Moon that we survive. It is in the Curse of the Sun that we burn."</p>
+    <p>The empire follows Luntoll, a dual faith serving both the Sun and the Moon. Ceremonies run every day and every night to soothe the Sun's anger and stay in the Moon's favour. Common rites are nightly prayer, group meditation, and collective dance.</p>
+    <p>The people believe the union of Lythe and Sul'uun was a marriage between the Sun and the Moon. The Sun takes masculine pronouns. The Moon is distinctly feminine. Weddings are held at sunset or sunrise, when the divine couple share the sky. A wedding held in full day or full night is considered doomed from the start.</p>
+    <p>Worshipping another deity inside Sul'uun is a crime. They believe the Sun takes it as an insult, and heretics are executed at once so the Sun does not punish their neighbours for the insult.</p>
   </div>
 </div>
 
@@ -35,21 +40,20 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-rose-800/60 to-rose-950/80 flex-shrink-0 border border-rose-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Mages able to assist in the production of food are elevated to nobility. Druidic and elemental mages are vital to the empire's continued survival. Sul'uun pays a hefty coin to purchase mages from neighboring nations.</p>
-    <p>Vampires are exceptionally rare due to the unforgiving nature of the Sun. There are no trees to hide in, and scarce caves. While the cities are underground in large, man-made caverns, they do not take kindly to vampiric guests and would kill them upon discovery. A vampire would have to be exceptionally resourceful and skilled and more than a little lucky to traverse the sands alive.</p>
-    <p>They do not have a national stance on Mytts or the Talam, but seem to be welcoming of them as long as the magic they wield is helpful.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Mages who can help produce food are raised to the nobility. Druidic and elemental mages are vital to the empire's survival, and Sul'uun pays heavily to buy mages from neighbouring nations.</p>
+    <p>Vampires are exceptionally rare because of the Sun. There are no trees to hide in and few caves. The cities are underground, in large man made caverns, but vampiric guests are not welcome and are killed on discovery. A vampire would need to be resourceful, skilled, and very lucky to cross the sands alive.</p>
+    <p>There is no national stance on Mytts or Talam. Both are welcomed as long as their magic is useful.</p>
   </div>
 </div>
-
 
 ## Important Allies and Enemies
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-rose-800/60 to-rose-950/80 flex-shrink-0 border border-rose-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Sul'unn's primary allies are their neighbors to the south, Alinar. They do a great deal of agricultural trade between the two nations. Sul'uun offers iron and steel to their neighbor, as well as stone and marble in return for food and soil.</p>
-    <p>Sul'uun has an antagonistic relationship with their southern neighbor, Novosvet. They worship different sun deities. While they are united in their general hatred of both werewolves and vampires, both are incredibly religious nations, and both believe that the other has a fundamental lack of understanding about the Light and the divine.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Sul'uun's main ally is Alinar to the south. The two trade heavily. Sul'uun provides iron, steel, stone, and marble in return for food and soil.</p>
+    <p>Sul'uun is on bad terms with Novosvet, its southern neighbour. The two worship different sun deities. They are united in hating werewolves and vampires, but both are deeply religious nations, and each believes the other misunderstands the Light and the divine.</p>
   </div>
 </div>
 
@@ -59,10 +63,10 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-rose-800/60 to-rose-950/80 flex-shrink-0 border border-rose-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The desert covers 95% of Sul'uun's territory. It is a harsh, unforgiving environment. The bugs are large, the days are scorching, and monsters prowl the sands for food at night. The sands are always shifting, with large mounds that are in a perpetual state of change.</p>
-    <p>The sand is red. The color shifts to a more vibrant crimson the deeper one goes. The rocks beneath the ground are the same scarlet. Sul'uunians believe that all of Sul'uun is read, all the way down to the earth's heart.</p>
-    <p>Luckily, Sul'uun is surrounded by mountains to the east and a rainforest to the south, where the sand does not spread. However, the remains of the Forest of Uln to their north is being slowly but surely swallowed by the red sands. People of Sul'uun believe that living there will cause the forest to become desert faster, so they no longer consider it a part of their nation.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>The desert covers 95 percent of the territory. The bugs are large, the days are scorching, and monsters hunt the sands at night. The dunes shift constantly and never hold a shape.</p>
+    <p>The sand is red, and the colour deepens to crimson the deeper one goes. The rock below is scarlet too. Sul'uunians believe the whole country is red down to the heart of the earth.</p>
+    <p>Mountains to the east and a rainforest to the south hold the sand back. The remains of the Forest of Uln to the north are being swallowed by it. The people believe that living there would make the forest turn to desert faster, so they no longer count it as part of the nation.</p>
   </div>
 </div>
 
@@ -70,10 +74,10 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-rose-800/60 to-rose-950/80 flex-shrink-0 border border-rose-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The capital of Sul'uun is located in the heart of the desert. The palace of the first emperor's tallest spires still pierce the sand that has buried the rest of the city. They serve as a beacon to travelers lost in the desert, as they are tall enough to be seen from several leagues away.</p>
-    <p>As the city sank, so too did its people. Tolra rebuilt beneath the sands. It is a huge collection of caves and caverns, some natural and others carved by hand. People live in small houses carved into the walls, separated by sheer staircases and precarious paths. The hanging gardens feed the people, watered with freshwater that they pull from the depths of the earth.</p>
-    <p>In contrast to the bitter desert winds, the city is almost always cool. Sul'uunians wear heavy carapace from the wyrms and thick, layered blankets to stay warm. The blankets are dyed in elaborate stripes of red, gold, and orange. The thin outer layer is worn while on the surface. The further down you go, the more layers you add.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>The capital sits in the heart of the desert. The tallest spires of the first emperor's palace still cut through the sand that buried the rest of the city, and they serve as a beacon for travellers many leagues away.</p>
+    <p>As the city sank, its people sank with it. Tolra was rebuilt beneath the sand as a huge network of caves and caverns, some natural and some carved. People live in small houses cut into the walls, linked by steep stairs and narrow paths. Hanging gardens feed the city, watered from freshwater pulled from deep underground.</p>
+    <p>The city is almost always cool, in contrast to the desert wind. Sul'uunians wear heavy wyrm carapace and thick layered blankets, dyed in stripes of red, gold, and orange. The thin outer layer is for the surface. The deeper one goes, the more layers are worn.</p>
   </div>
 </div>
 
@@ -81,9 +85,9 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-rose-800/60 to-rose-950/80 flex-shrink-0 border border-rose-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The Wana Lake was once the second largest freshwater lake on the continent. It was the Kingdom of Sul'uun's main source of water and fish. After the Curse of the Sun settled into the soil, the Wana Lake's water level fell and fell, until only a cracked crater remained.</p>
-    <p>The Wana Crater is a stark reminder of the prosperity that they lost. Once a year, during the new year's ceremonies, faithful of Luntoll leave flowers, jewels, and other offerings at the crater's heart in the hopes that the new year will bring forgiveness and a return to the splendor they once knew.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Wana Lake was once the second largest freshwater lake on the continent and the kingdom's main source of water and fish. After the Curse settled into the soil, the water fell until only a cracked crater remained.</p>
+    <p>The crater is a reminder of what was lost. Once a year, during the new year ceremonies, the faithful of Luntoll leave flowers, jewels, and other offerings at its heart, hoping the new year brings forgiveness and a return of the old splendour.</p>
   </div>
 </div>
 
@@ -91,7 +95,7 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-rose-800/60 to-rose-950/80 flex-shrink-0 border border-rose-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Luntoll faithful execute heretics with sand burials, burying them alive in deep pits of red sand. These executions sometimes involve pouring honey upon the heads of the guilty to ensure they are eaten by wyrms or ants.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Luntoll faithful execute heretics by sand burial, burying them alive in deep pits of red sand. Some executions pour honey over the condemned to make sure the wyrms and ants find them.</p>
   </div>
 </div>

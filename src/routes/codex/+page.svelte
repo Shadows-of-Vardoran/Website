@@ -14,6 +14,7 @@
   import CollectionView from './CollectionView.svelte';
   import EntryArticle from './EntryArticle.svelte';
   import PickerLayout from './PickerLayout.svelte';
+  import CommandCatalog from './CommandCatalog.svelte';
   import TabsLayout from './TabsLayout.svelte';
   import type { CodexCollection, CodexEntry, CodexManifest } from '$lib/codex/types';
 
@@ -33,6 +34,7 @@
   let manifest = $state<CodexManifest | null>(null);
   let hubHtml = $state('');
   let scrollElement = $state<HTMLElement | null>(null);
+  let picker = $state<PickerLayout>();
   let sidebarOpen = $state(false);
 
   let selection = $derived.by(() => {
@@ -79,6 +81,10 @@
   }
 
   function navigateToEntry(c: CodexCollection, e: CodexEntry) {
+    if (c.layout === 'picker' && entry === e) {
+      sidebarOpen = false;
+      picker?.scrollToDetails();
+    }
     goto(entryHref(c.id, e.slug));
   }
 
@@ -102,13 +108,13 @@
   // selection changes, including through back and forward navigation.
   let lastSelection = '';
   $effect(() => {
-    const sel = page.url.searchParams.get('page') ?? '';
+    const sel = JSON.stringify([page.url.searchParams.get('page'), page.url.searchParams.get('cmd')]);
     const el = scrollElement;
     const changed = sel !== lastSelection;
     lastSelection = sel;
     if (!changed) return;
     sidebarOpen = false;
-    if (el) el.scrollTop = 0;
+    if (el && !(layout === 'picker' && entry)) el.scrollTop = 0;
   });
 
   // A plain click on a wiki stub opens the search modal with the stub name and
@@ -232,8 +238,23 @@
           {#if layout === 'picker'}
             <Breadcrumbs collection={col} {entry} onhome={navigateToHome} oncollection={navigateToCollection} />
             {#key col.id}
-              <PickerLayout collection={col} selectedSlug={entry?.slug} tab={tabParam} {highlightQuery} {wikiLinks} onnavigate={(slug, tab) => navigateToSpec(col, slug, tab)} />
+              <PickerLayout
+                bind:this={picker}
+                collection={col}
+                selectedSlug={entry?.slug}
+                tab={tabParam}
+                {highlightQuery}
+                {wikiLinks}
+                onnavigate={(slug, tab) => navigateToSpec(col, slug, tab)}
+              />
             {/key}
+          {:else if layout === 'catalog'}
+            <section class="scroll-mt-8 rounded-[20px] bg-linear-to-t from-background-900 to-transparent p-4">
+              <Breadcrumbs collection={col} {entry} onhome={navigateToHome} oncollection={navigateToCollection} />
+              {#key page.url.search}
+                <CommandCatalog {entry} commandId={page.url.searchParams.get('cmd')} onall={() => navigateToCollection(col)} {scrollElement} />
+              {/key}
+            </section>
           {:else if layout === 'tabs'}
             <Breadcrumbs collection={col} {entry} onhome={navigateToHome} oncollection={navigateToCollection} />
             {#key col.id}

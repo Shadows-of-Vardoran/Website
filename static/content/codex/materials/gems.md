@@ -60,6 +60,8 @@ A gem cut into a thin lens, ringed with copper and then with an outer ring of em
 
 The method first appeared on fliers pinned to WayGates across the land, unsigned except for the mark of a burning moon. Whoever wrote them gave the drawings away freely and thanked two researchers, Wolf and Stoat, for their help, and lens makers have followed the drawings since.
 
+Wolf Summers later published an account of what happened when the observers changed lenses while watching the wandering planets. See [[Astronomy]].
+
 ## What Is Argued
 
 Mages take the eight stones for granted, while the jewelers who cut them and the people who wear them have opinions of their own.

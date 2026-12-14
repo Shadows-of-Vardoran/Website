@@ -1,97 +1,46 @@
-## The Great Temple of Qalidran
+The Temple is the core pillar of Qalidran's official faith. Other religions are not formally banned, but they are uncommon and never practised in the open. Serving another god in public costs a vampire power and influence very quickly.
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The domain of the Second Descendant, the Temple of Qalidran is the core pillar of the island's official faith. While there is no official ban upon other religions within Qalidran, it is not common. It is certainly not done in the open. Outward service to a god or divine that is not the Progenitor results in a quick loss of power and influence for those bold enough to make their faith known.</p>
-  </div>
-</div>
+## Doctrine
 
-### What the Temple Preaches
+- <span class="text-accent">The Progenitor is a god. The only God.</span>
+- Vampires carry a spark of his divinity in their blood.
+- Their command over blood is divine in origin, and blood is the holiest magic.
+- The Descendants hold the most of his blood essence and his divine power. They are revered as demigods, a step above other vampires, and his chosen: his mouth, his arms, and his hands.
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The Temple preaches thus:</p>
-    <ul>
-      <li>The Progenitor is a god. The only god.</li>
-      <li>Vampires possess a spark of his divinity in their blood.</li>
-      <li>Their domain over blood is divine in its origin; and blood is the holiest of magics.</li>
-    </ul>
-  </div>
-</div>
+The Temple's creed runs:
 
-### The Descendants
+> "The Temple speaks his Word.<br>
+> The Harvest's hand holds his Home.<br>
+> The Parlor's hand grasps his Will.<br>
+> The arms of the Navy and the Guard protect all within his Embrace."
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The Descendants, who contain the most of his blood essence &ndash; his divine power &ndash; are openly revered as demi-gods. They are considered to be a step above the rest of vampirekind. They are the Progenitor's chosen &ndash; his mouth, his arms, and his hands.</p>
-    <p>The Temple speaks his Word.</p>
-    <p>The Harvest's hand holds his Home.</p>
-    <p>The Parlor's hand grasps his Will.</p>
-    <p>The arms of the Navy and the Guard protect all within his Embrace.</p>
-  </div>
-</div>
+## Services
 
-### Temple Services
+The Temple holds services twice a year. The Second Descendant reads from <span class="text-accent">the Scarlet Tome</span>, said to hold every lesson of the Progenitor. The sermons are long, often several hours, and elaborate. They include staged reenactments of the nation's founding myth and several hymns.
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Temple services occur twice a year. The Second Descendant reads from the Scarlet Tome &ndash; said to be a holy book that carries all of the Progenitor's lessons. Her sermons are long, usually lasting several hours, and are elaborate. Oftentimes, these ceremonies include stageplay-esque reenactments of the nation's founding mythos and several hymns.</p>
-  </div>
-</div>
+## The Clergy
 
-### The Scarlet Siblings
+An ordinary vampire who joins the Temple is a scarlet brother, sister, or sibling. They wear all red, like their Inner Palace counterparts, but never wear masks. They usually work with the Harvest to distribute blood through the Fringes and the Garden. They also carry the words of the Scarlet Tome and give street lectures and sermons.
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The average vampire who joins the Temple in service is referred to as a "scarlet brother/sister/sibling". The Scarlet Siblings wear all red, just as their Inner Palace counterparts do, but never wear masks. Scarlet Siblings work most commonly in conjunction with members of the Harvest to disseminate blood amongst the Fringes and the Garden. They also spread the words written in the Scarlet Tome and frequently give street-side lectures or sermons on the Progenitor's words.</p>
-  </div>
-</div>
+<span class="text-accent">High ranking priests come only from the Inner Palace.</span> They oversee funerals, weddings, turnings, and small ceremonies. They wear all red and always wear masks. Rank shows in elaborate red lace veils and hoods. Their dress is identical, so nobody can tell who is beneath it.
 
-### Priests and Priestesses
+Impersonating a priest or priestess is punished with 50 years in the Fifth Hell.
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Proper, high-ranking Priests and Priestesses of the Temple are chosen exclusively from the Inner Palace. They oversee funerals, weddings, turnings, and other small ceremonies. They always wear all red and are masked. Their status is denoted by elaborate red lace veils and hoods. As their outfits are identical, it is impossible to say who one may be beneath that garb&hellip;</p>
-    <p>Impersonation of a Priest(ess) is punishable by 50 years in the 5th Hell.</p>
-  </div>
-</div>
+## The Afterlife
 
-### Belief in the Afterlife
+Qalidran vampires believe that on death their blood essence returns to the Progenitor. During undeath the soul becomes one with the vampiric essence, so they believe there is true immortality in his veins and in the veins of all vampires.
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Qalidran vampires believe that upon death their blood essence returns to the Progenitor. However, because during their unlife their souls became one with their vampiric essence, they believe that there is true immortality to be found within his veins and the veins of all vampirekind.</p>
-    <p>Qalidric funerals often involve pyres for the deceased, where objects they favor are burned, and then their bodies' ashes are added once the pyre is reduced to coals. The collective ashes are entombed in urns. Then, they are either carried by loved ones, or entombed in one of the city's handful of mausoleums. It is not uncommon to have very large, elaborate urns if the vampire was particularly wealthy.</p>
-  </div>
-</div>
+A funeral uses a pyre. Favourite objects are burned, and once the pyre is coal the body's ashes are added. The combined ashes go into urns, carried by loved ones or placed in one of the city's mausoleums. Wealthy vampires often get very large, elaborate urns.
 
-### Common Practices
+## Practices
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-red-800/60 to-red-950/80 flex-shrink-0 border border-red-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <ul>
-      <li>Blood letting</li>
-      <li>Blood sacrifices; usually vampire hunters who were captured in the outside world who are killed in ceremonies at sea by the Navy or during large sermons by the Temple.</li>
-      <li>Twice annual temple rites.</li>
-      <li>Weddings involve the tying of two vampire's wrists together with a scarlet ribbon and having the couple exchange blood. The 'red thread of fate' thus binds them together forever more.</li>
-      <li>Turning someone into a vampire is considered giving them a piece of divinity. As such, the process is usually overseen by several members of the Temple.</li>
-      <li>Risen vampires are also believed to be of the Progenitor's make, but as they are not directly related to him, they are seen as carrying little to none of his divine blood essence.</li>
-    </ul>
-  </div>
-</div>
+- Bloodletting.
+- Blood sacrifice. Captured vampire hunters are killed at sea by the Navy, or during a large sermon by the Temple.
+- The twice yearly temple rites.
+- Weddings tie the couple's wrists together with <span class="text-accent">a scarlet ribbon</span> and have them exchange blood. The red thread of fate binds them together after that.
+- Turning someone is giving them a piece of divinity, so the process is usually overseen by several Temple members.
+- Risen vampires are believed to be the Progenitor's work too, but because they are not directly related to him they are seen as carrying little or none of his divine blood essence.
 
-### Fun Fact
+## A Random Fun Fact
 
-<div class="p-4 rounded bg-background-800/60 border border-red-800/60 my-4">
-  <span class="text-warm font-bold">Fun Fact</span>
-
-  Blood magic is "holy" magic to most Qalidric vampires. If you refer to Light magic as "holy" magic in front of one, they will probably misunderstand which school you are talking about.
-</div>
+Blood magic is "holy" magic to most Qalidran vampires. Call Light magic "holy" in front of one and they will probably think you mean blood.

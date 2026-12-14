@@ -1,29 +1,29 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-violet-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-violet-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">This specialty cannot be selected at character creation. A human who takes it has their secondary blood type forced to corrupted. A mytt who takes it unlocks corrupted as a blood type they can attune to. Humans do not gain corrupted creature shapeshifts unless they have druidic magic. Mytts never gain corrupted creature shapeshifts. No shapeshifts are available without druidic magic.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-violet-800/60"><span class="text-base font-cinzel font-bold uppercase tracking-wider text-violet-500 block mb-1">Restriction</span><span class="block text-base leading-relaxed text-tprimary-50">You cannot choose this specialty at character creation. Humans must use corrupted secondary blood. Mytts can attune to this blood type but cannot use these forms. You need Druidic Magic to use these forms.</span></div>
 
-To be corrupted is to take Venom Sap into your own body and become something the
-flesh was never meant to be. Venom Sap is the corrupted arcane substance born
-from Megara's work in Oakveil, spread and sustained by the rituals the
-Venomblades continue to perform on the trees. Venom Sap works through
-corruption, warping living tissue into twisted new forms. It is half science and
-alchemy, half magic, and the boundary between the two dissolves the moment the
-sap touches flesh.
+Use venom sap to change your own body. See the [Venomblades](/codex?page=organizations/venomblades) for the history of the sap in Oakveil.
 
-There is no clean study here. The practice is self-corruption, the slow loss of
-what you were in exchange for what Venom Sap can make you become. The abilities
-and shapeshifts of this specialty are drawn from the warped creatures of
-Oakveil, flora and fauna twisted by the corruption that bleeds out from its
-trees and into the forest around them.
+### Rank 1, Practicing
 
-## RP Themes
+**Q, E, Dash, R, C, Ult.** `treant_mantrap_corrupted_spit`, `blackfang_viper_javelin_rain`
 
-- Venom Sap and what it does to living flesh.
-- Self-corruption and the slow loss of what you were.
-- The fused craft of science, alchemy, and magic in a single corrupted practice.
-- Oakveil and the Venomblades, the corruption bleeding out from its trees.
-- Twisted life and the instincts it carries.
+**Forms.** `corrupted_wolf`, `corrupted_deer`
 
-## Features
+### Rank 2, Proficient
 
-- Access to a selection of corrupted abilities and shapeshifts at each specialty
-  level, drawn from the warped creatures of Oakveil. Use the
-  [Abilities Commands](/codex?page=commands/abilities) to assign abilities to your spell slots.
+**Q, E, Dash, R, C, Ult.** `spectral_snake_far`, `spectral_blast`
+
+**Forms.** `mantrap_corrupted`, `corrupted_bear`
+
+### Rank 3, Seasoned
+
+**Q, E, Dash, R, C, Ult.** `megacleave`, `spectral_swarm`
+
+**Ult only.** `spectral_beam`
+
+**Forms.** `corrupted_treant`
+
+### How to Use This Specialty
+
+Use `.sov spell list` to see your spells. Use `.sov spell set <slot> <name>` to equip one. For example, `.sov spell set q treant_mantrap_corrupted_spit`. See [Ability Commands](/codex?page=commands/abilities).
+
+Your race and shapeshifting rules still apply. Use `.sov form list` to check available forms. Assign one with `.sov form set <slot> <key>`. See [Form Commands](/codex?page=commands/forms).

@@ -22,7 +22,7 @@ This is the list of options available at every rank. The same list is used for a
   <div class="w-2 rounded bg-gradient-to-b from-yellow-800/50 to-black/80 flex-shrink-0 border border-yellow-900/60"></div>
   <div class="flex-1 rounded bg-background-800/40 px-3 py-2">
     <div class="text-xs font-cinzel uppercase tracking-wider text-tprimary-500 mb-1"><span class="font-bold text-yellow-500">Worth 1 point</span> &middot; <span class="text-emerald-500">Repeatable</span> &middot; Write-up: at least 3 paragraphs</div>
-    <div class="text-tprimary-100">A solo RP scene of your character using storm magic to summon and direct lightning, for an in-story reason.</div>
+    <div class="text-tprimary-100">A solo RP scene of your character using storm magic to gather energy and direct it into a bolt, for an in-story reason.</div>
   </div>
 </div>
 <div class="flex gap-3 mb-2">

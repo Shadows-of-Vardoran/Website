@@ -1,44 +1,19 @@
-<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-cyan-800/60"><span class="text-xl font-cinzel font-bold uppercase tracking-wider text-cyan-500 block mb-1">Restriction</span><span class="text-base text-tprimary-50">Mytts may take either Storm or Frost magic, but not both.</span></div>
+<div class="mb-4 px-4 py-2.5 rounded bg-background-700/60 border border-cyan-800/60"><span class="text-base font-cinzel font-bold uppercase tracking-wider text-cyan-500 block mb-1">Restriction</span><span class="block text-base leading-relaxed text-tprimary-50">Mytts may take either Storm or Frost magic, but not both.</span></div>
 
-Frost magic is the school of energy depletion. It uses magical energy to
-manipulate mundane energy or magical energy, removing it from a target or area
-and causing cold and ice as the physical consequence of that removal. Frost
-practitioners do not create elemental cold. They remove energy, which decreases
-heat. Its themes are depletion, deficit, the world's constant push toward
-equilibrium, and the structural knowledge gained through breaking things.
+Draw energy away from a target to cool it or slow its movement. See [Frost Magic](/codex?page=magic/frost-magic) for roleplay rules, consent, and tickets.
 
-Every frost effect is a temporary state of imbalance that the world is
-constantly trying to correct, requiring continuous channeling to maintain.
-Magical energy fuels the removal process, spending itself to pull mundane energy
-out of a space the way a pump spends effort to move water. Practitioners can
-construct physical structures out of ice by removing energy from ambient
-moisture, causing spontaneous condensation and freezing through shaped areas of
-low energy. Ice pillars, barriers, and platforms are byproducts of that deficit,
-not acts of creation. Frost practitioners can also target magical energy
-directly, allowing them to influence flow through wards and magical constructs,
-though this is more demanding and less predictable than working with mundane
-energy.
+### Rank 1, Practicing
 
-## What You Can Do
+**Q, E, Dash, R, C, Ult.** `crystal_lance_charged`, `snow_lob`
 
-- Remove mundane energy from a target or area to produce cold and ice as a
-  physical consequence.
-- Shape areas of low energy to produce ice structures such as barriers,
-  platforms, or supports.
-- Target magical energy in wards and constructs to disrupt or analyze their
-  structure.
-- Store energy vacuums in sapphires for later deployment without active
-  channeling.
+### Rank 2, Proficient
 
-## What You Cannot Do
+**Q, E, Dash, R, C, Ult.** `ice_nova_large`, `ice_breaker`
 
-- Frost magic cannot create energy or add energy to a system. It only removes.
-- Frost magic cannot produce permanent effects without a storage medium. Every
-  effect requires ongoing channeling or it collapses as the world equalizes.
-- Frost magic cannot create or repair anything directly. Ice structures are
-  consequences of energy removal, not acts of creation.
+### Rank 3, Seasoned
 
-## Features
+**All except Q.** `lurker_spikes_split`, `ice_bolts`
 
-- Access to frost magic-themed abilities at each specialty level. Use the
-  [Abilities Commands](/codex?page=commands/abilities) to assign abilities to your spell slots.
+### How to Use This Specialty
+
+Use `.sov spell list` to see your spells. Use `.sov spell set <slot> <name>` to equip one. For example, `.sov spell set q crystal_lance_charged`. See [Ability Commands](/codex?page=commands/abilities).

@@ -1,13 +1,20 @@
-<h1 id="alinar" class="leading-none">Alinar</h1>
-<p class="italic text-tprimary-400">(al-in-are)<br>Founded: 893 AF, Reformed: 945 AF</p>
+<dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 my-5 rounded-lg bg-background-800/60 p-4">
+  <div><dt class="text-accent font-bold">Pronunciation</dt><dd>al-in-are</dd></div>
+  <div><dt class="text-accent font-bold">Founded</dt><dd>893-AF, reformed in 945-AF</dd></div>
+  <div><dt class="text-accent font-bold">Government</dt><dd>Meritocracy with an elected triumvirate</dd></div>
+  <div><dt class="text-accent font-bold">Terrain</dt><dd>Dry desert, terraformed around three cities</dd></div>
+  <div><dt class="text-accent font-bold">Key Export</dt><dd>Food, fresh water, and soil</dd></div>
+</dl>
 
 ## Historical Overview
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-emerald-800/60 to-emerald-950/80 flex-shrink-0 border border-emerald-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Alinar is a prosperous land, full of fresh ideas and differing ideologies. A meritocracy where the fruits of one's labour speak loudest. Initially, the country was bound by limited fertile grounds but found its population booming as new methods to tame the surrounding territory were put into practice. Quickly growing the country into the thriving state it is today. Alinar's rapid growth and resilience was attributed to never being wholly reliant on any single solution. Their general open-mindedness has seen the country survive famine, drought, and war. Led by a triumvirate of elected leaders of their three leading philosophies; they are all kept in check by the Bannets, Magiria, and the Agraria.</p>
-    <p>The emergence of magic caused disruptions the world over, but many saw it for the potential it came with. The people of Alinar among those who seized the opportunity with both hands, and took the time to rework themselves with the changes in the world, becoming stronger for it.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Alinar is a prosperous land of fresh ideas and competing ideologies. It is a meritocracy where the fruits of a person's labour speak loudest.</p>
+    <p>The country began with limited fertile ground. Its population boomed as new methods tamed the surrounding territory, and it grew quickly into the thriving state it is today. Its growth and resilience came from never being wholly reliant on a single solution. That open-mindedness carried it through famine, drought, and war.</p>
+    <p>Alinar is led by a triumvirate of elected leaders, one from each of the three leading philosophies. All three are kept in check by the Bannets, the Magiria, and the Agraria.</p>
+    <p>When magic emerged, many saw only disruption. The people of Alinar saw the opportunity in it, took it with both hands, and reworked themselves around the change. They came out stronger.</p>
   </div>
 </div>
 
@@ -15,11 +22,11 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-emerald-800/60 to-emerald-950/80 flex-shrink-0 border border-emerald-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Alinar is led by the Three Pillars philosophy, which can be summed up as "The table is balanced when all the legs are of equal length."</p>
-    <p><strong>The Bannets</strong> believe that the way forward is through the wonders of technology. "No reward without risk." These are the boundary pushers, the chance-takers. They are the pioneers that find their truth in challenging the unknown. They do not fear failure.</p>
-    <p><strong>The Magiria Collegiate</strong> are the wielders of the arcane in Alinar. They are the dreamers and work their miracles through magical prowess. "The world and its bounties are vast, all that one can imagine can be attained." They are the speculators, the generational planners. They look outwards for their inspiration and take what they've found for their own people. Always have a back-up plan.</p>
-    <p><strong>The Agraria</strong> are the traditionalists. They are not innovators like the other two, but instead far more practical in their approach. "Cutting corners leads to cut fingers." They are the robust, the brave, and perhaps the most thoughtful.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Alinar follows the Three Pillars philosophy, which holds that a table is balanced when all its legs are the same length.</p>
+    <p><strong class="text-accent">The Bannets</strong> believe the way forward is through technology. Their creed is "no reward without risk." They are the boundary pushers and chance takers, the pioneers who find truth in challenging the unknown. They do not fear failure.</p>
+    <p><strong class="text-accent">The Magiria Collegiate</strong> are the arcane wielders of Alinar. They are the dreamers, and they work their miracles through magical skill. Their creed is "the world and its bounties are vast, and all that one can imagine can be attained." They are speculators and generational planners. They look outward for inspiration and bring what they find home to their own people, and they always keep a backup plan.</p>
+    <p><strong class="text-accent">The Agraria</strong> are the traditionalists. They are not innovators like the other two, but they are far more practical. Their creed is "cutting corners leads to cut fingers." They are the robust, the brave, and perhaps the most thoughtful.</p>
   </div>
 </div>
 
@@ -27,9 +34,9 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-emerald-800/60 to-emerald-950/80 flex-shrink-0 border border-emerald-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Generally affable thanks to their multicultural identity, but the constant danger from Qalidran has understandably put vampires on the short list of welcome guests.</p>
-    <p>Magic is largely relegated to the Collegiate, where its use is almost an everyday occurrence. It's not considered strange to find magic in use elsewhere in Alinar, but it's usually a collaboration with the Magiria.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Alinar is generally affable because of its multicultural identity. The constant danger from Qalidran has put vampires on the short list of welcome guests.</p>
+    <p>Magic is largely the business of the Collegiate, where its use is an everyday occurrence. Magic elsewhere in Alinar is not strange, but it is usually a collaboration with the Magiria.</p>
   </div>
 </div>
 
@@ -37,39 +44,39 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-emerald-800/60 to-emerald-950/80 flex-shrink-0 border border-emerald-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Alinar's closest ally is their neighbor to the north, Sul'uun. They do a great deal of trade between the two nations. Sul'uun offers iron and steel to their neighbor, as well as stone and marble. In return, Alinar provides a great deal of both food, fresh water, and soil to the desert empire.</p>
-    <p>Dim view of Novoset to the southwest for their unbending way of religious thinking, but still considers them one of their preciously short list of allies.</p>
-    <p>A favoured target of Qalidran naval raiding parties, moreso for reasons of proximity than ease, earning the vampire island nation an unending rivalry for the history books.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Alinar's closest ally is Sul'uun to the north. The two trade heavily. Sul'uun provides iron, steel, stone, and marble. Alinar provides food, fresh water, and soil to the desert empire.</p>
+    <p>Alinar takes a dim view of Novosvet to the southwest for its unbending religious thinking, but still counts it among its short list of allies.</p>
+    <p>Alinar is a favoured target of Qalidran naval raiding parties, more for proximity than ease. That has earned the vampire island nation a lasting rivalry.</p>
   </div>
 </div>
 
 ## Important and Notable Landmarks/Places
 
-#### Denvitus, Bannets controlled city
+#### Denvitus
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-emerald-800/60 to-emerald-950/80 flex-shrink-0 border border-emerald-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>A place eerily resembling that of Trancendum where lighting, machines and dubious liquids run through the streets. The farms are mostly in laboratories and machine bound greenhouses, though light rarely shines on the plants inside. They only know of artificial lighting and growth hormones.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>The Bannets' city. It resembles Trancendum, with lighting, machines, and dubious liquids running through the streets. Its farms are mostly laboratories and machine bound greenhouses, where light rarely reaches the plants. The crops know only artificial lighting and growth hormones.</p>
   </div>
 </div>
 
-#### Rimoria, Magiria controlled city
+#### Rimoria
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-emerald-800/60 to-emerald-950/80 flex-shrink-0 border border-emerald-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>A place where all types of magics are more freely used. Agriculture there is mainly done with greenhouses using magically enhanced refractive mirrors which bend the light to the optimal degree in order for the plants to grow properly. A bit of growing magics and strange ritualistic sacrifices also seem to help the cause as well. Specimens from the Lythe Rainforest highly prized.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>The Magiria city. Magic is used freely here. Its agriculture runs on greenhouses with magically enhanced refractive mirrors that bend light to the best angle for growth. Growing magics and strange ritual sacrifices also seem to help. Specimens from the Lythe Rainforest are highly prized.</p>
   </div>
 </div>
 
-#### Nevandir, Agraria controlled city
+#### Nevandir
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-emerald-800/60 to-emerald-950/80 flex-shrink-0 border border-emerald-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The original center of Alinar, from where the country would spring outwards and flourish. Through troubled times, holding fast to the "tried and true" kept the budding nation from failing while the more experimental philosophies were still finding their footing. A water-bound city with a natural wellspring at its center. They are more in tune with the earth itself and cultivate the land when it is needed and when the land is ready for it.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>The Agraria city, and the original centre of Alinar, from which the country grew. Holding to the tried and true kept the young nation alive while the other philosophies were still finding their footing. It is a water bound city with a natural wellspring at its centre. Its people are in tune with the earth and cultivate the land when it needs it and when the land is ready.</p>
   </div>
 </div>
 
@@ -77,7 +84,7 @@
 
 <div class="flex gap-4 my-2">
   <div class="w-3 rounded bg-gradient-to-b from-emerald-800/60 to-emerald-950/80 flex-shrink-0 border border-emerald-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Despite being a primarily agricultural society, peppercorns are not grown natively and are considered an exotic spice.</p>
+  <div class="flex-1 min-w-0 text-[1.2rem]">
+    <p>Despite being a primarily agricultural society, Alinar does not grow peppercorns. The spice is imported and treated as exotic.</p>
   </div>
 </div>

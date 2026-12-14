@@ -1,7 +1,7 @@
 // Manifest types for the Codex. The schema lives in the plan, section 4.3.
 // The manifest file is static/content/codex/collections.json.
 
-export type CollectionLayout = 'grid' | 'picker' | 'tabs';
+export type CollectionLayout = 'grid' | 'picker' | 'tabs' | 'catalog';
 
 // A top level sidebar section, for example The World. Collections point to
 // their group through CodexCollection.group.

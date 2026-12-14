@@ -1,66 +1,42 @@
-## Luntoll
+> "It is by the Mercy of the Moon that we survive. It is in the Curse of the Sun that we burn."
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-gold-800/60 to-gold-950/80 flex-shrink-0 border border-gold-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p class="italic text-tprimary-400">"It is by the Mercy of the Moon that we survive. It is in the Curse of the Sun that we burn."</p>
-    <p>Predating the rise of more dominant religions elsewhere in the world, the faith of Luntoll has been around longer than the Empire of Sul'uun itself. Luntollism has always had a chokehold on the central region of the eastern continent. As Luntollites shun &ndash; or outright persecute &ndash; followers of other religions, other predominant faiths have struggled to find a foothold in Luntoll lands.</p>
-    <p>The faith of Luntoll is a dual one: both in service of the Moon and the Sun.</p>
-  </div>
-</div>
+Luntoll is older than the Empire of Sul'uun. It has always held the central region of the eastern continent, and Luntollites shun or outright persecute other faiths, so other religions have struggled to find a foothold there.
 
-### Worship and Beliefs
+The faith is dual. <span class="text-accent">It serves the Moon and the Sun.</span>
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-gold-800/60 to-gold-950/80 flex-shrink-0 border border-gold-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>The celestial bodies are personified as a feminine moon and a masculine sun, but the faith's iconography does not depict them in forms other than those they take in the sky. Their heavenly bodies are believed to be beyond mortal comprehension, and they do not appear in the forms of man in any of the religion's major texts.</p>
-    <p>It is believed by Luntollites that the First Emperor's lack of service to the Sun is what wrought a curse upon their lands. As such, the faith is one centered around a balanced worship. They fear the wrath of the Sun, yes &ndash; but they also fear a world in which the Moon's mercy abandons them. Offerings, rituals, and ceremonies are done in two parts to ensure equality between the two.</p>
-    <p>The sun's curse, which has rendered their land barren, is very real, though the actual origin has not been rigorously studied.</p>
-  </div>
-</div>
+The bodies are personified as a feminine Moon and a masculine Sun, but the iconography never shows them in human form. They appear only as they do in the sky. The heavenly bodies are beyond mortal comprehension, and they never take the form of a man in the major texts.
 
-### Weddings
+## The Curse
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-gold-800/60 to-gold-950/80 flex-shrink-0 border border-gold-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Luntollites consider weddings to be the single most important event in a person's life. Weddings are held at sunset or sunrise, when the divine couple shares the sky. Weddings held during the day or night are considered to be doomed at their onset. People in Luntoll are not considered "complete" until they have been joined with another in a divine marriage.</p>
-    <p>Weddings are incredibly large ceremonies, and often involve entire villages in their production. One partner represents the Moon, and the other represents the Sun for the duration of the proceedings. However &ndash; it is not always the male spouse who represents the Sun or vice versa. Instead, the wealthier family's child is the one who wears gold adornments, while the poorer of the two is wrapped in silver splendor to pay homage to the Moon. This practice dates back to the earliest royal marriages at the Empire's onset.</p>
-  </div>
-</div>
+Luntollites believe the First Emperor's failure to serve the Sun is what cursed their land. The faith is therefore built on balanced worship. They fear the Sun's anger, and they also fear a world where the Moon's mercy leaves them.
 
-### Belief in the Afterlife
+Offerings, rituals, and ceremonies are done in two parts, so neither is favoured. The curse itself is real and the land is barren, but its true origin has never been studied closely.
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-gold-800/60 to-gold-950/80 flex-shrink-0 border border-gold-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Luntollites believe that they will join the Divine Couple in the sky after death &ndash; as one of the millions of stars that shines overhead. It is believed that the stronger one's faith, the brighter the star. In the Heavens there is no burning heat, or freezing night. Only peace and prosperity.</p>
-    <p>Those who live faithless lives are cast into the darkness of the sky. Those cast into darkness will once again burn as the sun rises, and shiver in the darkness in the light of the moon. Tormented, until the rest of time, by their lack of personal light.</p>
-  </div>
-</div>
+## Marriage
 
-### Common Practices
+Luntollites consider marriage the single most important event in a life. A person is not complete until joined to another in a divine marriage.
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-gold-800/60 to-gold-950/80 flex-shrink-0 border border-gold-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <ul>
-      <li>Huge weddings that occur either at dusk or dawn.</li>
-      <li>Dual offerings to the sun and moon. Incense, burning plants/flowers, burying food, spilling water, and blood letting are common ceremonies.</li>
-      <li>Extreme prejudice against other faiths.</li>
-      <li>Extreme devotees may not consume anything that is not "of the desert"; choosing only to eat what little vegetation is native to the region and wyrm meat/blood.</li>
-      <li>Married couples exchange a single earring from a pair that they each provide; one offering gold and the other silver. As such, a married person of the Luntoll faith dons one gold earring and one silver earring at all times. These earrings are permanent jewelry, and are usually welded closed as a part of the ceremony. Widowed Luntollites will don both sets of earrings, carrying their spouse with them until death.</li>
-      <li>Luntollites are cremated upon death. At noon, funeral parties traverse into the desert. They travel as far as they can out of their villages during the day. The ashes are scattered once the moon, the sun, and the stars are visible. Funeral proceedings end once the sun has fully set.</li>
-    </ul>
-  </div>
-</div>
+<span class="text-accent">Weddings are held at sunset or sunrise</span>, when the divine couple shares the sky. A wedding in full day or full night is doomed from the start.
 
-### Iconography
+The ceremonies are large and often involve a whole village. One partner represents the Moon and the other the Sun. It is not always the man who takes the Sun. The wealthier family's child wears gold, and the poorer is wrapped in silver to honour the Moon. The practice dates to the earliest royal marriages.
 
-<div class="flex gap-4 my-2">
-  <div class="w-3 rounded bg-gradient-to-b from-gold-800/60 to-gold-950/80 flex-shrink-0 border border-gold-900/30"></div>
-  <div class="flex-1 text-[1.2rem]">
-    <p>Sun and gold representing the masculine, Moon and silver representing the feminine. Eclipses represent marriages. The most common symbol is one golden hand and one silver hand, shown either palm to palm or holding each other.</p>
-  </div>
-</div>
+Each partner brings one earring of a pair, one gold and one silver. The pair is welded closed during the ceremony, so a married Luntollite always wears one gold earring and one silver earring. A widowed Luntollite wears both sets, carrying their spouse until death.
+
+## The Afterlife
+
+The faithful join the Divine Couple in the sky and become one of the stars overhead. <span class="text-accent">The stronger the faith, the brighter the star.</span> In the heavens there is no burning heat and no freezing night, only peace and plenty.
+
+A faithless life leads to the darkness of the sky. Those cast there burn again when the sun rises and shiver in the dark under the moon. They are tormented for the rest of time by their own lack of light.
+
+## Practices
+
+- Huge weddings at dawn or dusk.
+- Dual offerings to Sun and Moon. Incense, burning plants and flowers, buried food, spilled water, and bloodletting are common.
+- Extreme prejudice against other faiths.
+- The most devoted eat only what is of the desert: the little native vegetation, and wyrm meat and blood.
+- Exchange of paired gold and silver earrings at marriage, welded shut.
+- Cremation. At noon the funeral party walks as far into the desert as it can. The ashes are scattered when the moon, sun, and stars are all visible. The rite ends when the sun has fully set.
+
+## Iconography
+
+Sun for gold, Moon for silver. Eclipses represent marriage. A golden hand and a silver hand, palm to palm or holding each other.
